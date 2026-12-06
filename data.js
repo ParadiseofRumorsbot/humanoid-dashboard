@@ -1203,10 +1203,31 @@ const DASHBOARD_DATA = {
     },
   },
 
+  // Niu et al., T-Rex (2026-06), Tables 1–2 and Figure 5, arXiv:2606.17055v2.
+  bodyResearch: {
+    comparison: { trex: 65, egoscale: 35, taskCount: 12, trialsPerTask: 16 },
+    ablation: { full: 65, withoutTouch: 42, synchronous: 60, taskCount: 6 },
+    demonstrations: [10, 20, 50, 100, 200],
+    efficiency: [
+      { task: '치약 짜기', withMidTraining: [29, 51, 60, 66, 71], withoutMidTraining: [9, 18, 30, 34, 36] },
+      { task: '컵 분리', withMidTraining: [36, 59, 70, 78, 85], withoutMidTraining: [17, 33, 42, 52, 55] },
+      { task: '카드 꺼내기', withMidTraining: [26, 48, 60, 70, 78], withoutMidTraining: [12, 20, 36, 46, 50] },
+    ],
+  },
+
   /* ══════════════════════════════════════
      Update Log — 모든 페이지에 표시
      ══════════════════════════════════════ */
   updateLog: [
+    {
+      date: '2026-12-06',
+      title: '기술 탭에 감각·구동 연구 추가',
+      source: '논문 원문 · T-Rex, HOUND 및 KAIST 관련 감각·구동 연구',
+      changes: [
+        'T-Rex 컵 분리 사진, 촉각 보정 구조, 평가 기준과 시연 횟수별 비교 해설',
+        'HOUND 모터 토크·속도와 결합 관절, 라이다·청각·로봇 피부·햅틱·무릎 보조기 연구 해설',
+      ],
+    },
     {
       date: '2026-11-25',
       title: '26.11 일괄 갱신 — 설계 CAPA 표 신설 · 상장 완료 반영 · Digit 감속기 정정 · 미중 규제 일정 · 중희토 제약 · 공급망 공시',

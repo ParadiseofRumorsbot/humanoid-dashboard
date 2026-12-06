@@ -41,6 +41,7 @@ a{color:inherit}
     <button class="st-btn on" data-tab="overview" onclick="showSub('overview',this)">📖 기술 설명</button>
     <button class="st-btn"    data-tab="sw"       onclick="showSub('sw',this)">🧠 소프트웨어 스택</button>
     <button class="st-btn"    data-tab="hw"       onclick="showSub('hw',this)">🦾 하드웨어 스택</button>
+    <button class="st-btn"    data-tab="body"     onclick="showSub('body',this)">🔬 감각·구동 연구</button>
   </div>
   <div class="sub-cap" id="subCap"></div>
 
@@ -54,13 +55,15 @@ a{color:inherit}
 var SUB = {
   overview: 'tech_overview.html',
   sw:       'physical_ai.html',
-  hw:       'hardware.html'
+  hw:       'hardware.html',
+  body:     'body_research.html'
 };
 var ALIAS = { anatomy: 'hw', parts: 'hw' }; /* 구 링크 호환 */
 var CAP = {
   overview: '전체 그림 — 2020→2026 로드맵·Physical AI 로드맵·Q&A·용어 사전. 큰 흐름을 먼저 잡는다.',
   sw:       '소프트웨어(두뇌) — VLA·Dual System·월드 모델(WFM)·데이터 전쟁·온디바이스·범용 OS.',
-  hw:       '하드웨어(몸) — 해부(이야기책: 왜 이렇게 생겼나)를 먼저, 부품(데이터북: 스펙·원가·시뮬레이터)을 이어서 본다.'
+  hw:       '하드웨어(몸) — 해부(이야기책: 왜 이렇게 생겼나)를 먼저, 부품(데이터북: 스펙·원가·시뮬레이터)을 이어서 본다.',
+  body:     '감각·구동 연구 — T-Rex의 손끝 촉각, HOUND의 모터 제약, KAIST 감각·구동 연구를 실험 사진과 논문 해설로 살펴본다.'
 };
 
 function fit(){

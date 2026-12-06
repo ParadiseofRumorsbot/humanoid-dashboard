@@ -13,7 +13,7 @@
 | 대문 | `index.html` | TAM 시뮬레이터 관문 + 5탭 요약 |
 | 프레임워크 | `framework.html` | 투자 프레임워크(뉴턴의 법칙)·병목 지도 |
 | 시장·경쟁 | `market.html` | TAM 시뮬레이터(`market_tam`) · 기업별 TAM(`market_company`) · 경쟁 현황(`market_competition`) |
-| 기술 | `tech.html` | 설명(`tech_overview`·`physical_ai`) · SW · HW(`hardware.html` = `anatomy` + `components` 스택) |
+| 기술 | `tech.html` | 기술 설명(`tech_overview`) · SW(`physical_ai`) · HW(`hardware.html` = `anatomy` + `components` 스택) · 감각·구동 연구(`body_research`, `#body`) |
 | 밸류체인 | `valuechain.html` | KR(`kr_valuechain`) · US(`us_valuechain`) |
 | 밸류에이션 | `valuation.html` | 밸류에이션 카드·시나리오 |
 
