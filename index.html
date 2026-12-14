@@ -73,8 +73,8 @@ a{color:inherit}
 
     <div class="gcard">
       <div class="gc-top"><div class="gc-no">3</div><div class="gc-title">기술</div><div class="gc-why">어떻게</div></div>
-      <div class="gc-desc">로봇을 어떻게 만드나 — 전체 그림(기술 설명), 소프트웨어(두뇌), 하드웨어(해부+부품)가 한 탭 안 서브탭 3개로 묶여 있습니다.</div>
-      <div class="gc-links"><a class="gc-link primary" href="tech.html">기술 →</a><a class="gc-link" href="tech.html#sw">🧠 소프트웨어</a><a class="gc-link" href="tech.html#hw">🦾 하드웨어</a></div>
+      <div class="gc-desc">로봇을 어떻게 만드나 — 기술 설명, 소프트웨어, 하드웨어, 감각·구동 연구의 4개 서브탭에서 살펴봅니다.</div>
+      <div class="gc-links"><a class="gc-link primary" href="tech.html">기술 →</a><a class="gc-link" href="tech.html#sw">🧠 소프트웨어</a><a class="gc-link" href="tech.html#hw">🦾 하드웨어</a><a class="gc-link" href="tech.html#body">감각·구동 연구</a></div>
     </div>
 
     <div class="gcard">
@@ -93,12 +93,12 @@ a{color:inherit}
 
   <!-- 📅 하반기 이벤트 캘린더 (부품 탭 → 대문 이동) -->
   <div id="sec-event-calendar" style="background:var(--bg-card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:16px">
-    <div style="font-family:var(--mono);font-size:10px;color:#F8B739;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:10px">📅 이벤트 캘린더 — 시기별 촉매 클릭 <span style="color:var(--ink-3);text-transform:none;letter-spacing:0">(26.12.14 기준)</span></div>
+    <div style="font-family:var(--mono);font-size:10px;color:#F8B739;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:10px">📅 이벤트 캘린더 — 시기별 촉매 클릭 <span style="color:var(--ink-3);text-transform:none;letter-spacing:0">(26.12.15 기준)</span></div>
     <details style="margin-bottom:12px;background:var(--bg-soft);border-radius:8px">
       <summary style="cursor:pointer;padding:9px 12px;font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;list-style:none">🗂️ 지난 이벤트와 결과 (6~12월 초) — 펼치기</summary>
       <div style="padding:0 14px 12px;font-size:11px;color:var(--ink-2);line-height:1.7">
         <b style="color:#F8B739">6월</b> — 젠슨 황 방한(6/4~8): 현대차·LG·네이버 순방, Computex에서 GR00T·Cosmos 3.0·Alpamayo 2 발표.<br>
-        <b style="color:#F8B739">6~7월</b> — 소프트뱅크가 BD 풋옵션(9.65%) 행사 → <b>현대차그룹이 BD 100% 확보</b>(콜옵션 발동 없음) <span style="font-size:9px;color:var(--ink-3)">[언론 보도 기준]</span><br>
+        <b style="color:#F8B739">6~7월</b> — 소프트뱅크가 BD 풋옵션(9.65%) 행사 → <b>현대차그룹이 풋옵션 행사 사실 발표(7.16)</b>(콜옵션 발동 없음) <span style="font-size:9px;color:var(--ink-3)">[언론 보도 기준]</span><br>
         <b style="color:#F8B739">7월</b> — 테슬라 2Q26(7/22): Optimus 1세대 라인 설치 중, 생산 시작 전 <span style="font-size:9px;color:var(--ink-3)">[Tesla 2Q26 Update]</span> · 현대차 2Q26(7/23): 실적 발표문에 로봇 언급 없음(콜 질의응답은 미확인) <span style="font-size:9px;color:var(--ink-3)">[현대차그룹 뉴스룸]</span> · 삼성전자 대표이사 직속 RX(로보틱스) 조직 신설 <span style="font-size:9px;color:var(--ink-3)">[삼성 뉴스룸 26.7]</span><br>
         <b style="color:#F8B739">8월</b> — 유니트리 상하이 과창판 상장(8/19, 688836): 공모가 기준 시총 609.9억위안 · 현대차 CEO 인베스터 데이(8/26): 2028년 HMGMA에 Atlas 실전 배치 재확인 <span style="font-size:9px;color:var(--ink-3)">[현대차그룹 뉴스룸]</span><br>
         <b style="color:#F8B739">9월</b> — CJ대한통운, 올리브영 양지 물류센터 포장 공정에 휴머노이드 양팔 로봇 2대 투입(9/3): 실증을 넘어 실제 운영 첫 적용 <span style="font-size:9px;color:var(--ink-3)">[CJ 뉴스룸]</span> · BD RMAC 공식 개소 발표(9/21): 1단계 가동, Atlas가 부품 물류·서열 작업 훈련 중 <span style="font-size:9px;color:var(--ink-3)">[BD 보도자료]</span><br>
@@ -123,7 +123,7 @@ a{color:inherit}
       <div class="ev-tab" onclick="evSwitch(3,this)">27년 하반기~<div class="ev-stars">★★★★★</div></div>
     </div>
     <div class="ev-panel ev-show" id="evp0"><b style="color:#6C5CE7">미 국방수권법(FY27 NDAA) 처리</b> <span style="color:#F8B739">★★★★</span><br>
-      • 타협안 H.R. 11244에 <b>적성국산 휴머노이드의 국방부 조달 금지</b>(제정 1년 뒤부터) 포함. 12.10 규칙안 부결 → 12.14 규칙위 재심의 예정, 12.14 조회 기준 미성립. 현 의회 회기는 27.1.3까지 <span style="font-size:9px;color:var(--ink-3)">[미 하원 규칙위·서기국]</span><br>
+      • 타협안 H.R. 11244에 <b>적성국산 휴머노이드의 국방부 조달 금지</b>(제정 1년 뒤부터) 포함. 12.10 규칙안 부결 → 12.14 하원 규칙위 새 심의 규칙 8대 3 의결(본안 통과와 구분). 현 의회 회기는 27.1.3까지 <span style="font-size:9px;color:var(--ink-3)">[미 하원 규칙위·서기국]</span><br>
       • <b>중국 공고 제63호 시행 (12/29)</b> ★★★ — 일부 다리형 로봇·일체형 관절·소프트웨어·기술 수출 허가제. 통제 물자로 결합될 수 없는 이족 로봇 완제품은 제외 <span style="font-size:9px;color:var(--ink-3)">[중국 상무부 26.11.30]</span><br>
       • <b>삼현 첫 출하 예정</b> ★★ — 북미 휴머노이드 고객사향 액추에이터 초도 양산분(금액·수량 비공개) <span style="font-size:9px;color:var(--ink-3)">[회사 보도자료 26.9.21]</span><br>
       • <b>NVIDIA GR00T 레퍼런스 로봇 출시 예정</b> ★★ — Unitree H2 Plus + Jetson Thor. 회사 일정은 '26년 말', 12.14 조회 기준 출시 발표 없음 <span style="font-size:9px;color:var(--ink-3)">[NVIDIA 26.6.1]</span></div>

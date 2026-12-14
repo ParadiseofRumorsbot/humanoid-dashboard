@@ -77,7 +77,7 @@ a{color:inherit}
 </style>
 <script>
 const DATA = [
-  { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
+  { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor·GR00T·Cosmos', note: 'GR00T 2 월드 액션 모델 공개(26.11). 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
   { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자' },
   { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위' },
   { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)' },
@@ -86,8 +86,8 @@ const DATA = [
   { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주. 관절 시스템 통합 공급' },
   { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주. 고객 집중도 리스크' },
   { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주' },
-  { company: 'Allegro MicroSystems', ticker: 'ALGM', layer: '제어', parts: '48V 게이트드라이버·TMR 각도/위치센서·In-Phase 전류센서', note: '관절 FOC 피드백+안전(OCP) IC. 자기센싱 #1. MCU·FET·모터 미생산. 휴머노이드 ~$150/대 [자체추정]' },
-  { company: 'Vishay Precision', ticker: 'VPG', layer: '인지', parts: 'strain-gauge 관절 토크센서·6축 F/T·촉각(e-skin)', note: '관절 출력토크 직접측정(외측 루프). 美 2개 고객 design-in. 대당 $150~500 [자체추정]' },
+  { company: 'Allegro MicroSystems', ticker: 'ALGM', layer: '제어', parts: '48V 게이트드라이버·TMR 각도/위치센서·In-Phase 전류센서', note: '관절 FOC 피드백+안전(OCP) IC. 자기센싱 #1. MCU·FET·모터 미생산. 대당 추정은 아래 표 참조' },
+  { company: 'Vishay Precision', ticker: 'VPG', layer: '인지', parts: 'strain-gauge 관절 토크센서·6축 F/T·촉각(e-skin)', note: '관절 출력토크 직접측정(외측 루프). 美 2개 고객 design-in. 대당 추정은 아래 표 참조' },
 ];
 const $ = s => document.querySelector(s);
 function render() {

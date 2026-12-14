@@ -168,13 +168,13 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
       <div class="v2-result-box"><div class="v2-label">2030 총 매출</div><div class="v2-value" id="v2_r_rev">-</div><div class="v2-sub" id="v2_r_revKRW">-</div></div>
       <div class="v2-result-box"><div class="v2-label">2030 기업가치</div><div class="v2-value" id="v2_r_ev">-</div><div class="v2-sub">PSR 적용</div></div>
       <div class="v2-result-box v2-hl"><div class="v2-label">현재가치 (PV)</div><div class="v2-value" id="v2_r_pv" style="color:#F8B739">-</div><div class="v2-sub">할인율 적용</div></div>
-      <div class="v2-result-box"><div class="v2-label">HMG 귀속 (<span id="v2_r_hmgPctLabel">100%</span>)</div><div class="v2-value" id="v2_r_hmg">-</div><div class="v2-sub" id="v2_r_hmgSub">BD 완전 자회사(소뱅 인수 완료)</div></div>
+      <div class="v2-result-box"><div class="v2-label">HMG 귀속 (<span id="v2_r_hmgPctLabel">100%</span>)</div><div class="v2-value" id="v2_r_hmg">-</div><div class="v2-sub" id="v2_r_hmgSub">BD 100% 귀속 가정</div></div>
     </div>
     <div style="display:flex;gap:6px;margin-top:10px;margin-bottom:6px;flex-wrap:wrap">
-      <button class="scenario-btn on" id="hmg_btn_curr" onclick="setHmgScenario('current',this)">완전자회사 100%</button>
+      <button class="scenario-btn on" id="hmg_btn_curr" onclick="setHmgScenario('current',this)">100% 귀속 가정</button>
       <button class="scenario-btn" id="hmg_btn_si" onclick="setHmgScenario('si',this)">Pre-IPO SI 유치 ~90%</button>
     </div>
-    <div class="v2-note" id="v2_hmg_note">* 환율 1,450원/$. 2026.6 소뱅 풋옵션 9.65% 인수 완료 → 현대차그룹 100%. HMG Global 56.3% + 정의선 22.5% + 글로비스 11.25% + 소뱅 인수분 9.65% = 100%</div>
+    <div class="v2-note" id="v2_hmg_note">* 환율 1,450원/$. 시뮬레이션 지분 가정(실제 안분과 구분) — HMG Global 56.3% + 정의선 22.5% + 글로비스 11.25% + 잔여지분 9.65% = 99.70%. 그룹별 최종 안분 미확인</div>
     </div>
 
     <!-- ② 모비스 -->
@@ -224,9 +224,9 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
       <div class="v2-result-box"><div class="v2-label">기존 매출 대비</div><div class="v2-value" id="v2_r_mobisPct">-</div><div class="v2-sub">60조원 기준</div></div>
       <div class="v2-result-box"><div class="v2-label">BD 지분 귀속</div><div class="v2-value" id="v2_r_mobisShare">-</div><div class="v2-sub">HMG Global 20% → BD PV의 11.3%</div></div>
       <div class="v2-result-box v2-hl"><div class="v2-label">적정 시총 추정</div><div class="v2-value" id="v2_r_mobisTotal" style="color:#FF6B6B">-</div><div class="v2-sub">기존OP×PER + 로봇PSR + 지분</div></div>
-      <div class="v2-result-box"><div class="v2-label">vs 현 시총 <span id="v2_r_mobisCur">44.32</span>조</div><div class="v2-value" id="v2_r_mobisUp">-</div><div class="v2-sub">업사이드</div></div>
+      <div class="v2-result-box"><div class="v2-label">vs 모델 기준 시총 <span id="v2_r_mobisCur">44.32</span>조</div><div class="v2-value" id="v2_r_mobisUp">-</div><div class="v2-sub">업사이드</div></div>
     </div>
-    <div class="v2-note">* 현 시총: 현대모비스 63.24조원 (2026.06.02 KRX). BD PV는 상단 시뮬레이터 연동. 기존사업 PER 8배 · 로봇 PSR 9배(보수화). [자체추정]<br>※ Corp Day(2026.05.28): 액추에이터 31개(손가락 제외) = Atlas 원가의 <b>~60%</b>, 모비스 HW원가 70%+ 공급 목표. BD $15~20만은 <b>서비스·유지보수 포함가</b> → 본 시뮬의 ASP×원가율 "제조원가"는 서비스분 포함이라 액추에이터 BOM 34.5%가 실질 HW원가 기준 ~60%로 보정됨.</div>
+    <div class="v2-note">* 모델 기준 시총 현대모비스 44.32조원 (2026.07.08 KRX). BD PV는 상단 시뮬레이터 연동. 기존사업 PER 8배 · 로봇 PSR 9배(보수화). [자체추정]<br>※ Corp Day(2026.05.28): 액추에이터 31개(손가락 제외) = Atlas 원가의 <b>~60%</b>, 모비스 HW원가 70%+ 공급 목표. BD $15~20만은 <b>서비스·유지보수 포함가</b> → 본 시뮬의 ASP×원가율 "제조원가"는 서비스분 포함이라 액추에이터 BOM 34.5%가 실질 HW원가 기준 ~60%로 보정됨.</div>
 
     <div style="margin-top:14px;border-top:1px dashed var(--line);padding-top:12px">
       <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin-bottom:8px">참고 ⓐ Atlas 원가 BOM — 1만대 양산 가정 <span style="font-weight:400">[자체추정]</span></div>
@@ -249,7 +249,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
           <tr><td style="padding:5px 8px;font-weight:700">총계</td><td></td><td></td><td style="text-align:right;padding:5px 8px;font-family:var(--mono);font-weight:700;color:#FF6B6B">$50,991</td></tr>
         </tbody>
       </table></div>
-      <div style="font-size:9px;color:var(--ink-3);margin:0 0 12px">* 데이터센터 감가상각 = 블랙웰 5만장 중 1/3 사용 가정. 회전형 액추에이터 단가 $561은 BD 전용 추정(중국산 모듈 $140~210 대비 고가). HW 소계 기준 액추에이터 ≈ 78.6%, 데이터센터 포함 총계 기준 ≈ 34%. [자체추정] · 31개 수주 확정 보도(26.07)로 대수 가정 뒷받침 [언론종합]</div>
+      <div style="font-size:9px;color:var(--ink-3);margin:0 0 12px">* 데이터센터 감가상각 = 블랙웰 5만장 중 1/3 사용 가정. 회전형 액추에이터 단가 $561은 BD 전용 추정(중국산 모듈 $140~210 대비 고가). HW 소계 기준 액추에이터 ≈ 78.6%, 데이터센터 포함 총계 기준 ≈ 34%. [자체추정] · 대당 31개 단독 공급은 업계 전망(26.07 보도). 회사 표현은 약 30개이며 수주 수량 확정 공시 미확인</div>
 
       <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin-bottom:8px">참고 ⓑ 현대모비스 아틀라스向 매출추정 — 납품비중 60%·환율 1,450원 <span style="font-weight:400">[자체추정]</span></div>
       <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:10.5px">
@@ -274,7 +274,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
     <div style="border-top:2px solid var(--line);padding-top:14px;margin-top:20px">
       <div style="font-family:var(--mono);font-size:10px;color:#6C5CE7;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:4px">▼ 액추에이터 원가 연동</div>
       <div style="font-family:var(--mono);font-size:10px;color:#6C5CE7;text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:10px">③ 감속기사 밸류에이션 (모비스 연동)</div>
-      <div style="font-size:11px;color:var(--ink-2);margin-bottom:12px">Atlas 바디 감속기는 <b>유성(planetary) 2종</b>(토크 차이)이며 <b>모비스가 내재화</b>(부분품만 외주). 손/그리퍼는 하모닉(미공개·별도). 한국 외부 감속기사는 ①네오오토(유성 부분품·모비스 외주) ②에스비비(손/그리퍼 하모닉, 미공개)로 보수적으로 산출. <span style="color:var(--ink-3)">출처: 현대모비스 Corp Day(2026.05.28)·네오오토 사업보고서(2026.03.19)</span></div>
+      <div style="font-size:11px;color:var(--ink-2);margin-bottom:12px">Atlas 바디 감속기는 <b>유성(planetary) 2종</b>(토크 차이)이며 <b>모비스가 내재화</b>(부분품만 외주). 손/그리퍼 하모닉은 시나리오 가정(양산 방식 미확인). 한국 외부 감속기사는 ①네오오토(유성 부분품·모비스 외주) ②에스비비(손/그리퍼 하모닉, 미공개)로 보수적으로 산출. <span style="color:var(--ink-3)">출처: 현대모비스 Corp Day(2026.05.28)·네오오토 사업보고서(2026.03.19)</span> · GR3 방식 채택 시 손의 하모닉 수요는 미미할 수 있음 [자체추정]</div>
     <div class="v2-grid2">
       <div class="v2-slider-group">
         <div class="v2-slider-label"><span>감속기 BOM 비중 (액추에이터 내)</span><span class="v2-val" id="v2_v_gearBom">72%</span></div>
@@ -300,9 +300,9 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
         <div style="font-size:9px;color:var(--ink-3)">Corp Day(2026.05.28): "둘 다 유성, 토크 차이"</div>
       </div>
       <div style="background:rgba(255,107,107,0.06);border-left:3px solid #FF6B6B;border-radius:0 8px 8px 0;padding:10px 12px">
-        <div style="font-family:var(--mono);font-size:9px;color:#FF6B6B;font-weight:700;margin-bottom:3px">손/그리퍼 = 하모닉 (미공개·별도)</div>
-        <div style="font-family:var(--mono);font-size:14px;font-weight:700">개발중</div>
-        <div style="font-size:9px;color:var(--ink-3)">3지→4지 · 바디 31개 액추에이터에서 제외</div>
+        <div style="font-family:var(--mono);font-size:9px;color:#FF6B6B;font-weight:700;margin-bottom:3px">손/그리퍼 = GR3 관절 직접 구동 · 양산 적용 미확인</div>
+        <div style="font-family:var(--mono);font-size:14px;font-weight:700">4지·13자유도</div>
+        <div style="font-size:9px;color:var(--ink-3)">3지→4지(GR3, 26.10 공개) · 바디 31개 액추에이터에서 제외</div>
       </div>
     </div>
 
@@ -329,7 +329,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
     <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;margin-bottom:8px">
       <div class="v2-slider-label"><span>🔴 에스비비테크 — 손/그리퍼 하모닉 침투율 (미공개)</span><span class="v2-val" id="v2_v_sbbPen">50%</span></div>
       <input type="range" id="v2_s_sbbPen" min="0" max="100" step="5" value="50" oninput="calcV2()" style="width:100%">
-      <div style="font-size:9px;color:var(--ink-3);margin-top:2px">국내 하모닉 1위 · Atlas 손/그리퍼 감속 미공개 → 시나리오 A(하모닉)면 노출, B(볼·리드 스크루)면 노출 0 · 글로벌 코봇·타 휴머노이드 노출</div>
+      <div style="font-size:9px;color:var(--ink-3);margin-top:2px">국내 하모닉 1위 · Atlas 손/그리퍼 감속 미공개 → 시나리오 A(하모닉)면 노출, B(볼·리드 스크루)면 노출 0 · 글로벌 코봇·타 휴머노이드 노출 · GR3 방식 채택 시 손의 하모닉 수요는 미미할 수 있음 [자체추정]</div>
     </div>
 
     <div style="overflow-x:auto;margin-top:14px">
@@ -340,7 +340,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
           <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">유효 M/S</th>
           <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">귀속 매출</th>
           <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">밸류 (PSR)</th>
-          <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">현 시총</th>
+          <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">모델 기준 시총</th>
           <th style="text-align:right;padding:6px 8px;font-family:var(--mono);font-size:9px">비교</th>
         </tr></thead>
         <tbody>
@@ -381,7 +381,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
         </tr></tfoot>
       </table>
     </div>
-    <div class="v2-note">* Atlas 바디 액추에이터 = 유성 2종(토크 차이), 모비스 기어 내재화(부분품만 SCM) — 현대모비스 Corp Day(2026.05.28). 한국 외부 감속기사 노출: 네오오토=유성 부분품(모비스 외주, 사업보고서 2026.03.19) · 에스비비=손/그리퍼 하모닉(미공개) · 에스피지=Atlas 미채택(타 로봇). 현 시총: 에스비비 2,222억·에스피지 1.47조·네오오토 1,455억(2026.07.08 KRX). [자체추정]</div>
+    <div class="v2-note">* Atlas 바디 액추에이터 = 유성 2종(토크 차이), 모비스 기어 내재화(부분품만 SCM) — 현대모비스 Corp Day(2026.05.28). 한국 외부 감속기사 노출: 네오오토=유성 부분품(모비스 외주, 사업보고서 2026.03.19) · 에스비비=손/그리퍼 하모닉(미공개) · 에스피지=Atlas 미채택(타 로봇). 모델 기준 시총: 에스비비 2,222억·에스피지 1.47조·네오오토 1,455억(2026.07.08 KRX). [자체추정] · GR3 방식 채택 시 손의 하모닉 수요는 미미할 수 있음 [자체추정]</div>
 
     <!-- 네오오토 기술력·CAPA -->
     <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;margin-top:12px;border-left:3px solid #8577e6">
@@ -444,7 +444,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
       <summary>📐 밸류에이션 로직 (계산 방법)</summary>
       <div class="logic-body">
         <div class="logic-formula">SOTP 적정 시총 = A(본업 5-Part) + B(AI 팩토리 × 귀속률) + C(Physical AI OS · ARC)
-업사이드 = (SOTP − 현재 시총 35.3조) / 35.3조</div>
+업사이드 = (SOTP − 모델 기준 시총 35.3조) / 35.3조</div>
         <h4>[A] 본업 SOTP — 5개 부문 합산</h4>
         본업을 <b>플랫폼 · 파이낸셜 · 웹툰 · 엔터프라이즈 · LY</b> 5개 부문으로 나눠 각각 평가하고 합산함. (1) 플랫폼의 34.2조는 <b>AIDC 부각 전 본업 시장가치 ~35조와 사실상 일치</b>해 리레이팅 가정이 없는 앵커 역할을 함. A는 3개 시나리오 공통 고정값이며, 시나리오 스윙은 B·C에서만 발생함.
         <div class="logic-formula">(1) 플랫폼      = 8,042.3 × OPM 35% × (1−세율 24%) × P/E 16.0x  = 34,228.0십억
@@ -457,7 +457,7 @@ details.logic .logic-body h4{font-family:var(--mono);font-size:11px;color:var(--
 ※ 리포트 원표는 (4)에 AIDC 포함 8,667.0십억 → A 52,206.8십억(52.21조). 본 모델은 AIDC를 B로 분리</div>
         <b>(4) 엔터프라이즈의 범위 — 기존 클라우드만 (AIDC 혼입 차감):</b> 엔터프라이즈(네이버클라우드) 부문은 <b>① 기존 클라우드 ② AIDC(AI 팩토리) ③ ARC</b>로 구성되며, A의 (4)는 <b>①만</b> 반영하고 ②는 B, ③은 C에서 별도 평가함. <b>리포트의 1,926십억에는 ② AIDC가 포함</b>돼 있음(실적 2025 564.2 · 2026F ~655 대비 organic으로 도달 불가, AIDC 미반영 증권사 추정 2027F 784.7 vs 반영 추정 2,058.3 — 260710·260716 리포트 교차확인). 따라서 <b>기본 혼입 차감 1,050십억</b>(본 모델 2027 AIDC ≈ 70MW × 150억)을 빼서 ①만 남김 — 잔여 876십억은 2026F 대비 +34%로 정상 성장. 차감 0이면 AIDC가 A와 B에 이중 계상됨.
         <span style="color:var(--ink-3)">멀티플 정합성: (4)는 매출 대비 <b>4.5x</b>, B 레이어는 Phase1 유효 약 <b>1.8x</b>(270억/MW ÷ 150억 = 1.8x × 확률 100% × 귀속 100% — 260803 구조 반영, 증분은 확률 45%로 0.8x). 같은 AIDC 매출을 리포트는 본 모델 Phase1 대비 약 2.5배 후하게 평가하며, 혼입 차감 1.05조 이동으로 A −4.7조 / B +1.9조 순효과 −2.8조가 발생함.</span>
-        <b>주식수 차이:</b> 원 리포트는 156,852천주(증자 전)로 적정주가 332,752원을 산출하나, 본 모델은 <b>159,411천주</b>(8/3 자사주 소각 + 11/20 유증 반영, FX 1,500 기준)를 사용하므로 동일 A 합계라도 주당 가치가 다소 낮게 나옴.
+        <b>주식수 차이:</b> 원 리포트는 156,852천주(증자 전)로 적정주가 332,752원을 산출하나, 본 모델은 <b>159,411천주</b>(8/3 소각 후 유증 시뮬레이션, 실제 납입 전 가정, FX 1,500 기준)를 사용하므로 동일 A 합계라도 주당 가치가 다소 낮게 나옴.
         <h4>[B] AI 팩토리 — GPU 클라우드(네오클라우드)</h4>
         GPU를 개별 기업이 직접 구축하는 대신 <b>클라우드에서 필요한 만큼 빌려쓰는(GPUaaS)</b> 모델. 전력(MW) 규모에서 매출을 산출하고 <b>EBITDA × EV/EBITDA</b>로 평가. Phase 1(200MW)은 잠재고객 단독 계약 의사로 실현 확률이 높고, 1GW까지의 증분은 자본조달 과제로 낮은 확률 적용.
         <div class="logic-formula">매출 = 전력(MW) × MW당 매출
@@ -468,16 +468,16 @@ B = [Phase1 EBITDA × EV/EBITDA × 확률(高) × 귀속률 100%]
         <div class="logic-formula">자산 보유형(비교): 108억 × EBITDA 55% × 9배 = 534.6억 EV/MW − 부채 364억(레버리지 70%) = 170.6억/MW
 네이버 OpCo(리스): 108억 × EBITDA 20% × 9배 = 194.4억/MW (부채 0 — GPU 자산·부채는 SPV 귀속)</div>
         <b>OpCo 마진을 20%로 두는 이유:</b> 비교치의 EBITDA 55%는 GPU를 <b>직접 보유</b>하는 주체 기준임(투하자본 520억/MW, 레버리지 70%). 네이버는 260727 IR에서 확인된 대로 SPV에서 GPU를 <b>임차</b>하고 컴퓨팅 비용을 매출원가로 인식하므로, 리스료 차감 후 마진은 이보다 크게 낮음. 대신 자산·부채를 지지 않아 EV→Equity 부채 차감이 불필요함. <span style="color:var(--ink-3)">리스 구조가 부채 원리금을 영업비용으로 치환한 것이므로 위 두 경로가 170억 vs 194억으로 수렴하는 것이 정상임(교차검증 통과). <b>비용 스택 분해(260723 PSP 딜 실측으로 최초 확보)</b>: MW당 비용 120억 중 콜로 셸 임차 ~28~36억($1.86~2.37/W/yr, HUT·WULF 15년 계약 실측) + GPU 리스료·운영비 ~85~90억 — 마진 20% 가정의 하부 구조가 실측과 정합.</span>
-        <b>귀속률 — 260803 공식 사업구조안으로 확정:</b> 회사 공식 '1단계 200MW 사업 구조(안)'(260803) 기준, 네이버는 <b>AI팩토리 운영사(OpCo)를 100% 지분으로 연결</b>하고 고객 매출을 <b>100% 인식</b>하며 SPV에 컴퓨팅 비용(1MW당 $x)을 지급함. SPV는 <b>브룩필드가 최대 $9B 투자로 대주주</b>(네이버 비연결)이고 운영사는 <b>필요시 소수 지분</b>만 가짐. 따라서 B의 스프레드는 구간 구분 없이 <b>네이버에 100% 귀속</b>됨.
+        <b>귀속률 — 26.8.3 구조안 기준 모델 가정:</b> 회사 공식 '1단계 200MW 사업 구조(안)'(260803) 기준, 네이버는 <b>AI팩토리 운영사(OpCo)를 100% 지분으로 연결</b>하고 고객 매출을 <b>100% 인식</b>하며 SPV에 컴퓨팅 비용(1MW당 $x)을 지급함. 26.10.27 브룩필드와 인프라 계약 체결. 네이버클라우드 사용료에 최대 8년 지급보증(네이버 발표). 애셋코는 네이버 연결 대상이라고 설명(26.11.12 실적발표 보도). 모델의 귀속률·부채 처리는 8월 가정 유지.
         <span style="color:var(--ink-3)">증분(200MW 초과) 구간은 공식 도식의 명시 범위 밖이나, 스프레드가 SPV 지분과 무관하게 운영사(네이버 100%)에 귀속되는 구조 논리상 동일하게 100%를 적용하고 리스크는 실현 확률(45%)로만 반영함. 증분에서 별도 JV 구조가 등장하면 하향 조정 필요.</span>
-        <b style="color:#00B894">[확정 260803]</b> 지분 소스 이력: (1) 260615 설명회 “JV 50%+” → (2) 260703 탐방 “소수지분·비연결” → (3) 260727 IR “거의 100%로 연결” → <b>(4) 260803 공식 도식이 (3)을 확정</b>(운영사 100% 연결·SPV 비연결). 본 모델은 260728~260802 동안 (1)을 채택했으나 <b>260803 (4) 기준으로 귀속률 100%로 상향</b>함.
-        <b>CoreWeave 비교 앵커:</b> NVIDIA가 지분투자한 순수 네오클라우드. <b>네이버와 동일 시점(2026.07.27)</b> 시총 $39.22B / 약 850MW = <b>692억원/MW</b>(FX 1,500 기준). 네이버 AI 팩토리 MW에 트랜스플랜트해 PSR 방식의 현실성 점검. 단 CoreWeave는 순차입금 $32.9B(EV의 46%)를 지고 있어 <b>EV 기준으로는 1,272억원/MW</b>이며, 네이버는 GPU 자산·부채가 SPV에 귀속되는 오프밸런스 구조이므로 <b>시총 기준 앵커가 비교 가능성이 높음</b>.
+        <b style="color:#00B894">[8월 구조안 이력 · 10월 계약 이후 연결 범위 변경]</b> 지분 소스 이력: (1) 260615 설명회 “JV 50%+” → (2) 260703 탐방 “소수지분·비연결” → (3) 260727 IR “거의 100%로 연결” → <b>(4) 260803 공식 도식이 (3)을 확정</b>(운영사 100% 연결·SPV 비연결). 본 모델은 260728~260802 동안 (1)을 채택했으나 <b>260803 (4) 기준으로 귀속률 100%로 상향</b>함.
+        <b>CoreWeave 비교 앵커:</b> NVIDIA가 지분투자한 순수 네오클라우드. <b>네이버와 동일 시점(2026.07.27)</b> 시총 $39.22B / 약 850MW = <b>692억원/MW</b>(FX 1,500 기준). 네이버 AI 팩토리 MW에 트랜스플랜트해 PSR 방식의 현실성 점검. 단 CoreWeave는 순차입금 $32.9B(EV의 46%)를 지고 있어 <b>EV 기준으로는 1,272억원/MW</b>이며, 네이버 애셋코 연결에 따라 부채와 장비 상각을 포함한 비교가 필요함.
         <h4>[C] Physical AI OS — ARC (CoreWeave에 없는 프리미엄)</h4>
         NVIDIA는 파운데이션 모델(GR00T)·시뮬(Isaac)까지만 제공하고 <b>다수 로봇을 현장에서 운영·관제하는 OS는 빈 칸</b>. 이 자리를 네이버 ARC(멀티로봇 인텔리전스)가 채움. CoreWeave(순수 클라우드)에는 없는 차별적 가치.
         <div class="logic-formula">ARC 매출 = 연결 로봇 대수 × 대당 ARPU(OS 수수료 + GPU 클라우딩)
 C = ARC 매출 × PSR × 실현확률</div>
         <b>플라이휠:</b> ARC에 로봇이 연결될수록 → 네이버클라우드 GPU·인프라 매출 증가. 로봇 사업부 + 클라우드 사업부 동시 보유(브레인리스 구조)로만 가능 — 순수 로봇사·순수 클라우드는 불가. <b>사우디 소버린 수출(슈퍼앱·디지털트윈·클라우드 MOU)</b>은 본 모델에 미반영된 추가 옵션.
-        <div class="note" style="margin-top:14px">* <b>환율 1,500원/$ 가정</b>(260727 유증 공시는 1,480.9 잠정 적용) · 현재 시총 35.3조(2026.07.27 종가) · 발행주식 <b>159,411천주</b>(8/3 자사주 4,901,094주 소각 + 11/20 유증 7,334,963주 반영 — 유증 신주수는 $1.0B ÷ 204,500원으로 환율에 따라 변동) · 2025E FCF ~2.0조. 모든 수치는 가정 기반 추정치. 출처: Naver IR(2026.06.08)·260615 신사업 설명회·260703 탐방·260727 IR 통화·260727 DART 공시 3건·리포트 SOTP 표·CoreWeave 시장데이터·글로벌 PSP 커버리지(260723, 셸 단가·임차료·딜 경제성 벤치)·자체추정.</div>
+        <div class="note" style="margin-top:14px">* <b>환율 1,500원/$ 가정</b>(260727 유증 공시는 1,480.9 잠정 적용) · 모델 기준 시총 35.3조(2026.07.27 종가) · 모델 159,411천주(당초 FX 가정). 실제 신주 6,558,435주(11.6 공시) · 2025E FCF ~2.0조. 모든 수치는 가정 기반 추정치. 출처: Naver IR(2026.06.08)·260615 신사업 설명회·260703 탐방·260727 IR 통화·260727 DART 공시 3건·리포트 SOTP 표·CoreWeave 시장데이터·글로벌 PSP 커버리지(260723, 셸 단가·임차료·딜 경제성 벤치)·자체추정.</div>
       </div>
     </details>
 
@@ -573,7 +573,7 @@ C = ARC 매출 × PSR × 실현확률</div>
         </div>
       </div>
       <div class="derived">
-        <b>(2) 파이낸셜:</b> 기업가치 <span id="nv_d_finEv">4,936.0</span>십억 × 지분율 <b>69.0%</b> = <b><span id="nv_d_finVal">3,405.8십억</span></b> <span style="color:var(--ink-3)">(2025.11 두나무와의 주식 교환 결정 시 평가받은 기업가치 적용. ⚠️ 교환 일정 12/31로 지연 중(260710 리포트) — 교환 무산·재협상 시 하향 리스크)</span><br>
+        <b>(2) 파이낸셜:</b> 기업가치 <span id="nv_d_finEv">4,936.0</span>십억 × 지분율 <b>69.0%</b> = <b><span id="nv_d_finVal">3,405.8십억</span></b> <span style="color:var(--ink-3)">(2025.11 두나무와의 주식 교환 결정 시 평가받은 기업가치 적용. 주식교환 예정일 27.3.31로 변경(26.10.7 정정공시 관련 보도) — 무산·재협상 위험)</span><br>
         <b>(3) 웹툰:</b> 시총 <span id="nv_d_webtoonMc">1,860.0</span>십억(\$1.24B × FX 1,500) × 지분율 <b>63.3%</b> × (1−할인율 <b>40%</b>) = <b><span id="nv_d_webtoonVal">706.4십억</span></b> <span style="color:var(--ink-3)">(현재가 반영 · 자회사 상장 할인 · 원 리포트는 내재 FX 1,463 적용해 1,814.2십억)</span><br>
         <b>(5) LY:</b> 시총 <span id="nv_d_lyMc">26,788.5</span>십억(≈¥3,000B) × A홀딩스의 LY 지분 <b>64.7%</b> × NAVER의 A홀딩스 지분 <b>50.0%</b> × (1−할인율 <b>40%</b>) = <b><span id="nv_d_lyVal">5,199.6십억</span></b>
       </div>
@@ -593,7 +593,7 @@ C = ARC 매출 × PSR × 실현확률</div>
         <div class="nv-title">② AI 팩토리 (GPU 클라우드) <span class="nv-badge" style="background:#00B894;color:#fff">MW → 매출 → EBITDA → EV/EBITDA</span></div>
         <div class="desc">200MW(Phase 1, 2028 확보) → 1GW(5~6년). GPUaaS '빌려쓰는' 모델. Phase 1은 잠재고객 단독 계약 의사로 가시성 高, 증분은 자본조달 과제로 확률 低. <b>밸류 방식을 PSR → EV/EBITDA로 전환</b>(네오클라우드 표준 방법론 정합).</div>
         <div style="font-family:var(--mono);font-size:10px;color:#00B894;font-weight:600;margin:12px 0 8px">PHASE 1 — 200MW (2028, 확보 완료)</div>
-        <div class="info" style="border-left-color:#00B894;background:rgba(0,184,148,0.06)"><b style="color:#00B894">Phase 1 확률 100%(Base) 근거 [자체추정]:</b> 200MW 앵커 고객을 <b>엔트로픽으로 강하게 추정</b>함. 뒷받침 — 260615 설명회 "엔트로픽·구글·xAI와 신규 계약(약 3년) 논의", 260716 리포트 "단일 고객이 200MW 이상 원함, 미국 빅테크 추정", 엔트로픽은 자체 DC 없이 외부 캐파 의존 + 아시아 리전 수요. <span style="color:var(--ink-3)">(구 근거였던 '전략적투자자 = OpCo $1B 파트너' 가정은 260803 공식 도식으로 소멸 — 전략적 파트너는 엔비디아이며 네이버 본체 유증으로 확정.)</span> 반증 조건: 수주공시의 고객사명.</div>
+        <div class="info" style="border-left-color:#00B894;background:rgba(0,184,148,0.06)">Phase 1 확률 100%는 모델 가정. 26.11.12 공개된 첫 계약은 미국 AI 추론 기업 20MW(고객명 비공개, 언론 보도 기준). 200MW 중 나머지 180MW 계약은 별도 확인 필요.</div>
         <div class="grid2">
           <div class="slider-group">
             <div class="slider-label"><span>Phase 1 전력 (MW)</span><span class="val" id="nv_v_p1mw">200MW</span></div>
@@ -650,7 +650,7 @@ C = ARC 매출 × PSR × 실현확률</div>
             <div class="slider-range"><span>0%</span><span>100% (구조 논리 준용)</span></div>
           </div>
         </div>
-        <div class="warn" style="border-left-color:#00B894"><b style="color:#00B894">✅ 260803 공식 확정 — 귀속률 100%로 상향:</b> 회사 공식 '1단계 200MW 사업 구조(안)' 공개 — 네이버가 <b>AI팩토리 운영사(OpCo)를 100% 지분으로 연결</b>, 고객 매출 <b>100% 인식</b>·SPV에 컴퓨팅 비용 지급. SPV는 <b>브룩필드 최대 $9B 투자로 대주주</b>(네이버 비연결·오프밸런스), 운영사는 <b>필요시 소수 지분</b>만. 구 260615 'JV 50%+1주' 해석과 260727 IR '거의 100%' 중 <b>후자가 맞았음이 확인</b>돼 Phase1·증분 귀속률을 100%로 상향함(증분은 공식 도식 범위 밖이라 구조 논리 준용 — 별도 JV 등장 시 하향). 슬라이더는 민감도 점검용으로 유지.</div>
+        <div class="warn" style="border-left-color:#00B894">26.10.27 브룩필드와 인프라 계약 체결. 네이버클라우드 사용료에 최대 8년 지급보증(네이버 발표). 애셋코는 네이버 연결 대상이라고 설명(26.11.12 실적발표 보도). <b>계산은 8월 구조안 기준</b> — 운영사 귀속률 100%, 애셋코 부채 미차감. 연결 손익과 순부채 재검토 필요.</div>
         <div class="info" style="border-left-color:#00B894;background:rgba(0,184,148,0.06)"><b style="color:#00B894">MW당 매출 — 시나리오로 분리한 이유:</b> 이 항목이 B 레이어 최대 스윙 팩터이며 소스 간 2배 차이가 존재함. <b>Bear 108억</b> = CoreWeave 실적 역산(LTM Revenue $6.23B ÷ 850MW = $7.33M/MW) 및 네오클라우드 벤치 $7~9M/MW 하단 — 두 독립 소스가 일치. <b>Bull 200억</b> = 네이버 IR 260703 자체 제시치(1GW 환산 20~25조), 단 원문이 "코로+네오클 혼합"·"이해 편의상 제시치"라 명시했고 260727에 200MW 전량 GPUaaS로 확정되며 혼합 전제는 무효화됨. <b>Base 150억</b> = 중간값. <b>교차검증(260716 리포트)</b>: 신규 클라우드 2030E 매출 12.44조 · 가정(1단계 200 + 3단계 250 완판 + 세종 270×60%×80% + 신규 50MW) 유효 ~630MW → <b>약 197억/MW</b> — Bull 200억을 지지하는 증권사 독립 추정. 동 리포트 OPM 15% 전망은 Bear 마진과 일치. <span style="color:var(--ink-3)">260615 설명회의 “xAI와 현 시세 대비 약 3배 높은 가격에 장기계약 논의”는 상단을 지지하는 두 번째 소스이나, 원문이 급매 프리미엄(다음달 즉시 공급 가능 여부)을 사유로 명시했고 논의 단계라 지속 단가로 보기 어려워 Bull 근거는 IR 제시치로 유지함.</span></div>
         <div class="derived">
           <b>Phase 1 (200MW):</b> <span id="nv_d_p1mw2">200</span>MW × <span id="nv_d_revMw2">150</span>억 = 매출 <b><span id="nv_d_p1rev">3.0조</span></b> × EBITDA <span id="nv_d_p1op">0.6조</span> × EV/EBITDA <span id="nv_d_mult2">9</span>배 → 가치 <span id="nv_d_p1val">5.4조</span> × 확률 <span id="nv_d_p1prob2">80%</span> × <b>지분 <span id="nv_d_p1stake2">50</span>%</b> = <b><span id="nv_d_p1final">2.2조</span></b><br>
@@ -658,11 +658,11 @@ C = ARC 매출 × PSR × 실현확률</div>
         </div>
         <div class="derived"><b>1GW 풀가동 시 연간 손익 귀속 (확률 미적용):</b> 매출 <b><span id="nv_f_rev">15.0조</span></b> − GPU 리스료·운영비 <span id="nv_f_cost">12.0조</span> = OpCo EBITDA <b><span id="nv_f_ebitda">3.0조</span></b> → 네이버 귀속 <b style="color:#00B894"><span id="nv_f_attr">3.00조</span></b> (운영사 100% 귀속 — 260803 공식 구조)<br>
         <span style="color:var(--ink-3)">비용 12조의 구성: 콜로 셸 임차 ~0.7조(28~36억/MW, PSP 딜 실측) + GPU 리스료·운영 ~11.3조.</span><br>
-        <span style="color:var(--ink-3)">회계 표시(260803 구조): 운영사가 네이버 100% 연결이라 GPUaaS 매출·SPV 지급 비용이 연결 손익계산서에 <b>전액 표시</b>됨(비지배 차감 없음 — 구 'JV 50% 착시 주의' 문구는 폐기). SPV 손익은 필요시 소수 지분분만 지분법 영업외로 반영.</span></div>
+        <span style="color:var(--ink-3)">8월 구조안은 SPV 비연결 가정. 11.12 회사 설명에 따르면 애셋코가 연결 대상이므로 내부거래 제거와 장비 상각·실제 순부채 재검토가 필요함(언론 보도 기준).</span></div>
         <div style="background:var(--bg-2,rgba(128,128,128,0.05));border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0">
           <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin-bottom:8px">1GW 수취액·레버 분석 — 260803 구조(100% 귀속) 반영 재실측 (Base 기준, 슬라이더로 재현 가능)</div>
           <div style="font-size:11px;line-height:1.7;color:var(--ink-2)">
-            <b>투입 대비 수익률(260803 구조):</b> 스프레드 귀속 연 <b>3.0조</b>(1GW 풀가동·확률 미적용, 매출 15조의 20%)는 <b>SPV 출자와 무관하게 운영사(네이버 100%)로 전액 유입</b>됨. 네이버의 자본 투입은 SPV 필요시 소수 지분뿐(금액 미공시 — 에쿼티 10% 가정 시 1.65조, 0도 유효)이라 "남의 돈으로 스프레드 전부"가 새 구조의 본질. 연 3.0조 = 시총 35.3조의 8.5%/년. 단 이 전부가 <b>브룩필드 정식계약(⑦의 ②)에 걸린 조건부</b>임.
+            <b>투입 대비 수익률(260803 구조):</b> 스프레드 귀속 연 <b>3.0조</b>(1GW 풀가동·확률 미적용, 매출 15조의 20%)는 <b>SPV 출자와 무관하게 운영사(네이버 100%)로 전액 유입</b>됨. 직접 출자 외에 사용료 지급보증도 고려해야 함. 지급보증 자체는 현금 지출이 아님(네이버 26.10.27).
           </div>
           <table style="width:100%;border-collapse:collapse;font-size:11px;margin-top:10px">
             <tr style="border-bottom:1px solid var(--line);font-family:var(--mono);font-size:10px;color:var(--ink-3)"><td style="padding:5px 8px">레버 (Base에서 단독 변경)</td><td style="padding:5px 8px;text-align:right">연 귀속</td><td style="padding:5px 8px;text-align:right">SOTP</td><td style="padding:5px 8px;text-align:right">주가</td><td style="padding:5px 8px;text-align:right">업사이드</td></tr>
@@ -672,7 +672,7 @@ C = ARC 매출 × PSR × 실현확률</div>
             <tr style="border-bottom:1px solid var(--line)"><td style="padding:5px 8px">③ OPM 20→30% (소프트웨어 스택)</td><td style="padding:5px 8px;text-align:right">4.50조</td><td style="padding:5px 8px;text-align:right">61.7조</td><td style="padding:5px 8px;text-align:right">38.7만</td><td style="padding:5px 8px;text-align:right">+75%</td></tr>
             <tr><td style="padding:5px 8px"><b style="color:#0a9c96">④ ARC Bull (200만대·200만원·PSR 20·60%)</b></td><td style="padding:5px 8px;text-align:right">3.00조</td><td style="padding:5px 8px;text-align:right"><b>98.1조</b></td><td style="padding:5px 8px;text-align:right"><b>61.6만</b></td><td style="padding:5px 8px;text-align:right"><b style="color:#0a9c96">+178%</b></td></tr>
           </table>
-          <div class="derived" style="margin-top:10px"><b>결론(260803 개정):</b> 귀속률 100% 확정으로 <b>B의 주가 기여가 +43%p로 격상</b>됨(구 구조에서는 +5~11%p 천장) — 브룩필드 정식계약·수주공시가 B 15.1조의 ON/OFF 스위치가 되면서 <b>수주 이벤트의 주가 탄력이 종전 분석 대비 크게 커짐</b>. <b>C(ARC)는 여전히 최대 스윙</b>(Bull 시 +125%p 추가)이자 계약 조건 리스크 없는 100% 네이버 몫. <span style="color:var(--ink-3)">1GW의 전략적 의미는 "남의 돈(~97%+)으로 스프레드 전부 + ARC가 올라탈 인프라 확보"로 강화됨. 미반영 상방: 1GW 초과 글로벌 확장(아태→유럽·중동), 하이퍼클로바 학습 캐파 내재화(비용 절감).</span></div>
+          <div class="derived" style="margin-top:10px">8월 가정의 민감도 — B 기여도 +43%p는 당시 가정에 따른 계산. 계약 이후 실제 공급 규모·장비 상각·연결 순부채에 따라 달라짐.</div>
         </div>
         <div style="background:var(--bg-2,rgba(128,128,128,0.05));border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0">
           <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin-bottom:8px">네오클라우드 심화 사다리 — 자산을 소유할수록 업사이드↑, 자본은 기하급수↑ (②·④는 슬라이더 실측)</div>
@@ -765,12 +765,12 @@ C = ARC 매출 × PSR × 실현확률</div>
           </div>
         </div>
         <div class="result-row">
-          <div class="result-box h-gold"><div class="label">현재 시총</div><div class="value">35.3조</div><div class="sub">2026.07.27 종가</div></div>
+          <div class="result-box h-gold"><div class="label">모델 기준 시총</div><div class="value">35.3조</div><div class="sub">2026.07.27 종가</div></div>
           <div class="result-box h-gold"><div class="label">SOTP 적정 시총</div><div class="value" id="nv_r_sotp" style="color:#F8B739">-</div><div class="sub">A+B+C</div></div>
-          <div class="result-box h-gold"><div class="label">업사이드</div><div class="value" id="nv_r_upside" style="color:#F8B739">-</div><div class="sub">vs 현재</div></div>
-          <div class="result-box"><div class="label">적정 주가</div><div class="value" id="nv_r_tp">-</div><div class="sub">159,411천주(소각·유증 반영)</div></div>
+          <div class="result-box h-gold"><div class="label">업사이드</div><div class="value" id="nv_r_upside" style="color:#F8B739">-</div><div class="sub">vs 26.7.27 기준</div></div>
+          <div class="result-box"><div class="label">적정 주가</div><div class="value" id="nv_r_tp">-</div><div class="sub">159,411천주(8월 모델 가정)</div></div>
         </div>
-        <div class="derived"><b>옵션 구조 분해 — "확실한 층"과 "옵션"의 구분:</b> 본업+B만(C 제외) = <b><span id="nv_x_excSotp">38.7조</span> · <span id="nv_x_excTp">24.3만원</span> · <span id="nv_x_excUp">+10%</span></b> ← 실체 높은 층(본업 시장검증 + B 계약 임박). C(ARC) <span id="nv_x_cVal">4.05조</span>는 옵션(+<span id="nv_x_cUp">11</span>%p 기여, 확률 45% 가중). <span style="color:var(--ink-3)">현 시총 35.3조 = 본업 35.0조 + 0.3조 — 시장은 B·C 합계 <span id="nv_x_bcSum">19.2조</span> 중 약 2%만 반영 중(260803 귀속 100% 기준). 즉 다운사이드는 본업 앵커가 받치고, B 실현만으로 +42%, C는 현재가에 사실상 공짜로 딸려오는 콜옵션(Bull 행사 시 +178%).</span></div>
+        <div class="derived"><b>옵션 구조 분해 — "확실한 층"과 "옵션"의 구분:</b> 본업+B만(C 제외) = <b><span id="nv_x_excSotp">38.7조</span> · <span id="nv_x_excTp">24.3만원</span> · <span id="nv_x_excUp">+10%</span></b> ← 8월 모델 가정(인프라 계약 10.27 체결). C(ARC) <span id="nv_x_cVal">4.05조</span>는 옵션(+<span id="nv_x_cUp">11</span>%p 기여, 확률 45% 가중). <span style="color:var(--ink-3)">모델 시총 35.31조는 26.7.27 기준. B·C 합계 <span id="nv_x_bcSum">19.2조</span>는 이후 계약과 애셋코 연결에 따른 가치 변화를 반영하지 않음.</span></div>
         <div class="note">* SOTP = A(본업 5-Part) + B(AI팩토리 EBITDA×EV/EBITDA×확률×<b>귀속률 100%</b> — 260803 공식 구조) + C(ARC PSR×확률). A 채택값 <b>35.0조는 AIDC 부각 전 본업이 시장에서 실제 받던 가격(시장가치 앵커)</b>이며, 5-Part 이론가 45.54조(리포트에서 AIDC 분리·기존 클라우드 PER 20배 전환)는 구성 근거·상단 참고로 병기함. 이론가 대비 −23% 할인은 리레이팅 리스크·컨글로머릿 할인의 반영이고, (1)플랫폼 34.2조는 AIDC 부각 전 본업 시장가치 ~35조와 사실상 일치하는 앵커임. 리포트 원표 그대로면 A 52.21조(AIDC를 P/S 4.5x로 A에 계상)로, 리포트 목표주가 33만원은 사실상 <b>본업 + AIDC(4.5x 전액)</b>의 값임. 본 모델은 AIDC를 B(EBITDA×9배×확률×귀속률)로 옮겨 Phase1 유효 1.8x·증분 0.8x로 평가하고, 그 위에 C(ARC)를 얹는 구조. C(ARC)는 소프트웨어·OS 사업이라 EBITDA 가시성이 없어 PSR 유지.</div>
       </div>
 
@@ -785,7 +785,7 @@ C = ARC 매출 × PSR × 실현확률</div>
       <!-- ⑥ CAPEX -->
       <div class="nv-section">
         <div class="nv-title">⑥ CAPEX · 에쿼티 투자 분석 <span class="nv-badge" style="background:#FF6B6B;color:#fff">자본 부담</span></div>
-        <div class="desc"><b>260803 공식 구조 기준 개편:</b> 200MW = $10B 규모(260615) 중 SPV 자금은 <b>브룩필드 최대 $9B(우선협상자·협의 중)</b>이 담당하고, 네이버(운영사)의 SPV 출자는 <b>"필요시 소수 지분"으로 금액 미공시</b>(0도 유효). 엔비디아 $1B는 네이버 <b>본체 유증(자금 유입)</b>이라 부담이 아님. 네이버 부담은 <b>총 CAPEX × 에쿼티 비중 × SPV 소수 지분율(아래 슬라이더, 가정)</b>로 산출함 — 구 '네이버 $1B + 전략적투자자 $1B → OpCo 에쿼티' 구조는 폐기. <b>1GW까지 $50~60B</b>(260615).</div>
+        <div class="desc">26.10.27 브룩필드 인프라 계약 체결. 아래 표는 8월 구조안의 직접 출자 민감도만 계산하며 지급보증과 연결 부채는 미반영.</div>
         <div style="background:var(--bg-2,rgba(128,128,128,0.05));border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0">
           <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin-bottom:10px">자금 사다리 — "82조를 낼 수 있나"가 아니라 "연 5천억을 낼 수 있나"가 올바른 질문</div>
           <div style="display:flex;flex-direction:column;gap:6px;font-size:11px">
@@ -811,7 +811,7 @@ C = ARC 매출 × PSR × 실현확률</div>
           <div class="slider-group">
             <div class="slider-label"><span>네이버 SPV 소수 지분 (미확정 가정)</span><span class="val" id="nv_v_spvStake">10%</span></div>
             <input type="range" id="nv_s_spvStake" min="0" max="49" step="1" value="10" oninput="calc()">
-            <div class="slider-range"><span>0% (공시상 유효)</span><span>49% (비연결 상한)</span></div>
+            <div class="slider-range"><span>0% (무출자 가정)</span><span>49% (시뮬레이션 상한)</span></div>
           </div>
         </div>
         <div class="grid2">
@@ -841,23 +841,23 @@ C = ARC 매출 × PSR × 실현확률</div>
         <div class="result-row">
           <div class="result-box"><div class="label">Phase1 CAPEX ($10B 고정)</div><div class="value" id="nv_r_p1capex">-</div><div class="sub" id="nv_r_p1capexUsd">-</div></div>
           <div class="result-box"><div class="label">네이버 Phase1 출자</div><div class="value" id="nv_r_eqInvest">-</div><div class="sub">에쿼티 × SPV 소수 지분(가정)</div></div>
-          <div class="result-box"><div class="label">엔비디아 유증 유입</div><div class="value" id="nv_r_nvIssue">1.50조</div><div class="sub">$1.0B × FX · 26.11.20 상장</div></div>
+          <div class="result-box"><div class="label">엔비디아 유증 유입</div><div class="value" id="nv_r_nvIssue">1.50조</div><div class="sub">$1.0B × FX · 모델 가정 · 실제 납입 1.3412조</div></div>
           <div class="result-box h-green"><div class="label">순 자기자본 부담</div><div class="value" id="nv_r_netBurden" style="color:#00B894">-</div><div class="sub" id="nv_r_coverage">-</div></div>
         </div>
         <div class="result-row">
           <div class="result-box"><div class="label">증분 CAPEX (→1GW)</div><div class="value" id="nv_r_incrcapex">-</div><div class="sub" id="nv_r_incrcapexUsd">-</div></div>
           <div class="result-box"><div class="label">네이버 증분 출자</div><div class="value" id="nv_r_incrEqInvest">-</div><div class="sub">에쿼티 × SPV 소수 지분(가정)</div></div>
         </div>
-        <div class="derived"><b>"SPV 소수 지분"의 의미 — 에쿼티 통장에 대한 비율(260803 구조):</b> 지분율은 소유권(에쿼티)의 비율이고 부채는 소유권이 없음. 1GW 82.5조·에쿼티 20%(16.5조) 기준 — SPV 지분 10% 가정: 네이버 <b>1.65조</b>(CAPEX의 2%) · 0%: 0조 · 49%(비연결 상한): 8.1조(9.8%). <b>스프레드 귀속(B 레이어 100%)은 이 지분율과 무관</b>하다는 것이 260803 구조의 핵심 — 지분은 SPV 손익(초기 적자 포함)의 지분법 인식에만 영향.</div>
-        <div class="note">* 이 섹션의 역할은 밸류 산출이 아니라 <b>자금 부담 가능성 점검</b>에 한정됨. 공시상 네이버 직접 투자금액(SPV 소수 지분)은 <b>미확정</b>이며 $9B은 Brookfield PF 조성 “방안이 제안된” 단계이므로, 출자 0% 시나리오도 유효함. 260615 “1GW까지 $50~60B”와 260727 공시 환산치($9B/200MW → 1GW $45B) 사이에 소스 차이가 있어 슬라이더 기본값은 260615 레인지를 따름.</div>
+        <div class="derived"><b>"SPV 소수 지분"의 의미 — 에쿼티 통장에 대한 비율(260803 구조):</b> 지분율은 소유권(에쿼티)의 비율이고 부채는 소유권이 없음. 1GW 82.5조·에쿼티 20%(16.5조) 기준 — SPV 지분 10% 가정: 네이버 <b>1.65조</b>(CAPEX의 2%) · 0%: 0조 · 49%(시뮬레이션 상한): 8.1조(9.8%). 이 계산은 8월 가정이며 애셋코 연결 효과 미반영.</div>
+        <div class="note">* 이 섹션의 역할은 밸류 산출이 아니라 <b>자금 부담 가능성 점검</b>에 한정됨. 26.10.27 계약 후 최대 8년 사용료 지급보증은 이 계산에 포함되지 않음.</div>
       </div>
 
       <!-- ⑦ 자금조달 구조 & 선결조건 -->
       <div class="nv-section">
         <div class="nv-title">⑦ 자금조달 구조 &amp; 선결조건 체크포인트 <span class="nv-badge" style="background:#FF6B6B;color:#fff">260727 공시</span></div>
-        <div class="desc">B(AI 팩토리) 밸류는 확률로 할인되지만, 실제로는 <b>$9B PF 조성 여부가 B 전체의 ON/OFF 스위치</b>임. 260727 공시 기준 계약이 체결된 것은 엔비디아 신주인수계약뿐이고, 나머지는 협의 단계임.</div>
+        <div class="desc">26.10.27 브룩필드와 인프라 계약 체결. 네이버클라우드 사용료에 최대 8년 지급보증(네이버 발표). 애셋코는 네이버 연결 대상이라고 설명(26.11.12 실적발표 보도).</div>
         <div style="background:var(--bg-2,rgba(128,128,128,0.05));border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:14px 0">
-          <div style="font-family:var(--mono);font-size:10px;color:#00B894;font-weight:600;margin-bottom:8px">자금조달·지배구조 도식 — 260803 회사 공식 '1단계 200MW 사업 구조(안)' (엔트로픽 라벨만 자체추정)</div>
+          <div style="font-family:var(--mono);font-size:10px;color:#00B894;font-weight:600;margin-bottom:8px">자금조달·지배구조 도식 — 260803 회사 공식 '1단계 200MW 사업 구조(안)' (10월 계약·11월 실적발표 반영)</div>
           <svg viewBox="0 0 780 470" style="width:100%;max-width:780px;display:block" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <marker id="nvArw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--ink-3)"/></marker>
@@ -880,7 +880,7 @@ C = ARC 매출 × PSR × 실현확률</div>
             <text x="200" y="213" font-size="11" fill="var(--ink-2)" text-anchor="middle">GPU 미보유 · 풀스택 컴퓨팅 운영</text>
             <rect x="520" y="150" width="200" height="72" rx="12" fill="rgba(128,128,128,0.08)" stroke="var(--ink-3)" stroke-width="1.4"/>
             <text x="620" y="177" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="middle">Off-takers (고객)</text>
-            <text x="620" y="197" font-size="10.5" fill="#FF6B6B" text-anchor="middle">엔트로픽 추정 [자체추정]</text>
+            <text x="620" y="197" font-size="10.5" fill="#FF6B6B" text-anchor="middle">첫 계약 20MW · 고객명 비공개</text>
             <line x1="344" y1="172" x2="516" y2="172" stroke="var(--ink-3)" stroke-width="1.6" marker-end="url(#nvArw)"/>
             <text x="430" y="163" font-size="10.5" fill="var(--ink-2)" text-anchor="middle">풀스택 컴퓨팅 제공</text>
             <line x1="516" y1="202" x2="344" y2="202" stroke="#FF6B6B" stroke-width="3" marker-end="url(#nvArwR)"/>
@@ -895,17 +895,17 @@ C = ARC 매출 × PSR × 실현확률</div>
             <rect x="60" y="310" width="280" height="72" rx="14" fill="rgba(88,166,255,0.10)" stroke="#58a6ff" stroke-width="1.8"/>
             <text x="200" y="337" font-size="15" font-weight="700" fill="var(--ink)" text-anchor="middle">SPV</text>
             <text x="200" y="357" font-size="11" fill="var(--ink-2)" text-anchor="middle">GPU·데이터센터 구입/소유 · 자금조달 주체</text>
-            <text x="200" y="373" font-size="11" fill="var(--ink-2)" text-anchor="middle">브룩필드 대주주 → 네이버 비연결 (오프밸런스)</text>
+            <text x="200" y="373" font-size="11" fill="var(--ink-2)" text-anchor="middle">네이버 연결 대상(11.12 보도)</text>
             <rect x="520" y="310" width="200" height="72" rx="12" fill="rgba(128,128,128,0.08)" stroke="var(--ink-3)" stroke-width="1.4"/>
             <text x="620" y="337" font-size="14" font-weight="700" fill="var(--ink)" text-anchor="middle">Brookfield</text>
             <text x="620" y="357" font-size="11" fill="var(--ink-2)" text-anchor="middle">최대 $9B 투자 → SPV 대주주</text>
-            <text x="620" y="373" font-size="10.5" fill="#FF6B6B" text-anchor="middle">*우선협상자 · 협의 단계</text>
+            <text x="620" y="373" font-size="10.5" fill="#FF6B6B" text-anchor="middle">*26.10.27 계약 체결</text>
             <line x1="516" y1="346" x2="344" y2="346" stroke="var(--ink-3)" stroke-width="2.2" marker-end="url(#nvArw)"/>
             <text x="430" y="337" font-size="11" font-weight="600" fill="var(--ink-2)" text-anchor="middle">최대 $9B 투자</text>
             <text x="200" y="408" font-size="10.5" fill="var(--ink-3)" text-anchor="middle">↓ GPU 구매 → NVIDIA · 부지확보/임대리스 → 데이터센터</text>
-            <text x="390" y="445" font-size="10" fill="var(--ink-3)" text-anchor="middle">260803 회사 공식 도식 재구성 — "SPV는 브룩필드 대주주 지위로 네이버 비연결 · 네이버는 SPV에 컴퓨팅 비용 지불, 고객 매출 100% 인식"</text>
+            <text x="390" y="445" font-size="10" fill="var(--ink-3)" text-anchor="middle">8월 사업구조안에 10월 계약 및 11월 연결 범위 설명 반영</text>
           </svg>
-          <div class="note" style="margin-top:8px">* 260803 공식 구조: NVIDIA $1B는 <b>네이버 본체 유증</b>(운영사·SPV 아님), SPV 자금은 브룩필드 최대 $9B(우선협상자), 운영사는 필요시 소수 지분. OpCo는 GPU를 SPV에서 리스해 자산·부채 미계상 — B 레이어 EV/EBITDA(부채 차감 불요) 논리의 근거 구조. 구 260615 'JV 50%+1주' 도식은 본 도식으로 대체됨.</div>
+          <div class="note" style="margin-top:8px">* 26.10.27 브룩필드와 인프라 계약 체결. 네이버클라우드 사용료에 최대 8년 지급보증(네이버 발표). 애셋코는 네이버 연결 대상이라고 설명(26.11.12 실적발표 보도). 계산은 8월 구조안 유지.</div>
         </div>
 
         <div class="derived"><b>돈 흐름 — 누가 내고 누가 받나 (Phase1):</b><br>
@@ -917,29 +917,29 @@ C = ARC 매출 × PSR × 실현확률</div>
         <div class="note"><b>장소 구분 — 세종 ≠ 200MW:</b> Phase1 200MW는 <b>타사 콜로 임차</b>(사업자·지역 비공개, 셸·전력은 콜로 사업자 부담)이고, <b>세종(각 세종)은 증분 구간의 2029~30 자체 증설분</b>(로드맵 200~300MW)임. 공시의 "각 세종을 첫 거점으로" 문구는 사업 거점 서술이며, 260727 IR 문답(Q10·11·13·21) 기준 200MW의 물리적 실체는 타사 콜로임. ⑥의 자체 구축 시나리오는 증분 구간에만 해당하고 200MW와는 무관함.</div>
         <div style="display:flex;flex-direction:column;gap:8px;margin:14px 0">
           <div style="background:rgba(0,184,148,0.08);border:1px solid rgba(0,184,148,0.35);border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px">
-            <div style="flex:1"><div style="font-size:12px;font-weight:700;color:#00B894">① 엔비디아 $1.0B — 네이버 본체 제3자배정 유상증자</div><div style="font-size:10.5px;color:var(--ink-2);margin-top:3px">7,241,564주(잠정) × 204,500원 = 1조 4,809억원 · 할인율 0% · 1년 의무보유 · 이사회 26.07.24</div></div>
+            <div style="flex:1"><div style="font-size:12px;font-weight:700;color:#00B894">① 엔비디아 $1.0B — 네이버 본체 제3자배정 유상증자</div><div style="font-size:10.5px;color:var(--ink-2);margin-top:3px">6,558,435주 × 204,500원 = 1조 3,412억원(11.6 납입) · 할인율 0% · 1년 의무보유 · 이사회 26.07.24</div></div>
             <div style="font-family:var(--mono);font-size:11px;font-weight:700;color:#00B894;white-space:nowrap">계약 체결 ✅</div>
           </div>
           <div style="background:rgba(255,107,107,0.08);border:1px solid rgba(255,107,107,0.35);border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px">
-            <div style="flex:1"><div style="font-size:12px;font-weight:700;color:#FF6B6B">② Brookfield $9.0B — 컴퓨팅 인프라 PF 조성</div><div style="font-size:10.5px;color:var(--ink-2);margin-top:3px">공시 원문: “조성하는 방안이 <b>제안되어 있으며</b>… 정식 계약 체결을 위한 협의 진행 중”. <b>12주간 독점적 우선협상대상자로 선정할 계획</b>. 당사 직접 투자금액 미확정</div></div>
-            <div style="font-family:var(--mono);font-size:11px;font-weight:700;color:#FF6B6B;white-space:nowrap">협의 단계 ⚠️</div>
+            <div style="flex:1"><div style="font-size:12px;font-weight:700;color:#FF6B6B">② Brookfield $9.0B — 컴퓨팅 인프라 PF 조성</div><div style="font-size:10.5px;color:var(--ink-2);margin-top:3px">26.7.27 공시 당시: “조성하는 방안이 <b>제안되어 있으며</b>… 정식 계약 체결을 위한 협의 진행 중”. <b>12주간 독점적 우선협상대상자로 선정할 계획</b>. 당사 직접 투자금액 미확정</div></div>
+            <div style="font-family:var(--mono);font-size:11px;font-weight:700;color:#FF6B6B;white-space:nowrap">26.10.27 계약 체결</div>
           </div>
         </div>
 
-        <div class="warn"><b>⚠️ 유증 선결조건 (공시 '나. 선결조건'):</b> 본 유상증자로 조달한 자금을 <b>제외하고</b>, AI Factory 사업 확장에 사용하기 위한 <b>최소 90억 달러 규모의 컴퓨팅 인프라를 확보</b>하는 것. → <b>②가 불발되면 ①도 납입되지 않음.</b> 납입일 2026-10-30·상장 2026-11-20은 “계약서상 최대 기한이며 동 기한은 연장될 수 있음”.</div>
+        <div class="warn"><b>⚠️ 유증 선결조건 (공시 '나. 선결조건'):</b> 본 유상증자로 조달한 자금을 <b>제외하고</b>, AI Factory 사업 확장에 사용하기 위한 <b>최소 90억 달러 규모의 컴퓨팅 인프라를 확보</b>하는 것. → 10.27 계약으로 조건 충족, 11.6 납입 완료.</div>
 
-        <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin:16px 0 8px">확인 예정 이벤트 (연내)</div>
+        <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:600;margin:16px 0 8px">계약 및 납입 경과</div>
         <table style="width:100%;border-collapse:collapse;font-size:11px">
           <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600;width:120px">2026.08.03</td><td style="padding:7px 8px">자기주식 4,901,094주(1조 170억) 소각 → 발행주식총수 152,076,491주</td></tr>
-          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.08.03 ✅</td><td style="padding:7px 8px">회사 공식 <b>'1단계 200MW 사업 구조(안)' 공개</b> — 운영사(네이버 100% 연결)·SPV 브룩필드 대주주(비연결)·고객 매출 100% 인식 확정 → 본 모델 귀속률 100% 상향의 근거</td></tr>
-          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">~2026.10월 중</td><td style="padding:7px 8px"><b>Brookfield 12주 독점 우선협상 만료</b> → 정식계약 체결 공시 여부가 최대 분기점</td></tr>
-          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.10.30</td><td style="padding:7px 8px">유증 납입일(최대 기한). 선결조건 충족 시 조기 확정·재공시 예정</td></tr>
-          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.11.20</td><td style="padding:7px 8px">신주 상장 → 발행주식총수 <b>159,411,454주</b> (FX 1,500 가정 · 신주 7,334,963주). 공시 잠정치는 FX 1,480.9 기준 159,318,055주(신주 7,241,564주)이며 납입일 4영업일 전 환율로 확정·정정공시</td></tr>
-          <tr><td style="padding:7px 8px;font-weight:600">연내</td><td style="padding:7px 8px"><b>200MW 고객사 수주공시</b> (260703 탐방 “7월 내” 목표 → 260727 “연내”로 지연). MW당 연 매출·계약기간·Take-or-Pay 명기 여부가 ②의 PSR 가정 검증 포인트</td></tr>
+          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.08.03 ✅</td><td style="padding:7px 8px">회사 공식 <b>'1단계 200MW 사업 구조(안)' 공개</b> — 운영사(네이버 100% 연결)·SPV 브룩필드 대주주(당시 비연결 가정, 10월 계약 후 변경)·고객 매출 100% 인식 확정 → 본 모델 귀속률 100% 상향의 근거</td></tr>
+          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.10.27</td><td style="padding:7px 8px">브룩필드 인프라 계약 체결 · 엔비디아 유증 선결조건 충족(네이버 발표)</td></tr>
+          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.11.06</td><td style="padding:7px 8px">보통주 6,558,435주 · 1,341,199,957,500원 전액 납입(DART 발행결과)</td></tr>
+          <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 8px;font-weight:600">2026.11.12</td><td style="padding:7px 8px">첫 고객 계약 20MW 공개 · 잔여 180MW 협의 중(언론 보도 기준)</td></tr>
+          <tr><td style="padding:7px 8px;font-weight:600">2026.11.27</td><td style="padding:7px 8px">신주 상장 예정일(당초 11.20, 보도 기준). 11.27 보고서상 발행주식 총수 158,687,629주(DART 20261127001578). 계산은 기존 가정 유지</td></tr>
         </table>
 
-        <div class="note" style="margin-top:12px"><b>자금구조 리스크 체크 4:</b> ① <b>임차계약 = 사실상 신용보강</b> — 부채 66조는 SPV 몫이지만 대주단의 담보는 OpCo(네이버 연결)의 장기 리스료 약정. 네이버 노출 단위는 66조가 아니라 연 리스료임 ② <b>파트너 에쿼티 90% 미확정</b> — "2%만 부담"은 남이 98%를 낼 때 성립. 브룩필드 정식계약이 첫 관문 ③ <b>엔비디아 이중 지위</b> — GPU 판매자이자 주주. 리스료의 원가를 이해상충 당사자가 결정(네오클라우드 서큘러 딜 비판과 동일 구조) ④ <b>SPV 지분법 노출</b> — 스프레드는 100% 귀속되지만(260803), SPV에 소수 지분을 넣는 만큼 SPV의 초기 적자(감가·이자)도 지분법으로 영업외에 반영됨.</div>
-        <div class="note" style="margin-top:12px">* OpCo 지분 <b style="color:#00B894">[확정 260803]</b> 소스 이력: (1) 260615 설명회 “네이버+전략적투자자 합작회사, 네이버 <b>50%+</b> 소유” → (2) 260703 탐방 “각 1조씩, 네이버 소수지분이라 <b>비연결</b>” → (3) 260727 IR 통화 “<b>거의 100%</b>로 가져가 연결” → <b>(4) 260803 회사 공식 '1단계 사업 구조(안)': 네이버가 운영사를 100% 지분 연결·SPV는 브룩필드 대주주로 비연결</b>. 본 모델은 260728~260802 (1)을 채택했으나 (4)로 (3)이 확정돼 <b>귀속률 100%로 상향</b>함. (1)·(2)는 구조 확정 전 소스로 폐기.<br>* 엔비디아 역할 [불일치·유지]: 공시 정정으로 “글로벌 고객 발굴 및 매출·사업 리스크 공동 부담” 문구 삭제 → “GPU 공급의 주체”로 축소, 고객 확보 리스크 전량 네이버 귀속. 260803 도식에서도 엔비디아는 GPU 공급·본체 유증 투자자로만 등장 — 백스톱 조항 미확인 상태 지속.</div>
+        <div class="note" style="margin-top:12px">계약 후 확인 사항 — 사용료 보증과 실제 지급액, 장비 감가상각, 연결 순부채, 잔여 고객 계약.</div>
+        <div class="note" style="margin-top:12px">* OpCo 지분 <b style="color:#00B894">[8월 구조안 이력 · 10월 계약 이후 연결 범위 변경]</b> 소스 이력: (1) 260615 설명회 “네이버+전략적투자자 합작회사, 네이버 <b>50%+</b> 소유” → (2) 260703 탐방 “각 1조씩, 네이버 소수지분이라 <b>비연결</b>” → (3) 260727 IR 통화 “<b>거의 100%</b>로 가져가 연결” → <b>(4) 260803 회사 공식 '1단계 사업 구조(안)': 네이버가 운영사를 100% 지분 연결·SPV는 브룩필드 대주주로 비연결</b>. 본 모델은 260728~260802 (1)을 채택했으나 (4)로 (3)이 확정돼 <b>귀속률 100%로 상향</b>함. (1)·(2)는 구조 확정 전 소스로 폐기.<br>* 엔비디아 역할 [불일치·유지]: 공시 정정으로 “글로벌 고객 발굴 및 매출·사업 리스크 공동 부담” 문구 삭제 → “GPU 공급의 주체”로 축소, 고객 확보 리스크 전량 네이버 귀속. 260803 도식에서도 엔비디아는 GPU 공급·본체 유증 투자자로만 등장 — 백스톱 조항 미확인 상태 지속.</div>
       </div>
     </div>
     <div class="note" style="margin-top:12px">출처: Naver IR (2026.06.08) · 260703 네이버 탐방 · 260727 IR 통화 · 260727 DART 공시 3건(주요사항보고서 유상증자결정 20260727000001 · 주식소각결정 20260727800009 · [기재정정] 장래사업·경영계획 20260727800006) · CoreWeave 시장데이터 · 자체추정. by.bullsasset · 본 시뮬레이터는 참고 자료이며 모든 수치는 가정 기반 추정치입니다.</div>
@@ -948,7 +948,7 @@ C = ARC 매출 × PSR × 실현확률</div>
   <section id="robotis-val" class="card section-gap">
     <div class="card-title">🤖 로보티즈 (108490) 밸류에이션 <span class="nv-badge" style="background:#6C5CE7;color:#fff">액추에이터 + 데이터</span></div>
     <div style="font-size:10.5px;color:var(--ink-3);margin-bottom:10px">🧭 로보티즈 4관점: <a href="valuechain.html#kr:robotis" style="color:#6C5CE7">역량 매트릭스(밸류체인 KR) ↗</a> · <a href="market.html#company" style="color:#6C5CE7">실적·2030E TAM ↗</a> · <b>밸류에이션(여기)</b> · <a href="tech.html#sw" style="color:#6C5CE7">데이터 해자 팩트체크 ↗</a></div>
-    <div class="desc">전류제어 액추에이터(다이나믹셀) 본업 + 액션데이터 플랫폼. 2025 흑자전환·순현금 2,284억으로 재무체력은 우호적이나, 주가는 2030년까지의 성장을 선반영 — 근시일 밸류 지지는 약함.</div>
+    <div class="desc">전류제어 액추에이터(다이나믹셀) 본업 + 액션데이터 플랫폼. 2026년 3분기 누적 매출 약 407억·영업손실 약 125억(분기보고서 26.11.16). 2025 흑자전환·순현금 2,284억으로 재무체력은 우호적이나, 주가는 2030년까지의 성장을 선반영 — 근시일 밸류 지지는 약함.</div>
     <div class="result-row">
       <div class="result-box"><div class="label">2025 매출</div><div class="value">389억</div><div class="sub">+30% YoY</div></div>
       <div class="result-box"><div class="label">2025 영업이익</div><div class="value">+34억</div><div class="sub">흑전 · OPM 8.6%</div></div>
@@ -962,7 +962,7 @@ C = ARC 매출 × PSR × 실현확률</div>
       <div class="result-box"><div class="label">낙관</div><div class="value">2.64조</div><div class="sub">HW 11,000 + 데이터 15,400억</div></div>
       <div class="result-box h-gold"><div class="label">현시총 ÷ 2030E 순익</div><div class="value" style="color:#F8B739">~15배</div><div class="sub">기본 · OPM 18% 가정 (26.07.08 시총)</div></div>
     </div>
-    <div class="derived"><b>함의:</b> 근시일 실적의 밸류 지지는 거의 없음 → 2027~2030 램프업의 완벽한 실행을 가정해야 정당화됨. 스윙팩터 = <b>①우즈벡 가동률·물량 ②데이터 실현단가 ③Tier-1 대량계약 시점</b>. 실행 차질 시 멀티플 급격 압축 위험.</div>
+    <div class="derived"><b>함의:</b> 근시일 실적의 밸류 지지는 거의 없음 → 2027~2030 램프업의 완벽한 실행을 가정해야 정당화됨. 스윙팩터 = <b>①우즈벡 27년 2분기 가동 목표 달성 여부와 가동률·물량 ②데이터 실현단가 ③Tier-1 대량계약 시점</b>. 실행 차질 시 멀티플 급격 압축 위험.</div>
     <div class="derived" style="border-left-color:#6C5CE7;background:rgba(108,92,231,0.06);margin-top:12px"><b>정책 모멘텀 [자체추정]:</b> 정부 「3M(M.AX·Master·Mass production) 전략」과 휴머노이드 3대 취약부품(액추에이터·로봇손·센서) 국산화 정책이 다이나믹셀 등 <b>초소형 정밀 구동부품</b> 수요로 연결될 경우, 본업에 구조적 모멘텀으로 작용 가능. (출처: 산업부 보고회 2026.06.29 원데이터) <span style="display:block;margin-top:6px;color:var(--ink-3)">※ 본 대시보드는 개별 종목의 목표주가·투자의견을 기재하지 않으며, 투자판단은 사용자에게 위임합니다.</span></div>
     <div class="note" style="margin-top:12px">자체추정(FX 1,400원). 2025 실적·재무는 회사 공시(한경에이셀 집계). 회사 목표 1.5조는 기본~낙관 사이. by.bullsasset · 참고 자료이며 모든 수치는 가정 기반 추정치.</div>
   </section>
@@ -993,8 +993,8 @@ function setHmgScenario(s,btn){
     note.textContent='* 환율 1,450원/$. Pre-IPO 라운드에서 삼성전자·구글 등 빅테크가 BD 신주 인수 또는 정의선 회장 지분 매입 시 HMG 귀속 ~90%로 희석 → 외부 투자자 진입으로 BD fair price 형성 [자체추정]';
   }else{
     lbl.textContent='100%';
-    sub.textContent='BD 완전 자회사(소뱅 인수 완료)';
-    note.textContent='* 환율 1,450원/$. 2026.6 소뱅 풋옵션 9.65% 인수 완료 → 현대차그룹 100%. HMG Global 56.3% + 정의선 22.5% + 글로비스 11.25% + 소뱅 인수분 9.65% = 100%';
+    sub.textContent='BD 100% 귀속 가정';
+    note.textContent='* 환율 1,450원/$. 시뮬레이션 지분 가정(실제 안분과 구분) — HMG Global 56.3% + 정의선 22.5% + 글로비스 11.25% + 잔여지분 9.65% = 99.70%. 그룹별 최종 안분 미확인';
   }
   calcV2();
 }
