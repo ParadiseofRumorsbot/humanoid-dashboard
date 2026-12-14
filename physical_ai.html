@@ -165,7 +165,7 @@ a{color:inherit}
 .validation-badge{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:20px;font-size:11px;font-weight:700;border:1.5px solid;background:var(--bg-soft)}
 .tech-analogy{background:rgba(255,255,255,.04);border-radius:8px;padding:10px 12px;margin:8px 0;font-size:10.5px;color:#aaa;line-height:1.6;border-left:3px solid}
 </style>
-<script src="data.js?v=20261208"></script>
+<script src="data.js?v=20261214"></script>
 <script>
 (function(){
 const D = DASHBOARD_DATA;
@@ -569,6 +569,8 @@ function renderAtlasSpecs() {
     <div class="spec-item" style="border:2px solid #00B894"><div class="val" style="color:#00B894">${s.ip.value}</div><div class="lbl">${s.ip.label}</div></div>
     <div class="spec-item"><div class="val">${s.tempRange.min}~${s.tempRange.max}<span style="font-size:12px">${s.tempRange.unit}</span></div><div class="lbl">${s.tempRange.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.battery.type}</div><div class="lbl">${s.battery.label}</div></div>
+    <div class="spec-item"><div class="val">${s.sustainedLift.value}<span style="font-size:12px">${s.sustainedLift.unit}</span></div><div class="lbl">${s.sustainedLift.label}</div></div>
+    <div class="spec-item"><div class="val">${s.runtime.value}<span style="font-size:12px">${s.runtime.unit}</span></div><div class="lbl">${s.runtime.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.sensing.value}</div><div class="lbl">${s.sensing.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.joints.value}</div><div class="lbl">${s.joints.label}</div></div>
     <div class="spec-item" style="border:2px solid #6C5CE7"><div class="val" style="color:#6C5CE7">${s.dof}<span style="font-size:12px">DoF</span></div><div class="lbl">자유도</div></div>
@@ -880,10 +882,11 @@ window.addEventListener('DOMContentLoaded', render);
         <div style="font-size:9px;color:var(--ink-3);margin-top:4px">출처: Generalist <a href="https://generalistai.com/blog/gen-1" target="_blank" rel="noopener noreferrer">GEN-1 (2026.04.02)</a> · <a href="https://generalistai.com/blog/gen-1.5" target="_blank" rel="noopener noreferrer">GEN-1.5 (2026.08.19)</a></div>
       </div>
       <div style="font-size:10.5px;color:var(--ink-2);line-height:1.65;padding:10px 12px;background:var(--bg-soft);border-left:3px solid #6C5CE7;border-radius:0 7px 7px 0;margin-top:10px">
-        <b style="color:#6C5CE7">데이터·연산 확대 사례 (26.9~10)</b><br>
-        · <b>Figure Index</b>(사람 1인칭 영상 수집 앱): 100개국+·주간 활성 4.4만명+·누적 지급 $1,500만·업로드 1,600만개+ — 외부 공급사가 처리량·다양성·품질을 맞추지 못해 자체 구축했다는 설명 (Figure 발표 26.9)<br>
-        · <b>Figure</b>: 자사 로봇 데이터로 사전학습하자 처음 보는 가정에서 성공률 9% → 56% · 내부 컴퓨트 1.5주 만에 2배 (Figure All Hands 26.10.22)<br>
+        <b style="color:#6C5CE7">데이터·연산 확대 사례 (26.8~10)</b><br>
+        · <b>Figure Index</b>(사람 1인칭 영상 수집 앱): 100개국+·주간 활성 4.4만명+·누적 지급 $1,500만·업로드 1,600만개+ — 외부 공급사가 처리량·다양성·품질을 맞추지 못해 자체 구축했다는 설명 (Figure 블로그 26.8.25)<br>
+        · <b>Figure</b>: Index 데이터(사람 행동 데이터)로 사전학습(Helix 2.5)하자 처음 보는 가정 30곳에서 성공률 9% → 56% (Figure 블로그 26.9.17)<br>
         · <b>Nscale–Figure 다년 계약</b>: 최초 약정 $35억 → $60억+ 확대 의향 · NVIDIA Vera Rubin GPU 최대 10만개 · 첫 배치 27H2 텍사스 · Helix 훈련·Isaac Sim 검증·로봇 탑재 운용 포괄 (양사 발표 26.9.3)<br>
+        · <b>Tesla</b>: 학습용 연산 연말 400MW 계획(Cortex 1 105MW 초과·Cortex 2 120MW 초과, 차량·휴머노이드 공용) (Tesla 3Q26 Update 26.10.21)<br>
         · <b>Generalist</b>: GEN-0 학습 ~27만h → GEN-1 ~50만h, 성공률 64% → 99%(사전학습 없으면 19%)·새 작업당 필요 데이터 ~1/10 (회사 발표)<br>
         <span style="font-size:9px;color:var(--ink-3)">모두 회사 자체 발표 — 위 Generalist 표와 같은 이유로 평가 조건이 달라 직접 비교 불가 · 약정·의향·최대치는 구분해 읽을 것</span>
       </div>
@@ -918,7 +921,7 @@ window.addEventListener('DOMContentLoaded', render);
     </div>
     <div style="font-size:10px;color:var(--ink-3);margin-top:6px">World Foundation Model은 로봇이 물리 세계를 이해하는 '내부 시뮬레이터' 역할. 합성 데이터 생성 비용을 극적으로 절감.</div>
     <div style="background:rgba(118,185,0,0.06);border-left:3px solid #76B900;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:10px;font-size:11px;color:var(--ink-2);line-height:1.6">
-      <b style="color:#76B900">NVIDIA GR00T — Cosmos를 실제 정책으로 전개:</b> GR00T VLA가 N1 → 1.5 → 1.6 → <b>1.7</b>로 빠르게 진화. <b>DreamGen</b>(비디오 생성 + 역동역학으로 합성 학습 데이터 생성) + 인간 1인칭 영상 잠재액션 학습으로 실데이터 병목을 우회. <span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">2026.10 GR00T Reference Humanoid 출시</span>(Unitree H2 Plus 31-DOF + Sharpa 손 22-DOF + Jetson Thor)로 표준 레퍼런스 제공.<br>
+      <b style="color:#76B900">NVIDIA GR00T — Cosmos를 실제 정책으로 전개:</b> GR00T VLA가 N1 → 1.5 → 1.6 → <b>1.7</b> → <b>GR00T 2</b>(26.11, VLA 가 아니라 월드 액션 모델)로 진화. GR00T 2 는 확산 트랜스포머 하나가 미래 영상과 액션 청크를 함께 디노이즈하고, 로봇별 소형 헤드가 모터 명령으로 변환. <b>DreamGen</b>(비디오 생성 + 역동역학으로 합성 학습 데이터 생성) + 인간 1인칭 영상 잠재액션 학습으로 실데이터 병목을 우회. <span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">2026.10 GR00T Reference Humanoid 출시</span>(Unitree H2 Plus 31-DOF + Sharpa 손 22-DOF + Jetson Thor)로 표준 레퍼런스 제공.<br>
       <b style="color:#76B900">하나의 스택, 세 갈래:</b> <b>Cosmos 3.0</b>(공통 WFM) 위에 <b>GR00T</b>(휴머노이드) · <b>Alpamayo 2</b>(자율주행 — "세계 최초 추론형 AV", NVIDIA Hyperion 글로벌 차량 ~80% 채택) · 에이전틱 AI가 모두 같은 패턴(모델→하네스→도구→런타임)으로 작동. <span style="font-size:9px;color:var(--ink-3)">[NVIDIA GTC Taipei 2026]</span>
     </div>
     <div style="background:rgba(225,112,85,0.06);border-left:3px solid #E17055;border-radius:0 8px 8px 0;padding:10px 14px;margin-top:10px;font-size:11px;color:var(--ink-2);line-height:1.65">
@@ -1033,7 +1036,7 @@ window.addEventListener('DOMContentLoaded', render);
 
   <!-- ═══ The End Game — Jim Fan ═══ -->
   <section class="card section-gap">
-    <div class="card-title">🎮 The End Game — Physical AI 3대 최종 업적 <span class="badge" style="background:#E17055;color:#fff">NVIDIA Jim Fan</span></div>
+    <div class="card-title">🎮 The End Game — Physical AI 3대 최종 업적 <span class="badge" style="background:#E17055;color:#fff">NVIDIA</span></div>
     <div style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);border-radius:14px;padding:28px 28px;color:#f0f0f0;margin-bottom:16px">
       <div style="font-family:var(--mono);font-size:9px;color:rgba(225,112,85,.7);letter-spacing:.15em;margin-bottom:16px">ROBOTICS TECHNOLOGY TREE — THE END GAME</div>
       <div style="font-size:14px;font-weight:700;line-height:1.6;margin-bottom:20px;text-align:center">
@@ -1092,7 +1095,7 @@ window.addEventListener('DOMContentLoaded', render);
         </div>
       </div>
     </div>
-    <div style="font-size:10px;color:var(--ink-3)">출처: NVIDIA Jim Fan (AI Infrastructure Network 2026)</div>
+    <div style="font-size:10px;color:var(--ink-3)">출처: NVIDIA 발표(26년)</div>
   </section>
 
   <!-- ═══ Update Log ═══ -->
@@ -1214,7 +1217,7 @@ window.addEventListener('DOMContentLoaded', render);
               <div style="background:rgba(0,184,148,.1);border:2px solid rgba(0,184,148,.4);border-radius:8px;padding:8px 12px;font-family:var(--mono);font-size:10px;font-weight:600;color:#00997b">Physical RL<br><span style="font-size:8px;color:var(--ink-3)">"Surpassing"</span></div>
             </div>
           </div>
-          <div style="text-align:center;font-family:var(--mono);font-size:9px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:8px;margin-top:4px">The Great Parallel — LLM의 성공을 로보틱스에 그대로 복사 (NVIDIA Jim Fan)</div>
+          <div style="text-align:center;font-family:var(--mono);font-size:9px;color:var(--ink-3);border-top:1px solid var(--line);padding-top:8px;margin-top:4px">The Great Parallel — LLM의 성공을 로보틱스에 그대로 복사 (NVIDIA 발표)</div>
         </div>
 
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px">
@@ -1248,7 +1251,7 @@ window.addEventListener('DOMContentLoaded', render);
           <div class="num-box" style="border-left:3px solid #00B894"><div class="num-label">ZERO-SHOT</div><div class="num-value">Open Vocab</div><div class="num-sub">학습하지 않은 동사도 수행</div></div>
           <div class="num-box" style="border-left:3px solid #6C5CE7"><div class="num-label">PHYSICS</div><div class="num-value">Emergent</div><div class="num-sub">중력·부력·반사 자체 습득</div></div>
         </div>
-        <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: NVIDIA Jim Fan (AI Infrastructure Network 2026)</div>
+        <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: NVIDIA 발표(26년) · NVIDIA 연구 페이지(GR00T 2, 26.11)</div>
         <!-- ── 26.7 실증 스냅샷 (26-08-04 가산) ── -->
         <div style="background:var(--bg-soft);border-radius:10px;padding:14px;margin-top:12px;border-left:4px solid #E17055">
           <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:#E17055;margin-bottom:8px">26.7 실증 스냅샷 — 아키텍처는 몇 달 단위로 바뀐다</div>
@@ -1263,6 +1266,31 @@ window.addEventListener('DOMContentLoaded', render);
               <div style="font-size:11px;color:var(--ink-2);line-height:1.6">미학습 가정집 빨래 개기 785회 시도 <b>99.1% 성공</b>·품질 4.72/5·중앙값 2분13초. 광범위 사전학습 후 <b>파인튜닝 시연 1회로 전이</b> 주장 + 환경 폭·적응량을 함께 보고하는 'Solve' 평가 프레임 제안. <b>⚠️ 회사 자체 보고 — 외부 독립 검증 없음</b>, 단일 태스크 한정, 사이클타임 느림. <span style="font-size:9px;color:var(--ink-3)">[Sunday Robotics 발표]</span></div>
             </div>
           </div>
+        </div>
+        <div style="font-size:11px;color:var(--ink-2);line-height:1.6;margin-top:8px">· 현장 투입 지표: 벤츠 헝가리 Kecskemét·독일 Sindelfingen 가동 라인 부품 키팅 시범 성공률 96%(Apollo 2 + Gemini Robotics 2.5, 시행 횟수 미공개) <span style="font-size:9px;color:var(--ink-3)">(Google DeepMind 블로그 26.11.10)</span></div>
+        <!-- ── 26.11 실증 스냅샷 — 에이전틱 로보틱스 (26-12-14 가산) ── -->
+        <div style="background:var(--bg-soft);border-radius:10px;padding:14px;margin-top:12px;border-left:4px solid #6C5CE7">
+          <div style="font-family:var(--mono);font-size:10px;font-weight:700;color:#6C5CE7;margin-bottom:8px">26.11 실증 스냅샷 — 에이전틱 로보틱스: 범용 AI 모델이 로봇을 조종</div>
+          <div style="font-size:11.5px;color:var(--ink-2);line-height:1.7;margin-bottom:8px">로봇 전용 모델(VLA·WAM)만 쓰는 대신, <b>범용 AI 모델이 카메라 영상을 보고 코드를 작성·실행하거나 학습된 정책을 도구로 호출</b>해 로봇을 움직이는 방식. 2026년 9~11월에 비교 논문이 잇따라 나왔고 CoRL 2026 에 전용 워크숍이 열렸다(26.11.12, 최우수 논문 'Agentic World Action Models', UC Berkeley·NVIDIA·UPenn).</div>
+          <div class="num-row">
+            <div class="num-box" style="border-left:3px solid #6C5CE7"><div class="num-label">RoboColosseum</div><div class="num-value">901건 중 394 대 265</div><div class="num-sub">에이전트 우세 대 VLA 우세, 동률 242</div></div>
+            <div class="num-box" style="border-left:3px solid #00B894"><div class="num-label">AMP1 대 π0.5</div><div class="num-value">96.3% 대 27.8%</div><div class="num-sub">실로봇 12개 작업 108회</div></div>
+            <div class="num-box" style="border-left:3px solid #E17055"><div class="num-label">에피소드당 API 비용</div><div class="num-value">$36.40 대 $1.39</div><div class="num-sub">Astranomy 보고 대 AMP1 · RoboLab-120, AMP1 논문의 비교(모델·하네스가 다름)</div></div>
+          </div>
+          <div class="scroll-x">
+            <table class="tco-table" aria-label="에이전틱 로보틱스 비교 연구">
+              <thead><tr><th scope="col">연구</th><th scope="col">구조</th><th scope="col">조건</th><th scope="col">에이전트 결과</th><th scope="col">비교 대상</th><th scope="col">비용·지연</th><th scope="col">출처</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">RoboColosseum<br><span style="font-weight:400">NUS·UW·Stanford 등</span></th><td>VLA 5종과 에이전트 3종 현장 쌍대 비교</td><td>124개 현장, 5,699회 비교, 로봇 4종</td><td>직접 비교 901건 중 에이전트 우세 394·VLA 우세 265·동률 242, 평균 우위 5.3%p</td><td>파인튜닝 뒤 π0.5 는 Bimanual-YAM 93.6%·Franka 84%</td><td>—</td><td>arXiv:2611.02497 v1, 2026-11-02</td></tr>
+                <tr><th scope="row">Astranomy<br><span style="font-weight:400">NVIDIA Seattle Robotics Lab 기술 보고서</span></th><td>Direct / Agentic / Orchestrated</td><td>RoboLab-120 (120 작업 × 5)</td><td>66.3% / 74.8% / 66.5%</td><td>π0.5 28.0%, Cosmos3-Nano-Policy(WAM) 36.8%</td><td>호출당 π0.5 46.96ms·WAM 713.76ms·에이전트 11.5~18.56초. API $1.96 / $36.40 / $17.72</td><td>프로젝트 페이지 2026-10-14 (arXiv 미게재)</td></tr>
+                <tr><th scope="row">AMP1<br><span style="font-weight:400">Apple</span></th><td>범용 모델이 지속되는 파이썬 인터프리터에서 코드 작성·실행</td><td>실로봇(Franka Research 3) 12개 작업 108회 / RoboLab-120</td><td>실로봇 104/108(96.3%). RoboLab-120 85.6%·82.8%(모델별)</td><td>실로봇 WAM 45.4%·π0.5 27.8%. RoboLab-120 최고 VLA 49.2%·최고 WAM 42.9%</td><td>RoboLab-120 에피소드당 평균 $1.39</td><td>arXiv:2611.09892 v4, 2026-11-24</td></tr>
+                <tr><th scope="row">SOLVE<br><span style="font-weight:400">칭화대·NVIDIA</span></th><td>연속 액션 대신 드문 키포즈만 지정</td><td>RoboLab, RoboDojo, 실로봇 UR12e 16개 작업</td><td>RoboLab 79.8% → 경험 노트 추가 84.5%. 실로봇 85회 중 75회(88%)</td><td>RoboLab 기존 최고(RGB 전용) 57.1%</td><td>에피소드당 $1.7 (스텝 단위 직접 호출 방식은 $21.1). 실로봇 에피소드당 호출 21.9회·6.6분</td><td>arXiv:2611.34750 v1, 2026-11-25</td></tr>
+                <tr><th scope="row">Agentic GR00T 2<br><span style="font-weight:400">NVIDIA</span></th><td>추론 에이전트가 WAM(GR00T 2)을 도구로 호출, 실패 시 코드 스킬로 복구</td><td>YAM 장난감 3종 조립 각 100회</td><td>98·97·97회 성공</td><td>에이전트 없이 71~84회</td><td>—</td><td>NVIDIA GEAR 연구 페이지 2026-11</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:10px;color:var(--ink-2);line-height:1.6;margin-top:6px"><b>⚠️ AMP1·Astranomy·GR00T 2 는 저자 소속사 자체 평가 — 외부 독립 검증 없음.</b> 지표·조건이 논문마다 달라 수치끼리 직접 비교 불가(RoboColosseum 은 성공률이 아니라 정규화 작업 진행도 기준 승패). 실로봇 결과는 고정형 팔 위주. RoboColosseum Fine-tune Track 의 파인튜닝 VLA 5종은 Unitree G1 5개 작업을 완수하지 못함(평균 진행도 13.3~23.2%). 호출당 10초대 지연이라 빠른 반사 제어를 대체하지 못함.</p>
+          <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: arXiv 2611.02497 · 2611.09892 · 2611.34750 · NVIDIA 연구 페이지(Astranomy 26.10.14, GR00T 2 26.11) · CoRL 2026 Workshop on Agentic Robotics(26.11.12)</div>
         </div>
       </div>
 
@@ -1411,6 +1439,8 @@ window.addEventListener('DOMContentLoaded', render);
             <div style="padding:9px 10px;color:var(--ink-2);line-height:1.6"><b>전신 균형 제어</b> — 넘어지지 않도록 실시간 자세 보정.</div>
           </div>
         </div>
+        <div style="font-size:11px;color:var(--ink-2);line-height:1.7;margin-top:8px">· Helix 02(26.1.27): S0 가 1kHz 로 균형·접촉·전신 협응 담당, 사람 모션 1,000시간 이상으로 학습, 병렬 시뮬레이션 환경 20만 개 초과, 수작업 C++ 109,504줄을 신경망 하나로 대체 (Figure 블로그)</div>
+        <div style="font-size:11px;color:var(--ink-2);line-height:1.7;margin-top:4px">· Helix 2.5(26.9.17): 사전학습 VLM 에서 출발한 Helix 02 와 달리 Index 데이터로 무작위 초기화부터 사전학습. 처음 보는 가정 30곳, 현장 데이터 없이 성공률 9% → 56%, 대상 작업 3종(거실 정리·수건 개기·침대 정돈) (Figure 블로그 26.9.17)</div>
         <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: Figure AI(Helix 02) · NVIDIA(GR00T N) 발표(원데이터). 계층 분리 해석 [자체추정]</div>
       </div>
 
@@ -1437,7 +1467,7 @@ window.addEventListener('DOMContentLoaded', render);
             <div style="padding:9px 10px;color:var(--ink-2);line-height:1.6">추론 7~9Hz + 제어 200Hz — 청크 실행 중에도 매 순간 재판단, 외란 잦은 산업 노동의 표준</div>
           </div>
         </div>
-        <div style="font-size:11px;color:var(--ink-2);line-height:1.7;margin-top:12px"><b>업체별 스택</b> — Figure=Helix(자체) · Tesla=FSD(자체) · 현대차·BD=Gemini Robotics(임대)+자체 LBM · Unitree=UnifoLM(오픈소스, Qwen2.5-VL-7B 백본+자체 액션헤드 결합 = 구조상 2세대)</div>
+        <div style="font-size:11px;color:var(--ink-2);line-height:1.7;margin-top:12px"><b>업체별 스택</b> — Figure=Helix(자체) · Tesla=FSD(자체) · 현대차·BD=Gemini Robotics(임대)+자체 LBM · Unitree=UnifoLM(오픈소스, Qwen2.5-VL-7B 백본+자체 액션헤드 결합 = 구조상 2세대) · Apptronik=Gemini Robotics 2(Apollo 2 전신 제어)</div>
         <div style="font-size:10px;color:var(--ink-3);margin-top:6px">출처: 각 모델 논문·각사 발표 [언론종합]</div>
       </div>
     </section>
@@ -1675,7 +1705,7 @@ window.addEventListener('DOMContentLoaded', render);
             <div style="flex:1;text-align:center;font-size:8px;color:var(--ink-3)">↕</div>
             <div style="flex:1;text-align:center;font-size:8px;color:var(--ink-3)">Scalability ↑</div>
           </div>
-          <div style="text-align:center;font-family:var(--mono);font-size:9px;color:var(--ink-3);margin-top:6px">데이터 전략 확장성 비교 (NVIDIA Jim Fan)</div>
+          <div style="text-align:center;font-family:var(--mono);font-size:9px;color:var(--ink-3);margin-top:6px">데이터 전략 확장성 비교 (NVIDIA 발표)</div>
         </div>
 
         <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px">
@@ -1710,7 +1740,7 @@ window.addEventListener('DOMContentLoaded', render);
           <div style="font-size:11px;color:var(--ink-2);text-align:center">연산량이 곧 환경이자 데이터. GPU를 사면 환경과 데이터가 무한 생성된다.</div>
         </div>
       </div>
-      <div style="font-size:10px;color:var(--ink-3);margin-bottom:16px">출처: NVIDIA Jim Fan (AI Infrastructure Network 2026)</div>
+      <div style="font-size:10px;color:var(--ink-3);margin-bottom:16px">출처: NVIDIA 발표(26년)</div>
       <!-- Jensen Huang 인용 + 데이터 팩토리 -->
       <div style="background:rgba(255,107,107,0.08);border-left:4px solid #FF6B6B;border-radius:0 10px 10px 0;padding:14px 18px;margin-bottom:16px">
         <div style="font-size:12px;font-weight:700;margin-bottom:6px;color:var(--ink)">핵심 병목 = 하드웨어가 아니라 학습 데이터</div>
@@ -1724,7 +1754,7 @@ window.addEventListener('DOMContentLoaded', render);
       </div>
       <p style="font-size:11.5px;color:var(--ink-2);line-height:1.7;margin-bottom:14px">
         데이터 팩토리 경쟁 이미 시작됨. 현대차 RMAC(Robot Metaplant Application Center) 2026년 8~9월 가동 → 자체 공장에서 행동 데이터 생산 시작.
-        로보티즈는 우즈베키스탄에 2만평 데이터 팩토리 + 액추에이터 양산 공장 건설 중, 2026 4Q 가동 예정.
+        로보티즈는 우즈베키스탄에 2만평 데이터 팩토리 + 액추에이터 양산 공장 건설 중, 2027년 2분기 가동 목표(분기보고서 2026.09).
         <span style="font-size:10px;color:var(--ink-3)">[현대차 IR / 로보티즈 IR]</span>
       </p>
       <!-- ── 데이터 밸류체인 분화 (26-08-04 가산) ── -->
@@ -1869,7 +1899,7 @@ window.addEventListener('DOMContentLoaded', render);
       </div>
 
       <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-bottom:4px">이 주장의 맥락</div>
-      <p style="font-size:11.5px;color:var(--ink-2);margin-bottom:14px">로보티즈의 비즈니스 모델은 "다이나믹셀 판매 → 데이터 lock-in → 데이터 팩토리 매출(시간당 $800~$1,000)"로 연결되는 구조임. "바꾸면 90% 날아간다"는 주장은 이 lock-in 논리를 강화하는 방향의 발언임.</p>
+      <p style="font-size:11.5px;color:var(--ink-2);margin-bottom:14px">로보티즈의 비즈니스 모델은 "다이나믹셀 판매 → 데이터 lock-in → 데이터 팩토리 매출(시간당 $800~$1,000)"로 연결되는 구조임. "바꾸면 90% 날아간다"는 주장은 이 lock-in 논리를 강화하는 방향의 발언임. 26.9.2 IR에서는 하드웨어 교체 시 데이터의 98% 폐기라고 표현, 단가는 기본 시간당 $20~30에 커스텀·독점 시 자릿수 추가로 설명(절대금액 $800~1,000은 반복되지 않음)</p>
 
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px">
         <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;border-left:3px solid #00B894">

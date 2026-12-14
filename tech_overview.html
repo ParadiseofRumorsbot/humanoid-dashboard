@@ -167,7 +167,7 @@ main{flex:1;min-width:0;max-width:1100px;padding:24px 0 100px 32px}
   .glossary-grid{grid-template-columns:1fr}
 }
 </style>
-<script src="data.js?v=20261208"></script>
+<script src="data.js?v=20261214"></script>
 <script>
 const D = DASHBOARD_DATA;
 const $ = s => document.querySelector(s);
@@ -571,6 +571,8 @@ function renderAtlasSpecs() {
     <div class="spec-item" style="border:2px solid #00B894"><div class="val" style="color:#00B894">${s.ip.value}</div><div class="lbl">${s.ip.label}</div></div>
     <div class="spec-item"><div class="val">${s.tempRange.min}~${s.tempRange.max}<span style="font-size:12px">${s.tempRange.unit}</span></div><div class="lbl">${s.tempRange.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.battery.type}</div><div class="lbl">${s.battery.label}</div></div>
+    <div class="spec-item"><div class="val">${s.sustainedLift.value}<span style="font-size:12px">${s.sustainedLift.unit}</span></div><div class="lbl">${s.sustainedLift.label}</div></div>
+    <div class="spec-item"><div class="val">${s.runtime.value}<span style="font-size:12px">${s.runtime.unit}</span></div><div class="lbl">${s.runtime.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.sensing.value}</div><div class="lbl">${s.sensing.label}</div></div>
     <div class="spec-item"><div class="val" style="font-size:14px">${s.joints.value}</div><div class="lbl">${s.joints.label}</div></div>
     <div class="spec-item" style="border:2px solid #6C5CE7"><div class="val" style="color:#6C5CE7">${s.dof}<span style="font-size:12px">DoF</span></div><div class="lbl">자유도</div></div>
@@ -1136,7 +1138,7 @@ window.addEventListener('DOMContentLoaded', function(){ render(); document.query
               <tr><td>🇨🇳 UBTECH</td><td>1만대</td><td>—</td><td>—</td><td>—</td></tr>
               <tr><td>🇨🇳 Unitree</td><td>—</td><td>—</td><td>$16K~</td><td>—</td></tr>
               <tr><td>🇺🇸 Figure AI</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
-              <tr><td>🇺🇸 Agility</td><td>1만 CAPA</td><td>3만대 (2028E)</td><td>—</td><td>—</td></tr>
+              <tr><td>🇺🇸 Agility</td><td>1만 CAPA</td><td>3만대 (2028E) · 공시 기준: 설계 능력 연 1만 대, 회사 예시 2035년 약 25,000대 출하</td><td>—</td><td>—</td></tr>
             </tbody>
           </table>
         </div>
@@ -1191,7 +1193,7 @@ window.addEventListener('DOMContentLoaded', function(){ render(); document.query
 
       <div class="qa-grp" style="color:#6C5CE7">🔵 개념 (정의)</div>
       <div><div class="qa-q" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='500px';r.textContent='▲'}"><span>Q. VLA가 뭐죠?</span><span class="ar" style="color:var(--ink-3)">▼</span></div><div class="qa-a"><div class="qa-a-inner">카메라로 <b>보고</b>(Vision), 명령을 <b>알아듣고</b>(Language), 실제로 <b>움직이는</b>(Action) 걸 한 AI 모델이 통째로 처리. 인터넷 규모 사전학습 모델을 소량 로봇 데이터로 fine-tune만 하면 됨 → <span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">기종 바뀌어도 처음부터 다시 코딩 불필요</span>. "로봇용 안드로이드 OS".</div></div></div>
-      <div><div class="qa-q" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='500px';r.textContent='▲'}"><span>Q. WFM·Cosmos가 뭐죠?</span><span class="ar" style="color:var(--ink-3)">▼</span></div><div class="qa-a"><div class="qa-a-inner">World Foundation Model — 로봇의 <b>물리적 상상력</b>. "밀면 깨지겠다"를 행동 전에 머릿속 시뮬레이션. 어제 발표된 <b>Cosmos 3.0</b>이 이 분야 최전선. 합성 데이터를 대량 생성해 실제 로봇 없이도 학습.</div></div></div>
+      <div><div class="qa-q" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='500px';r.textContent='▲'}"><span>Q. WFM·Cosmos가 뭐죠?</span><span class="ar" style="color:var(--ink-3)">▼</span></div><div class="qa-a"><div class="qa-a-inner">World Foundation Model — 로봇의 <b>물리적 상상력</b>. "밀면 깨지겠다"를 행동 전에 머릿속 시뮬레이션. 2026.06 발표된 <b>Cosmos 3.0</b>이 이 분야 최전선. 합성 데이터를 대량 생성해 실제 로봇 없이도 학습.</div></div></div>
       <div><div class="qa-q" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='500px';r.textContent='▲'}"><span>Q. 왜 하필 NVIDIA Jetson(ARM)이냐?</span><span class="ar" style="color:var(--ink-3)">▼</span></div><div class="qa-a"><div class="qa-a-inner">AI는 전력 소비가 극심하고 <span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">전력-발열이 정비례</span>. 데이터센터는 열관리가 있지만 로봇 몸엔 쿨러가 전부 → 고성능·고전력 CISC(x86) 대신 <b>저전력 ARM RISC가 필연</b>. Jetson Thor가 ARM 기반인 이유(2,070 TFLOPS·128GB).</div></div></div>
 
       <div class="qa-grp" style="color:#00B894">🟢 Before→After · 수치</div>
@@ -1232,8 +1234,8 @@ window.addEventListener('DOMContentLoaded', function(){ render(); document.query
       <div style="margin-top:4px"><div class="qa-q" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='900px';r.textContent='▲'}"><span>Q. BD Atlas·옵티머스·Unitree 데모 보면 곧 상용화 아니냐?</span><span class="ar" style="color:var(--ink-3)">▼</span></div><div class="qa-a"><div class="qa-a-inner"><b>데모 1회 성공 ≠ 현장 매일 안정 가동.</b> 냉장고를 드는 Atlas, 셔츠 접는 옵티머스, 계단 오르는 G1 영상을 보면 "내년이면 공장 투입"처럼 느껴지지만, 실제 <b>현장 배치 실적</b>은 데모와 다름:<br><br>
         • <b>BD</b>: RMAC 2026년 8~9월 개소 → 현대차 HMGMA 파일럿(수십 대 수준)<br>
         • <b>Tesla</b>: 프리몬트 자사 공장 옵티머스 1,000대+ 배치(외부 판매 아직 없음 · NYT 19% rule)<br>
-        • <b>AGIBOT</b>: 10,000대 누적(중국 제조업 · 단순 작업 중심)<br>
-        • <b>Figure</b>: BotQ 생산 160대/월(26년 초) → 시간당 1대(26.4) · BMW 파일럿은 26년 Figure 03로 확대<br><br>
+        • <b>AGIBOT</b>: 20,000대 누적(26.9, 중국 제조업 · 단순 작업 중심)<br>
+        • <b>Figure</b>: BotQ 생산 160대/월(26년 초) → 시간당 1대(26.4) · BMW 파일럿은 26년 Figure 03로 확대 · F.02 퇴역 발표(26.9.30, 회사 글) · Helix 2.5 공개(26.9.17)<br><br>
         컵 하나 짚는 것도 <span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">빈 컵인지 가득 찬 컵인지(필요한 힘)·표면 마찰·손잡이 유무·그리퍼가 닿는 각도·옆 장애물·잡는 순간 미끄러짐과 회전·실패 시 복구</span> 등 여러 물리 변수를 동시에 처리해야 함. 텍스트 AI 오류는 수정하면 되지만(가역) 로봇 오동작은 파손·인명 위험(비가역). 구조적으로 <b>L5a(모델 배포)→L5b(현장 운영)</b> 전환 병목. 가트너식 기대 조정기가 올 수 있으나 기술 방향 자체는 유효하고, 그 시기가 오히려 <b>실제 현장 문제를 푸는 시스템 통합 역량 보유 기업의 기회</b>. <span style="font-size:10px;color:var(--ink-3)">출처: 각사 IR · Omdia · 자체추정</span></div></div></div>
       <div style="border:1px solid rgba(10,156,150,0.3);border-radius:8px;padding:0 12px;margin:6px 0;background:rgba(10,156,150,0.03)"><div class="qa-q" style="border-bottom:none" onclick="var a=this.nextElementSibling,r=this.querySelector('.ar');if(a.style.maxHeight&&a.style.maxHeight!=='0px'){a.style.maxHeight='0px';r.textContent='▼'}else{a.style.maxHeight='1900px';r.textContent='▲'}"><span style="color:#0a9c96">★ Q. NVIDIA가 휴머노이드 풀스택을 다 가져가는 것 아닌가? 한국이 낄 자리가 있나?</span><span class="ar" style="color:#0a9c96">▼</span></div><div class="qa-a"><div class="qa-a-inner">
         <b>요지:</b> NVIDIA가 주는 건 "로봇을 학습시켜 배포하는 파이프라인"(L5a)까지임. 배포된 다수 로봇을 현장에서 매일 운영·관제·작업분배하는 "Field Operations OS"(L5b)는 NVIDIA 스택의 빈 칸이고, 네이버 ARC가 1784 빌딩 실배치로 이미 그 자리를 채우고 있음.<br><br>

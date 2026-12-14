@@ -44,9 +44,9 @@ const DATA = {
       }
     },
     gs_bull: {
-      name: 'GS Base',
-      source: 'Goldman Sachs (2026.8.30)',
-      desc: 'GS 기본 전망(26.8.30 상향 개정 — 구 낙관치를 base가 흡수). 2030년 89만대, 2035년 648만대. 2036~40년 [자체 연장 추정: 성장률 49%→25% 점감].',
+      name: '업계 Base',
+      source: '업계 추정 (2026.8.30)',
+      desc: '업계 추정 기본 전망(26.8.30 상향 개정 — 구 낙관치를 base가 흡수). 2030년 89만대, 2035년 648만대. 2036~40년 [자체 연장 추정: 성장률 49%→25% 점감].',
       shipments: {
         2024: [2.3, 4500, 800],
         2025: [14.7, 4700, 1200],
@@ -272,23 +272,24 @@ const DATA = {
     { company: 'HL만도', ticker: '204320', parts: '액추에이터', customer: 'Boston Dynamics (Spot)', note: '2027년 2세대 출시 예정' },
     { company: '에스엘', ticker: '005765', parts: '레그모듈·MobED 위탁생산', customer: 'Boston Dynamics·현대차', note: '배터리팩 포함 위탁생산' },
     { company: '계양전기', ticker: '012200', parts: '액추에이터 (대당 12개)', customer: '현대차 (MobED)', note: '-' },
+    { company: '우림피티에스', ticker: '101170', parts: '휴머노이드용 소형 유성기어 감속기(액추에이터 개발 중)', customer: '로봇 부문 주요 고객 \'북미 B사, 국내 L사·H사 외\'(분기보고서 2026.09 표기)', note: '-' },
     { company: 'LG에너지솔루션', ticker: '373220', parts: '원통형 배터리 (2170)', customer: 'Tesla Optimus + 로봇 고객사 6곳', note: '미국 AZ 공장 현지 조달 가능' },
-    { company: '삼성SDI', ticker: '006400', parts: '원통형 배터리', customer: '현대차 (MobED)', note: '헝가리 원통형 2028 양산 목표' },
+    { company: '삼성SDI', ticker: '006400', parts: '원통형 배터리', customer: '현대차 (MobED)', note: '헝가리 원통형 2028 양산 목표 · 원형 배터리 우주항공·휴머노이드 신규 거래선 확보 (3Q26 실적 발표자료 26.10) · 신규 사업용 고출력·장수명 원형, 글로벌 선도 업체를 거래선으로 확보(고객명 미공개) (3Q26 실적 콜 발언 26.10.29) · 신규 사업 물량 27년부터 증가, 28년 신규 사업 합산이 원형 매출의 10% 이상 — 회사 목표(3Q26 실적 콜 발언 26.10.29) · 휴머노이드용 전고체 배터리 샘플 출하 (3Q26 실적 발표자료 26.10) · 복수 고객과 휴머노이드 프로젝트 진행 · 26.9부터 셀·팩 샘플 공급, 고객 평가 중 · 양극재·고체전해질 공급망 준비 중 (3Q26 실적 콜 발언 26.10.29) · 27년 하반기 상용화 — 회사 목표(3Q26 실적 콜 발언 26.10.29)' },
     { company: '대주전자재료', ticker: '078600', parts: '실리콘 음극재', customer: '-', note: '고출력 배터리 핵심 소재' },
     { company: '엘앤에프', ticker: '066970', parts: '하이니켈 양극재', customer: '-', note: 'NCMA 양극재 → 로봇용 고출력 셀' },
   ],
 
   /* ── US Physical AI 밸류체인 ── */
   usValueChain: [
-    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표', tp: '$269.82', cp: '$211.50' },
-    { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '대규모 실사용자 + 클라우드', tp: '$312.94', cp: '$271.17' },
-    { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC M/S 2위', tp: '-', cp: '-' },
-    { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 순수 노출도 높음. 서보 드라이브 첫 수주(26.2Q)', tp: '$157.00', cp: '$136.28' },
-    { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표', tp: '$67.60', cp: '$65.92' },
-    { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유', tp: '$122.42', cp: '$116.34' },
-    { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주', tp: '$243.56', cp: '$206.26' },
-    { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주', tp: '-', cp: '-' },
-    { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주', tp: '-', cp: '-' },
+    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표' },
+    { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '대규모 실사용자 + 클라우드' },
+    { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC M/S 2위' },
+    { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 순수 노출도 높음. 서보 드라이브 첫 수주(26.2Q)' },
+    { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표' },
+    { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유' },
+    { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주' },
+    { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주' },
+    { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주' },
   ],
 
   /* physicalAILayers 비용 데이터 → 정본 data.js·market_company로 이관, 미호출 사본 제거 (26-07-12 v4) */
@@ -539,7 +540,6 @@ function renderUsValueChain() {
       <div class="vc-company"><span class="vc-flag">🇺🇸</span>${c.company}<span class="vc-ticker">${c.ticker}</span></div>
       <div class="vc-parts"><span style="font-family:var(--mono);font-size:9px;background:${lc}15;color:${lc};padding:1px 5px;border-radius:3px;margin-right:4px">${c.layer}</span>${c.parts}</div>
       <div class="vc-customer">${c.note}</div>
-      <div class="vc-note">${c.tp !== '-' ? 'TP '+c.tp+' / CP '+c.cp : ''}</div>
     </div>`;
   });
   el.innerHTML = html;

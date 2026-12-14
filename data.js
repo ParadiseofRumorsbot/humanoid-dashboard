@@ -2,7 +2,7 @@
     DASHBOARD_DATA — Humanoid Dashboard 통합 데이터 레이어
     모든 페이지에서 <script src="data.js"> 로 참조
     출처: 1차 데이터만 사용 (BD IR, HMG IR, JPM Conference 2026,
-          Omdia, SNE Research, Goldman Sachs, OECD, IFR, McKinsey,
+          Omdia, SNE Research, OECD, IFR, McKinsey,
           Tesla IR, GGII, Trendforce, SBI Research, NVIDIA, Google DeepMind)
     ════════════════════════════════════════════════════════════════ */
 const DASHBOARD_DATA = {
@@ -32,9 +32,9 @@ const DASHBOARD_DATA = {
       }
     },
     gs_bull: {
-      name: 'GS Base',
-      source: 'Goldman Sachs (2026.8.30)',
-      desc: 'GS 기본 전망(26.8.30 상향 개정 — 구 낙관치를 base가 흡수). 2030년 89만대, 2035년 648만대. 2036~40년 [자체 연장 추정: 성장률 49%→25% 점감].',
+      name: '업계 Base',
+      source: '업계 추정 (2026.8.30)',
+      desc: '업계 추정 기본 전망(26.8.30 상향 개정 — 구 낙관치를 base가 흡수). 2030년 89만대, 2035년 648만대. 2036~40년 [자체 연장 추정: 성장률 49%→25% 점감].',
       shipments: {
         2024: [2.3, 4500, 800], 2025: [14.7, 4700, 1200], 2026: [75, 5000, 1800],
         2027: [148, 5400, 2600], 2028: [299, 5900, 3500], 2029: [594, 6500, 4500],
@@ -191,12 +191,12 @@ const DASHBOARD_DATA = {
      ══════════════════════════════════════ */
   oemTargets: [
     { name: 'Tesla', flag: '🇺🇸', target2026: '5~10만 CAPA', target2030: '100만대 목표', price: '$20~30K', battery: '2.3kWh / 2170 원통형' },
-    { name: 'Boston Dynamics', flag: '🇺🇸', target2026: 'RMAC 개소 (2026.8)', target2030: '3만 CAPA (2028E)', price: '-', battery: 'Self-swappable' },
+    { name: 'Boston Dynamics', flag: '🇺🇸', target2026: 'RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표', target2030: '3만 CAPA (2028E)', price: '-', battery: 'Self-swappable' },
     { name: 'AGIBOT', flag: '🇨🇳', target2026: '수만대', target2030: '-', price: '-', battery: '-' },
     { name: 'UBTECH', flag: '🇨🇳', target2026: '1만대', target2030: '-', price: '-', battery: '-' },
     { name: 'Unitree', flag: '🇨🇳', target2026: '-', target2030: '-', price: '$16K~', battery: '-' },
     { name: 'Figure AI', flag: '🇺🇸', target2026: '-', target2030: '-', price: '-', battery: '-' },
-    { name: 'Agility', flag: '🇺🇸', target2026: '1만 CAPA', target2030: '3만대(28E)', price: '-', battery: '-' },
+    { name: 'Agility', flag: '🇺🇸', target2026: '1만 CAPA', target2030: '3만대(28E) · 공시 기준: 설계 능력 연 1만 대, 회사 예시 2035년 약 25,000대 출하', price: '-', battery: '-' },
   ],
 
   /* ══════════════════════════════════════
@@ -221,18 +221,21 @@ const DASHBOARD_DATA = {
     { company: 'HL만도', ticker: '204320', parts: '액추에이터·주차로봇', customer: 'BD Spot·EV', note: '2028 휴머노이드 공급 원년', cat: 'act' },
     { company: '에스엘', ticker: '005765', parts: '레그모듈·MobED 위탁생산', customer: 'BD·현대차', note: '배터리팩 포함 위탁생산', cat: 'act' },
     { company: '계양전기', ticker: '012200', parts: '액추에이터 (대당 12개)', customer: '현대차 MobED', note: '-', cat: 'act' },
+    { company: '레인보우로보틱스', ticker: '277810', parts: '모바일 휴머노이드(바퀴형 양팔)·협동로봇', customer: '삼성전자(최대주주, 1~9월 매출 117.9억)·대학·연구소', note: '휴머노이드용 QDD 액추에이터 시제품 성능 검증 완료·모터 6종·유성감속기 모듈 6종(분기보고서 26.9) · 세종 신사옥·제조시설 투자 294.7억원(26.7.13 정정)', cat: 'act' },
+    { company: '원익로보틱스', ticker: '-', parts: '로봇 핸드', customer: '-', note: '제3자배정 3,500억원(납입 예정일 26.11.20) · 인수자: IMM크레딧솔루션 계열 투자목적법인·사모투자신탁, 한국산업은행(첨단전략산업기금) · 시설자금 1,839억원(공장·AX센터, 2026~2031년) (원익홀딩스 공시 26.8.28, 26.11.10 정정)', cat: 'act' },
+    { company: '삼현', ticker: '437730', parts: '액추에이터 모듈(모터·감속기·제어기)', customer: '북미 휴머노이드사', note: '26.9 북미 휴머노이드 고객사 초도 양산 수주(금액·수량 비공개) · 12월 첫 출하 예정 (회사 보도자료 26.9.21) · 2공장 액추에이터 CAPA 50만개 27.4까지 확보 계획 (회사 자료 26.11) · 자동화 라인 CAPA 모터 150만개(액추에이터용 50만·단품 공급용 100만)·제어기 100만개·감속기 50만개 — 회사 목표(회사 IR 26.11)', cat: 'act' },
     { company: '현대오토에버', ticker: '307950', parts: 'SI·관제·Robot OS', customer: 'BD·HMG', note: 'HMG 로보틱스 시스템 통합 담당 (JPM 2026)', cat: 'ctrl' },
     { company: '현대글로비스', ticker: '086280', parts: '생산·판매 물류', customer: 'BD·HMG', note: 'SCM 백본 · 물류 테스트베드 (JPM 2026)', cat: 'ctrl' },
-    { company: '로보티즈', ticker: '108490', parts: '사이클로이드(DYD)·유성 QDD 액추에이터·로봇손', customer: '글로벌 휴머노이드 OEM', note: '다이나믹셀. Q시리즈(QDD) 26.9 출시 · 우즈벡 완공 26.10~11, 가동 27년 초 이연 · 2031년 CAPA 500만개 (IR 26.9.2) · 휴머노이드 \'사피엔스\' 26.11 출시(Q시리즈 23개, 27년 인도)', cat: 'gear' },
+    { company: '로보티즈', ticker: '108490', parts: '사이클로이드(DYD)·유성 QDD 액추에이터·로봇손', customer: '글로벌 휴머노이드 OEM', note: '다이나믹셀. Q시리즈(QDD) 26.9 출시 · 우즈벡 생산기지 구축 중·27년 2분기 가동 목표(분기보고서 2026.09) · 2031년 CAPA 500만개 (IR 26.9.2) · 휴머노이드 \'사피엔스\' 26.11 출시(Q시리즈 23개, 27년 인도) · 대관절 80사이즈·소관절 60사이즈 (회사 IR 26.9) · 2028년 우즈벡 양산 시 1천만원대 — 회사 목표(회사 IR 26.9) · 26년 3분기 누적 액추에이터 출하 약 33만 개(25년 연간 약 22만 개)·연간 약 45만 개 예상(연초 목표 50만 개) · 수주잔고 100만 개 이상(25년 말 약 41만 개)(회사 발표) · Pollen Robotics 공급계약 40억 원(26.11.19) · 주요 액추에이터 FCC 인증 확보(업계 자료 26.12) · X시리즈 ASP 20~30만원대(라인업 100여 종) · 수출 물량 80% 이상 (회사 IR 26.9) · 27년 믹스 Q 4 : X 4 : Y 2(변동 가능) — 회사 목표(회사 IR 26.9) · 액추에이터 출하 26년 43만개 → 27년 101만개 — 업계 추정(26.11)', cat: 'gear' },
     { company: '에스비비테크', ticker: '389500', parts: '하모닉 감속기', customer: '대기업 휴머노이드', note: '26년 200대 생산, 매출 10% 기여 · 휴머노이드용 정밀 감속기 공급계약 12.07억(26.5.19)→정정 22.84억(26.7.28)·별건 19.23억(26.8.24), 상대 국내 로봇 제조사 (DART)', cat: 'gear' },
-    { company: '에스피지', ticker: '058610', parts: '유성감속기 QDD 액추에이터', customer: '-', note: '26 상반기 SDD 양산, 연 5천대 목표 · 정밀감속기 CAPA 연 26만개 · 유성·하모닉·사이클로이드 3종 생산 (회사 자료 26.11)', cat: 'gear' },
-    { company: '한라캐스트', ticker: '125490', parts: 'Al/Mg 다이캐스팅 구조체', customer: '글로벌 휴머노이드사(개발 수주)', note: '마그네슘 다이캐스팅 국내 독보적(Optimus V2 외장소재 이력) · 수주잔고 1.2조 · 글로벌 AI 자동차사 1차 협력사 등록 (언론종합·공시) · 로봇 수주잔고 1Q26말 136억→2Q26말 303억(개발·샘플 단계, 회사 자료)', cat: 'body' },
+    { company: '에스피지', ticker: '058610', parts: '유성감속기 QDD 액추에이터', customer: '레인보우로보틱스(하모닉·유성 감속기)', note: '26 상반기 SDD 양산, 연 5천대 목표 · 정밀감속기 CAPA 연 26만개 · 유성·하모닉·사이클로이드 3종 생산 (회사 자료 26.11) · CAPA는 26년 판매량 3.4만개의 약 8배 — 업계 추정(26.11) · 삼성전자 봇핏 감속기·액추에이터 공급 이력 · LG전자 악시움 액추에이터용 감속기 기술 협력 진행(업계 자료 26.12)', cat: 'gear' },
+    { company: '우림피티에스', ticker: '101170', parts: '휴머노이드용 소형 유성기어 감속기(액추에이터 개발 중)', customer: '로봇 부문 주요 고객 \'북미 B사, 국내 L사·H사 외\'(분기보고서 2026.09 표기)', note: '-', cat: 'gear' },
+    { company: '한라캐스트', ticker: '125490', parts: 'Al/Mg 다이캐스팅 구조체', customer: '글로벌 휴머노이드사(개발 수주)', note: '마그네슘 다이캐스팅 국내 독보적(Optimus V2 외장소재 이력) · 수주잔고 25년말 1.2조/1Q26 1.1조 · 글로벌 AI 자동차사 1차 협력사 등록 (언론종합·공시) · 로봇 수주잔고 1Q26말 136억→2Q26말 303억(개발·샘플 단계, 회사 자료)', cat: 'body' },
     { company: '화신', ticker: '010690', parts: '바디/앞부분', customer: 'BD Atlas 후보', note: '기존 샤시 업체', cat: 'body' },
     { company: '서연이화', ticker: '200880', parts: '외장·골격', customer: '-', note: '-', cat: 'body' },
     { company: '한국피아이엠', ticker: '448900', parts: 'MIM 감속기 ASSY·티타늄 분말·구조 부품', customer: 'BD·현대차·북미 로봇사', note: '하모닉 미검토(유성·사이클로이드 2트랙) · 구조 부품 소량 양산 발주 진행, BD가 타임라인 최선두 (컨콜 26.8.27) · 손 감속기 지름 8~20mm 개발(대당 24~40개), 글로벌 휴머노이드사향 6종 샘플 테스트·27년 초 양산 여부 결정 (회사 자료 26.11)', cat: 'gear' },
-    { company: '삼현', ticker: '-', parts: '액추에이터 모듈(모터·감속기·제어기)', customer: '북미 휴머노이드사', note: '26.9 초도 양산 계약 1건·12월 초기 물량 출하 예정 · 2공장 액추에이터 CAPA 50만개 27.4까지 확보 계획 (회사 자료 26.11)', cat: 'body' },
     { company: 'LG에너지솔루션', ticker: '373220', parts: '원통형 배터리 2170', customer: 'Optimus + 로봇 6곳', note: '미국 AZ 현지조달', cat: 'batt' },
-    { company: '삼성SDI', ticker: '006400', parts: '원통형 배터리', customer: '현대차 MobED', note: '헝가리 2028 양산 · 휴머노이드용 원형 셀 일부 채용 물량 확인 (IR 26.9.1)', cat: 'batt' },
+    { company: '삼성SDI', ticker: '006400', parts: '원통형 배터리', customer: '현대차 MobED', note: '헝가리 2028 양산 · 휴머노이드용 원형 셀 일부 채용 물량 확인 (IR 26.9.1) · 원형 배터리 우주항공·휴머노이드 신규 거래선 확보 (3Q26 실적 발표자료 26.10) · 신규 사업용 고출력·장수명 원형, 글로벌 선도 업체를 거래선으로 확보(고객명 미공개) (3Q26 실적 콜 발언 26.10.29) · 신규 사업 물량 27년부터 증가, 28년 신규 사업 합산이 원형 매출의 10% 이상 — 회사 목표(3Q26 실적 콜 발언 26.10.29) · 휴머노이드용 전고체 배터리 샘플 출하 (3Q26 실적 발표자료 26.10) · 복수 고객과 휴머노이드 프로젝트 진행 · 26.9부터 셀·팩 샘플 공급, 고객 평가 중 · 양극재·고체전해질 공급망 준비 중 (3Q26 실적 콜 발언 26.10.29) · 27년 하반기 상용화 — 회사 목표(3Q26 실적 콜 발언 26.10.29)', cat: 'batt' },
     { company: '대주전자재료', ticker: '078600', parts: '실리콘 음극재', customer: '-', note: '고출력 배터리 핵심', cat: 'batt' },
     { company: '엘앤에프', ticker: '066970', parts: '하이니켈 양극재', customer: '-', note: 'NCMA 양극재', cat: 'batt' },
     { company: '알에스오토메이션', ticker: '140670', parts: '제어기', customer: '-', note: '-', cat: 'ctrl' },
@@ -259,15 +262,15 @@ const DASHBOARD_DATA = {
      US Physical AI 밸류체인
      ══════════════════════════════════════ */
   usValueChain: [
-    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅', tp: '$269.82', cp: '$211.50' },
-    { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자', tp: '$312.94', cp: '$271.17' },
-    { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위', tp: '-', cp: '-' },
-    { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)', tp: '$157.00', cp: '$136.28' },
-    { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표. 물류·자동차 85%', tp: '$67.60', cp: '$65.92' },
-    { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유. Industrial Motion +12% YoY', tp: '$122.42', cp: '$116.34' },
-    { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주. 관절 시스템 통합 공급', tp: '$243.56', cp: '$206.26' },
-    { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주. 고객 집중도 리스크', tp: '-', cp: '-' },
-    { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주', tp: '-', cp: '-' },
+    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
+    { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자' },
+    { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위' },
+    { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)' },
+    { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표. 물류·자동차 85%' },
+    { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유. Industrial Motion +12% YoY' },
+    { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주. 관절 시스템 통합 공급' },
+    { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주. 고객 집중도 리스크' },
+    { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주' },
   ],
 
   /* ══════════════════════════════════════
@@ -446,7 +449,7 @@ const DASHBOARD_DATA = {
   /* ══ 부품 국산 대체 실세가 (언론 종합 26.8 · components #price-decline 정본) ══ */
   partsPriceDecline: {
     source: '언론 종합(新浪·钛媒体·杭州网 26.8) · GGII',
-    note: '완제품가 인하 경쟁 병행(Unitree R1 3.99만→2.99만元 등) · 중국 공급망 국산화율 90% 보도 · 한국 대응: 로보티즈 Q시리즈 80사이즈 70만원대 타깃 — 중국 동급 80만원대 하회 겨냥 (IR 26.9.2)',
+    note: '완제품가 인하 경쟁 병행(Unitree R1 3.99만→2.99만元 등) · 중국 공급망 국산화율 90% 보도 · 한국 대응: 로보티즈 Q시리즈 80사이즈 70만원대 타깃 — 중국 동급 80만원대 하회 겨냥 (IR 26.9.2) · 중국 액추에이터는 완구형 개당 100~150달러·산업용 고가형 약 150만원, 고가형 내구 1.5만 시간 수준 — 업계 추정(26.11)',
     rows: [
       { part: '하모닉 감속기', before: '3,000~5,000元(수입)', after: '1,500~2,000元(국산)', drop: '50~60%↓', note: '중국 시장 국산화율 75.11%(GGII, 24년)' },
       { part: '行星滚柱丝杠(롤러스크류)', before: '1만~1.5만元(수입)', after: '2,000~5,000元', drop: '60~80%↓', note: '绿的谐波·环动 등 양산 진입' },
@@ -462,10 +465,10 @@ const DASHBOARD_DATA = {
     source: '로보티즈 IR(26.9.2) · 한국피아이엠 컨콜(26.8.27) · GGII · 언론 종합',
     rows: [
       { route: '하모닉', trait: '정밀도 최상·백래시 최소 — 토크 밀도·내충격 열위', price: '국산 실세가 1,500~2,000元 (수입 대비 50~60% 하락)', kr: '에스비비테크 (해외: HDS·Leaderdrive)', counter: '한국피아이엠: 미검토 — 소형화 한계(HDS 양산 최소 지름 16mm 수준)·로봇 손 요구 토크(0.5N·m급) 부족 (컨콜 26.8.27)' },
-      { route: '유성 (QDD)', trait: '고토크·내충격·구조 단순 — 정밀도 중간', price: '로보티즈 Q시리즈 80사이즈 70만원대 타깃 vs 중국 동급 80만원대 (IR 26.9.2)', kr: '로보티즈(Q, 26.9 출시)·에스피지(SDD)·한국피아이엠(개발)', counter: '' },
+      { route: '유성 (QDD)', trait: '고토크·내충격·구조 단순 — 정밀도 중간', price: '로보티즈 Q시리즈 80사이즈 70만원대 타깃 vs 중국 동급 80만원대 (IR 26.9.2)', kr: '로보티즈(Q, 26.9 출시)·에스피지(SDD)·한국피아이엠(개발)·레인보우로보틱스(휴머노이드용 고출력 QDD 액추에이터 모터·감속기 시제품 기본 성능 검증 완료, 유성감속기 모듈 6종·모터 6종·제어기 4종, 분기보고서 2026.09)', counter: '' },
       { route: '사이클로이드', trait: '고토크 밀도·내충격 — 제조 난도 높음', price: '로보티즈 Y시리즈 ASP 200~400만원대, 매니퓰레이션용 (IR 26.9.2)', kr: '로보티즈(Y·DYD)·한국피아이엠(개발)', counter: '' },
     ],
-    note: '로보티즈: 이족 상용화 시 로코모션=유성 QDD·매니퓰레이션=사이클로이드 병행 필요(IR 26.9.2) · 한국피아이엠은 모터·엔코더 미보유로 감속기 ASSY·기어 부품(11~13개) 단위 대응(컨콜 26.8.27) · BOM 앵커(하모닉 20개/대·$350)와 상충하는 갱신 신호로만 기록, 수치 불변',
+    note: '로보티즈: 이족 상용화 시 로코모션=유성 QDD·매니퓰레이션=사이클로이드 병행 필요(IR 26.9.2) · 한국피아이엠은 모터·엔코더 미보유로 감속기 ASSY·기어 부품(11~13개) 단위 대응(컨콜 26.8.27) · 삼현: 고객 개발 의뢰 기준 유성:하모닉 비중이 반반에서 8:2~9:1로 이동, 유성의 토크 부족을 모터가 메워야 함(과제는 발열·전성비·내구) (회사 IR 26.11) · BOM 앵커(하모닉 20개/대·$350)와 상충하는 갱신 신호로만 기록, 수치 불변 · 해외 사례: Agility Digit 자체 개발 사이클로이드 액추에이터(S-1/A 26.11.16)',
   },
 
   /* ══ 덱스터러스 핸드 원가·수명 — 구동 방식 비교 (components #hand-cost 정본, 26.9.6) ══ */
@@ -554,12 +557,12 @@ const DASHBOARD_DATA = {
   },
 
   radarOEM: {
-    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 초기 생산 개시·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱)' },
-    figure: { name: 'Figure 03', color: '#6C5CE7', h: 168, w: 61, dof: 30, payload: 10, battery: 2, asp: 25, gear: '하모닉', customer: 'BMW', pos: '미국 공장용', note: 'Helix 자체 내재화 (OpenAI 결별) · BotQ 시간당 1대(26.4)·누적 1,000대+(26 여름, 회사 발표)' },
-    atlas: { name: 'BD Atlas', color: '#F8B739', h: 190, w: 90, dof: 56, payload: 50, battery: 5, asp: 138, gear: '유성 QDD', customer: '현대차그룹', pos: '하이엔드 산업용', note: 'RMAC 26.8 개소, 30K CAPA (28E) · 26.10 신형 핸드 4지·13DoF·직결 (BD 발표)' },
-    digit: { name: 'Agility Digit', color: '#00B894', h: 175, w: 65, dof: 28, payload: 16, battery: 3, asp: 45, gear: '사이클로이드(자체)', customer: '셰플러·GXO·토요타·AGCO', pos: '물류 특화', note: '자체 설계 구름 접촉식 사이클로이드·모터만 외부 조달 · 배치 확정 시설 11곳·누적 6.5만h+ · Digit 5 확정 주문 $3억+·27H1 배치 · 26.11 나스닥 상장 (회사 설명 26.11.24)' },
+    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 생산 개시 — 산출분이 \'첫 양산 품질 로봇\', 현 제조 공정이 상용 제품에 적합함을 입증했다고 기재. 생산능력 표는 California = Early Ramp, Texas = Construction, 능력 수치 빈칸(Tesla 3Q26 Update 26.10.21)·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · AI5 는 Optimus 로, 차량은 AI4 유지(Tesla CEO X 답글 26.11.22) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱)' },
+    figure: { name: 'Figure 03', color: '#6C5CE7', h: 168, w: 61, dof: 30, payload: 10, battery: 2, asp: 25, gear: '하모닉', customer: 'BMW', pos: '미국 공장용', note: 'Helix 자체 내재화 (OpenAI 결별) · BotQ 시간당 1대(26.4)·1,000번째 F.03 생산(26.7.23, Figure CEO X 게시물) · F.02 퇴역 발표(26.9.30, 회사 글) · Helix 2.5 공개(26.9.17)' },
+    atlas: { name: 'BD Atlas', color: '#F8B739', h: 190, w: 90, dof: 56, payload: 50, battery: 5, asp: 138, gear: '유성 QDD', customer: '현대차그룹', pos: '하이엔드 산업용', note: 'RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표, 27년 HMGMA 내 새 건물로 이전, 현재의 약 10배(BD 보도자료 26.9.21), 30K CAPA (28E) · 26.10 신형 핸드 4지·13DoF·직결 (BD 발표) · 2026년 배치분 전량 확정(RMAC·Google DeepMind), 추가 고객은 2027년 초부터(BD 발표 26.1.5)' },
+    digit: { name: 'Agility Digit', color: '#00B894', h: 175, w: 65, dof: 28, payload: 16, battery: 3, asp: 45, gear: '사이클로이드(자체)', customer: '셰플러·GXO·토요타·Mercado Libre', pos: '물류 특화', note: '자체 설계 구름 접촉식 사이클로이드·모터만 외부 조달 · 부품의 약 66% 를 미국 공급사에서 조달(26.6.30) · 배치 확정 시설 11곳·누적 6.5만h+ · Digit 5 확정 주문 $3억+(1,000대·3년 RaaS 1건, 마일스톤·사양 충족 조건, 상대는 고객이자 특수관계자, 26.11.13 현재 이 계약 배치 로봇 없음) · 조기 공급 27년 상반기·일반 공급 목표 27년 말 · SPAC 합병(Churchill Capital Corp XI) 26.11.4 종결·11.5 나스닥 거래 개시(AGLT) (회사 설명 26.11.24·S-1/A 26.11.16) · Digit 5(26.9.15 공개): 키 1.81m·129kg·가반하중 50lb(v4 35lb)·가동 90분·충전 9분·도달 2.2m, 급속충전 배터리는 라이선스 기술(휴머노이드 분야 독점)(S-1/A 26.11.16) · 회사 예시 구매가 약 $200,000(424B3 26.10.13) — 레이더·시뮬레이터 ASP 값은 기존 유지' },
     g1: { name: 'Unitree G1', color: '#E17055', h: 132, w: 35, dof: 23, payload: 2, battery: 1.5, asp: 13.5, gear: '유성', customer: '범용', pos: '중국 저가형', note: '26.8.19 상하이 과창판 상장, BOM 790만원' },
-    neo: { name: '1X Neo', color: '#0984E3', h: 168, w: 30, dof: 75, payload: 25, battery: 2, asp: 20, gear: '유성', customer: '일반 소비자', pos: '서비스·가정용', note: '26H2 소비자 배송 시작' },
+    neo: { name: '1X Neo', color: '#0984E3', h: 168, w: 30, dof: 75, payload: 25, battery: 2, asp: 20, gear: '유성', customer: '일반 소비자', pos: '서비스·가정용', note: '26H2 소비자 배송 계획 · 회사 소식 페이지 기준 유료 고객 인도 발표 없음(26.12.14 조회)' },
     /* 신규 기체(26-08-23, WRC/WAIC 공개분) — partial: 미공개 수치가 있어 스펙 표에만 표시, 레이더·ASP 시뮬레이터 제외. 관절별 감속기·토크 미공개로 oemSpecs(해부 다이어그램)는 미추가 */
     xiaomi: { name: 'Xiaomi 차세대', color: '#FF9F43', partial: true, h: 170, w: 66, dof: 66, gear: '미공개', customer: '자사 EV공장(실증)', pos: '자사 제조 실증', note: 'WRC 2026 첫 공개 — 1.70m·66kg·전신 66DoF(약 절반이 손). EV공장 4개월 실습 나사체결 98%, 26년말 소규모 상용화(회사 발표)' },
     a3ultra: { name: 'AgiBot A3 Ultra', color: '#EE5253', partial: true, h: 174, w: 60, dof: 51, payload: 5, gear: '미공개', customer: '룽치(3C 라인) 등', pos: '중국 양산 선두권', note: 'WAIC 2026 공개 — 액티브 51DoF+OmniHand 20DoF·팔당 5kg·연속 8시간·700TOPS. 시리즈 누적 생산 1.5만대(26.6, 회사 발표)' },
@@ -579,6 +582,8 @@ const DASHBOARD_DATA = {
     ip: { value: 'IP67', label: '방진방수' },
     tempRange: { min: -20, max: 40, unit: '°C', label: '작동 온도' },
     battery: { type: 'Self-swappable', label: '배터리' },
+    sustainedLift: { value: 30, unit: 'kg', label: '지속 하중 (순간 50kg, BD 제품 글·게시일 미표기)' },
+    runtime: { value: 4, unit: '시간', label: '배터리 지속 · 자율 교체 (BD 제품 글·게시일 미표기)' },
     sensing: { value: '촉각 + 360° 카메라', label: '센싱' },
     joints: { value: 'Continuous Range of Motion', label: '관절 가동범위' },
     dof: 56,
@@ -591,7 +596,7 @@ const DASHBOARD_DATA = {
   hmgRobotics: {
     source: 'JPM Conference 2026 / HMG IR',
     captiveDemand: 25000,
-    rmcaLaunch: '2026년 8월 개소 — 조지아 HMGMA 인근 · Atlas 소규모 훈련 진행 중, 연내 본격 가동(언론 종합 26.8.23)',
+    rmcaLaunch: '2026년 8월 개소 — 조지아 HMGMA 인근 · Atlas 소규모 훈련 진행 중, 연내 본격 가동(언론 종합 26.8.23) · 26.9.21 공식 개소 발표(BD 보도자료)',
     factoryCapacity: 30000,
     actuatorPlantCapacity: 350000,
     actuatorPlantLaunch: 2028,
@@ -648,7 +653,7 @@ const DASHBOARD_DATA = {
       ],
     },
     costRoadmap: {
-      source: 'McKinsey, Goldman Sachs, Tesla IR',
+      source: 'McKinsey, Tesla IR',
       milestones: [
         { year: 2025, asp: 150000, volume: 13400, note: '초기 양산 단계' },
         { year: 2026, asp: 120000, volume: 50000, note: '중국 가격 경쟁 시작' },
@@ -741,7 +746,7 @@ const DASHBOARD_DATA = {
         { gen: '2세대', name: 'π0 / OpenVLA', desc: 'VLM + Diffusion/Flow Action Head', year: '2024' },
         { gen: '3세대', name: 'π0.5 / GR00T N1', desc: 'Dual System (System1 빠른 행동 + System2 느린 추론)', year: '2025' },
         { gen: '4세대', name: 'π0.6 / RD-VLA / MeM', desc: 'RL 자기개선 + Latent Reasoning + Embodied Memory', year: '2025-26' },
-        { gen: '5세대', name: 'Dream Zero / WAM', desc: 'World + Action 동시 디코딩. 물리적 세계 자체를 모델링', year: '2026' },
+        { gen: '5세대', name: 'Dream Zero / GR00T 2 (WAM)', desc: 'World + Action 동시 디코딩. 물리적 세계 자체를 모델링', year: '2026' },
       ],
     },
 
@@ -754,6 +759,7 @@ const DASHBOARD_DATA = {
           versions: [
             { ver: 'N1', date: '2025.03', keyFeature: 'Dual System (S1 빠른 액션 + S2 느린 VLM 추론)', actionHead: 'Diffusion Transformer', training: 'Omniverse 시뮬레이션 + Real Data' },
             { ver: 'N1.5', date: '2025.05', keyFeature: 'Cross-Embodiment 강화, 더 많은 로봇 지원', actionHead: 'Diffusion Transformer', training: 'Expanded Sim+Real, 더 많은 로봇 폼팩터' },
+            { ver: 'GR00T 2', date: '2026.11', keyFeature: '월드 액션 모델(미래 영상+액션 동시 생성). 처음 보는 50개 작업 제로샷 40%·시연 1개 71%·5개 95% (NVIDIA 연구 페이지 26.11)', actionHead: '확산 트랜스포머 + 로봇별 헤드', training: '사람 1인칭 영상 402,730시간·핸드헬드 UMI 10,184시간·로봇 원격조작 23,500시간' },
           ],
           strength: 'NVIDIA 인프라(Omniverse/Cosmos/OSMO) 통합 에코시스템',
           weakness: '독자 하드웨어 없음, 파트너 의존',
@@ -763,6 +769,7 @@ const DASHBOARD_DATA = {
           versions: [
             { ver: 'Gemini Robotics', date: '2025.03', keyFeature: 'Gemini 2.0 VLM + Action Output, 강력한 언어·시각 이해', actionHead: 'Autoregressive + Flow Matching', training: 'Web-scale Pretraining + Robot Fine-tuning' },
             { ver: 'Gemini Robotics-ER', date: '2025.03', keyFeature: 'Embodied Reasoning 특화. Safety, Human-Robot Interaction', actionHead: 'Autoregressive', training: 'Diverse Robot Fleet' },
+            { ver: 'Gemini Robotics 2', date: '2026.07.30', keyFeature: '3종(VLA, ER 2 추론 모델, On-Device 2). ER 2 가 상위 계획·조율 모델로 VLA 를 조율, 휴머노이드 전신 제어(Apptronik Apollo 2) (DeepMind 블로그 26.7.30)', actionHead: '—', training: '—' },
           ],
           strength: '초대형 Foundation Model 기반, 최강 언어·시각 이해력',
           weakness: '공개 접근 제한, 특정 로봇 플랫폼 종속',
@@ -803,7 +810,7 @@ const DASHBOARD_DATA = {
       nvidiaRoboticsStack: [
         { name: 'Omniverse', role: '디지털 트윈 / 시뮬레이션 플랫폼', desc: 'USD 기반 물리 정확 시뮬레이션. 공장·도시·로봇 학습 환경 구축' },
         { name: 'Cosmos', role: 'World Foundation Model', desc: '물리 세계 예측 모델. Sim 데이터 증강 + Synthetic Data 생성' },
-        { name: 'GR00T', role: 'Humanoid Foundation Model', desc: '범용 휴머노이드 AI. Dual System (N1/N1.5). Cross-Embodiment' },
+        { name: 'GR00T', role: 'Humanoid Foundation Model', desc: '범용 휴머노이드 AI. Dual System (N1/N1.5) → GR00T 2(26.11)는 월드 액션 모델. Cross-Embodiment' },
         { name: 'Isaac Lab', role: '로봇 학습 프레임워크', desc: 'GPU 병렬 RL/IL 학습. Sim-to-Real Transfer Pipeline' },
         { name: 'OSMO', role: '오케스트레이션 플랫폼', desc: 'Omniverse + Cosmos 통합. 시뮬-학습-배포 전체 워크플로우 관리' },
         { name: 'Jetson Thor', role: '로봇 엣지 컴퓨팅', desc: '차세대 로봇 SoC. GR00T 추론 실행. T5000 2,070 FP4 TFLOPS (NVIDIA)' },
@@ -839,11 +846,12 @@ const DASHBOARD_DATA = {
       { term: 'Domain Randomization', full: 'Domain Randomization', def: '시뮬레이션 파라미터를 무작위 변경하여 Sim-to-Real 일반화 향상', category: 'sim' },
       { term: 'Inverse Dynamics', full: 'Inverse Dynamics Model', def: '현재→목표 상태로 가기 위한 행동을 추정하는 모델', category: 'method' },
       { term: 'MPC', full: 'Model Predictive Control', def: '여러 행동 후보를 시뮬레이션하여 최적 행동을 선택하는 제어 방식', category: 'method' },
-      { term: 'WAM', full: 'World Action Model', def: 'VLA의 후속 패러다임. 세계 상태(픽셀)와 행동(액션)을 동시에 디코딩하는 모델 (NVIDIA Dream Zero)', category: 'model' },
+      { term: 'WAM', full: 'World Action Model', def: 'VLA의 후속 패러다임. 세계 상태(픽셀)와 행동(액션)을 동시에 디코딩하는 모델 (NVIDIA Dream Zero · GR00T 2(26.11))', category: 'model' },
+      { term: '에이전틱 로보틱스', full: 'Agentic Robotics', def: '범용 AI 모델이 작업 분해·코드 생성·도구 호출·기억·계획 수정으로 로봇을 움직이는 방식. 두 형태: 범용 모델이 코드로 직접 조종 / 학습된 로봇 정책(VLA·WAM)을 도구로 호출해 그 위에 얹음(예: Agentic GR00T 2). CoRL 2026 전용 워크숍(26.11.12, 채택 논문 39편)', category: 'model' },
       { term: 'Dream Zero', full: 'Dream Zero', def: '미래를 꿈꾸며(Dream) 행동하는 정책 모델. 비디오 예측 + 액션을 jointly decode. Zero-shot 일반화', category: 'model' },
       { term: 'Ego Scale', full: 'Egocentric Scale', def: '인간 1인칭 비디오 21K시간으로 사전학습. 로봇 데이터 없이 덱스터리티 달성. Neuroscaling Law 발견', category: 'data' },
       { term: 'Pi0 (파이제로)', full: 'Pi-Zero · Physical Intelligence', def: 'Physical Intelligence의 범용 VLA. 구글 SigLIP(시각)+Gemma(언어)=PaliGemma 백본 + Flow Matching 액션 헤드. 7종 로봇을 한 모델로 동시 학습. 정밀 조작 92%. 후속 Pi0.5/0.6', category: 'model' },
-      { term: 'GR00T', full: 'NVIDIA Isaac GR00T', def: 'NVIDIA 대표 휴머노이드 VLA. N1→1.5→1.6→1.7 빠른 진화. Eagle/Cosmos VLM 사용. DreamGen 합성데이터+인간 1인칭 영상 학습. 2026.10 레퍼런스 로봇(Unitree H2 Plus+Jetson Thor) 출시', category: 'model' },
+      { term: 'GR00T', full: 'NVIDIA Isaac GR00T', def: 'NVIDIA 대표 휴머노이드 VLA. N1→1.5→1.6→1.7 빠른 진화. Eagle/Cosmos VLM 사용. DreamGen 합성데이터+인간 1인칭 영상 학습. 2026.10 레퍼런스 로봇(Unitree H2 Plus+Jetson Thor) 출시 · 2026.11 GR00T 2 공개 — Cosmos 기반 오픈 월드 액션 모델(WAM)로 전환(CoRL 2026)', category: 'model' },
       { term: 'Cosmos 3.0', full: 'NVIDIA Cosmos', def: 'NVIDIA 물리 AI 파운데이션 모델(2026.06 발표). Mixture of Transformers 옴니 모델 — VLM·월드모델·시뮬레이터·정책을 하나로. "compute is data". 물리 AI 최전선', category: 'model' },
       { term: 'Alpamayo 2', full: 'NVIDIA Alpamayo', def: 'NVIDIA 자율주행 오픈 모델(2026.06). "세계 최초 추론형 AV". Hyperion(글로벌 차량 ~80%) 위에서 작동. GR00T와 같은 물리 AI 스택의 자동차 버전', category: 'model' },
       { term: 'DreamGen', full: 'DreamGen Pipeline', def: 'NVIDIA 합성 데이터 생성. 실 로봇 영상으로 비디오모델 fine-tune→안 본 동작 영상 생성→Inverse Dynamics로 액션 추산→VLA 학습. 실데이터 병목 우회', category: 'data' },
@@ -1154,7 +1162,7 @@ const DASHBOARD_DATA = {
     // OEM별 액추에이터 개수·구성 (열지도 표기용)
     oemActuators: {
       optimus: { dof: '~50 DOF (체 28 + 손 11/개 · Gen3 손 22/개)', rot: '체 회전형 14 + 선형 14 (하모닉)', lin: '전완 텐덤 25개 (손 23 + 손목 2)', note: '대시보드 표기 22는 Gen3 손 기준·Gen3 목표 0.08mm' },
-      atlas: { dof: '56 DOF (전신)', rot: '유성 QDD 회전형 31개 (모비스)', lin: '손 제외 액추에이터 56개 · 손 7개/손', note: 'BD 전기 Atlas·모비스 100% 공급 (JPM 2026)' },
+      atlas: { dof: '56 DOF (전신)', rot: '유성 QDD 회전형 31개 (모비스)', lin: '손 제외 액추에이터 56개 · 손 7개/손(GR2) → 신형 GR3 는 13자유도(BD 기술 글, 게시일 미표기·양산 탑재 미확인)', note: 'BD 전기 Atlas·모비스 100% 공급 (JPM 2026)' },
       g1: { dof: '23 DOF (기본) ~ 43 DOF (Dex 손 포함)', rot: '전신 유성 QDD (2단 ~15:1)', lin: '—', note: '23은 손목·덱스 손 비활성 기본 구성' },
     },
     // ① 이미지 핫스팟 (좌표 = 이미지 컨테이너 대비 %)
@@ -1191,7 +1199,7 @@ const DASHBOARD_DATA = {
       { ratio: 15, label: 'G1 유성 2단 ~15:1', tag: '' },
       { ratio: 110, label: '하모닉 100:1+', tag: '' },
     ],
-    // ⑤ 1X NEO 손 스펙 (출처: 언론 종합 — 증권사명 미표기)
+    // ⑤ 1X NEO 손 스펙 (출처: 1X 블로그 'NEO's Hands' 26.7.9. cycles 는 손목 관절 기준)
     neoHand: { dof: '25 DOF', tendonRatio: '5:1~15:1', grip: '45N', wristTorque: '17.75Nm', precision: '±0.2mm', ingress: 'IP68', cycles: '>2M cycles', origin: 'In-House' },
     // ④ I²R 발열 시뮬 상수 [개념 시연·자체추정]
     thermalSim: { alExpand: 2.3, alLength: 100, limitUm: 80, note: '2.3µm/°C · 알루미늄 100mm · 손끝 정밀도 목표 80µm' },
@@ -1199,7 +1207,7 @@ const DASHBOARD_DATA = {
     krCases: {
       neooto: { name: '네오오토', code: '212560', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['Atlas 유성 QDD 액추에이터 31개 대응(손 제외 전체 56개)', '유성감속기 $55~230 vs 하모닉 $150~700 — "원가 파괴"가 채택 이유', '액추에이터 내 감속기 원가 $165(29%) · 모비스 단가목표 $500~1,000', '기어 정밀도 5µm · 백래시 3 arc-min · 가공시간 자동차(15~20초)의 3~4배', '소재 전환: 항공 특수강 2만원/kg → 자동차 합금강 1,200원/kg', '"로봇 1대 = 자동차 약 10.7대분 기어 콘텐츠" [추정]'] },
       hanla: { name: '한라캐스트', code: '125490', tag: '열관리·캐스팅', anchor: 'kr_valuechain.html', points: ['"전기 변환"(칩 방열·보호 케이스류) 글로벌 AI사(테슬라)향 1,000억 수주·26.2 양산 개시', '로봇향은 칩은 유사하나 형상 별도 개발 중', '로봇 최대 부품 = 가슴부 800톤급(자동차 전장 최대 2,500톤)', '카메라 모듈(삼성전기·LG이노텍 경유) 로봇 동일 탑재', '대당 콘텐츠 약 3.3만원 [추정]'] },
-      woorim: { name: '우림피티에스', code: '101170', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['BD 휴머노이드용 유성기어 감속기(관절·어깨)', '개발 시제품 200세트(약 5~6억) 납품 완료 · 양산 시제품 26.3Q 납품 예정', '"BD 공개 영상 제품에 자사 개발 시제품 포함"', '2026 액추에이터 개발 착수 · 2027 시제품 목표', '로봇 정밀라인 연 최대 2만세트(실질 1만) [추정]'] },
+      woorim: { name: '우림피티에스', code: '101170', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['북미 B사 휴머노이드용 유성기어 감속기(관절·어깨)', '개발 시제품 200세트(약 5~6억) 납품 완료 · 1차 공급 25년 완료 · 2차 공급분 제작 중(회사 IR 26.12) · 양산 시제품 납품 완료 여부는 미확인', '"B사 공개 영상 제품에 자사 개발 시제품 포함"(회사 IR 26.6)', '2026 액추에이터 개발 착수 · 2027 시제품 목표', '로봇 정밀라인 연 최대 2만세트(실질 1만) [추정]', '로봇정밀 부문 매출 24년 11.5억 → 25년 13.9억 → 26년 1~9월 누적 6.5억(매출 비중 1.7%) · 로봇 부문 주요 고객 표기 \'북미 B사, 국내 L사·H사 외\' (분기보고서 2026.09)', '휴머노이드 감속기 개발·공급 협의 중인 업체 해외 2곳·국내 3곳(업체명 비공개, 회사 IR 26.12)'] },
     },
   },
 
@@ -1219,6 +1227,19 @@ const DASHBOARD_DATA = {
      Update Log — 모든 페이지에 표시
      ══════════════════════════════════════ */
   updateLog: [
+    {
+      date: '2026-12-14',
+      title: '26.12 일괄 갱신 — Agility 상장 공시 · Tesla 3Q26 Update · 출하 집계 3분기 · 미중 규제 진행 · 한국 공급망 행 신설 · 핸드·감속기 수요 · GR00T 2·에이전틱 로보틱스',
+      source: 'Agility S-1/A(26.11.16)·424B3(26.10.13) · Tesla 3Q26 Update·10-Q · BD·Figure·1X·Apptronik 보도자료·블로그 · DART 분기보고서(2026.09)·각사 공시·발표 · Counterpoint·IDC·IFR·Interact Analysis·McKinsey · 미 의회·FCC·국방부 · 중국 상무부 공고 제63호 · 산업부·과기정통부 보도자료 · arXiv 논문·NVIDIA 연구 페이지·Google DeepMind 블로그 · 특허 공개 원문 · 업계 추정',
+      changes: [
+        '시장: Agility 공시 반영(26.11.4 합병 종결·11.5 거래 개시, Digit 5 사양, RaaS·구매 예시가, 자재비 경로, $3억+ 계약 조건) · Tesla 3Q26 Update 생산능력 표·12.3 주총 일정·목표 지연 이력 · Figure 1,000번째 F.03(26.7.23)·F.02 퇴역 · BD RMAC 26.8 소규모 가동/26.9.21 공식 개소 발표 구분·Atlas 행 신설 · Apptronik·GXO 의향서 · IFR 병기',
+        '경쟁: 출하 집계 병기(Counterpoint 26H1·3분기 점유율, IDC 26H1, IFR 2025) · 26년 전망과 2027·2030·2035 전망 병기 · 중국 다리형 로봇 수출 허가제(26.11.30 공고, 12.29 시행) · 미국 NDAA 타협안(H.R. 11244, 12.14 조회 기준 미성립)·FCC Covered List 추가(26.7.28)·국방 자석 규정 적용 범위',
+        'KR: 레인보우로보틱스·원익로보틱스·우림피티에스 행 신설 · 삼현 분류 변경(액추에이터)·자동화 라인 CAPA 목표 · 로보티즈 출하·수주잔고 · 삼성SDI 원형 휴머노이드 신규 거래선·전고체 샘플 출하 · 삼성전자 RX 조직·손 특허 · 공공구매 확대안·2027 예산 확정 수치',
+        'US: NVIDIA 행에 Halos for Robotics 첫 휴머노이드 파트너 추가 · 목표주가·현재가 열 삭제 · 27.1.1 국방 조달 자석 규정 안내',
+        '기술: 핸드 구동 방식 표 4행 추가·하이브리드 구동·F/T·촉각 센서·핸드 부품 수요 [업계 추정] · 고감속 유성 전환·카탈로그 토크 밀도 비교 · 자석 생산능력 대 중희토 병목 · 공급망 병목 강도(McKinsey 26.4.17) · Agility 자재비 공시 사례 · Atlas 사양 2개 항목(지속 하중·배터리 지속) 추가',
+        'SW·개요: GR00T 2(26.11)·Gemini Robotics 2(26.7.30) 버전 행 추가 · 에이전틱 로보틱스 실증 스냅샷(비교 연구 5건)·용어집 항목 신설 · Helix 02·2.5 설명 · Tesla 학습용 연산 400MW 계획 · 프레임워크 한국 정책 수치 박스 신설 · TAM 표 출처 표기 정리 · 캐시버스터 v=20261214',
+      ],
+    },
     {
       date: '2026-12-08',
       title: '감각·구동 연구 해설 보강 · 영상 링크 삭제',

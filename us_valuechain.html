@@ -46,7 +46,7 @@ a{color:inherit}
 .pw-bar-label{font-family:var(--mono);font-size:10px;color:var(--ink-3);min-width:100px;text-align:right}
 .pw-bar{height:20px;border-radius:4px;transition:width .4s;position:relative;min-width:16px;display:flex;align-items:center;justify-content:flex-end;padding-right:6px}
 .pw-bar-val{font-family:var(--mono);font-size:9px;font-weight:700;color:rgba(255,255,255,.9)}
-.vc-row{display:grid;grid-template-columns:140px 200px 200px 1fr;gap:0;font-size:11.5px;border-bottom:1px solid var(--line);padding:7px 0}
+.vc-row{display:grid;grid-template-columns:140px 200px 1fr;gap:0;font-size:11.5px;border-bottom:1px solid var(--line);padding:7px 0}
 .vc-company{font-weight:600;display:flex;align-items:center;gap:4px}
 .vc-flag{font-size:13px}
 .vc-ticker{font-family:var(--mono);font-size:9px;color:var(--ink-3);margin-left:4px}
@@ -77,17 +77,17 @@ a{color:inherit}
 </style>
 <script>
 const DATA = [
-  { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅', tp: '$269.82', cp: '$211.50' },
-  { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자', tp: '$312.94', cp: '$271.17' },
-  { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위', tp: '-', cp: '-' },
-  { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)', tp: '$157.00', cp: '$136.28' },
-  { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표. 물류·자동차 85%', tp: '$67.60', cp: '$65.92' },
-  { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유. Industrial Motion +12% YoY', tp: '$122.42', cp: '$116.34' },
-  { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주. 관절 시스템 통합 공급', tp: '$243.56', cp: '$206.26' },
-  { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주. 고객 집중도 리스크', tp: '-', cp: '-' },
-  { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주', tp: '-', cp: '-' },
-  { company: 'Allegro MicroSystems', ticker: 'ALGM', layer: '제어', parts: '48V 게이트드라이버·TMR 각도/위치센서·In-Phase 전류센서', note: '관절 FOC 피드백+안전(OCP) IC. 자기센싱 #1. MCU·FET·모터 미생산. 휴머노이드 ~$150/대 [자체추정]', tp: '-', cp: '-' },
-  { company: 'Vishay Precision', ticker: 'VPG', layer: '인지', parts: 'strain-gauge 관절 토크센서·6축 F/T·촉각(e-skin)', note: '관절 출력토크 직접측정(외측 루프). 美 2개 고객 design-in. 대당 $150~500 [자체추정]', tp: '-', cp: '-' },
+  { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
+  { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자' },
+  { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위' },
+  { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)' },
+  { company: 'Cognex', ticker: 'CGNX', layer: '인지', parts: '머신비전·검사 자동화·OneVision', note: '비정형 작업 확산의 인지 계층 대표. 물류·자동차 85%' },
+  { company: 'Timken', ticker: 'TKR', layer: '실행', parts: '고정밀 베어링·리니어모션·동력전달', note: 'Cone Drive·Spinea·Rollon 보유. Industrial Motion +12% YoY' },
+  { company: 'Regal Rexnord', ticker: 'RRX', layer: '실행', parts: '모터·드라이브·감속기·베어링·액추에이터', note: '2025 휴머노이드 OEM $40M 수주. 관절 시스템 통합 공급' },
+  { company: 'Symbotic', ticker: 'SYM', layer: '통합', parts: 'AI 물류 자동화 시스템', note: '물류 자동화 순수 성장주. 고객 집중도 리스크' },
+  { company: 'Parker-Hannifin', ticker: 'PH', layer: '실행', parts: '액추에이터·리니어모션', note: '산업용 구동부 대형주' },
+  { company: 'Allegro MicroSystems', ticker: 'ALGM', layer: '제어', parts: '48V 게이트드라이버·TMR 각도/위치센서·In-Phase 전류센서', note: '관절 FOC 피드백+안전(OCP) IC. 자기센싱 #1. MCU·FET·모터 미생산. 휴머노이드 ~$150/대 [자체추정]' },
+  { company: 'Vishay Precision', ticker: 'VPG', layer: '인지', parts: 'strain-gauge 관절 토크센서·6축 F/T·촉각(e-skin)', note: '관절 출력토크 직접측정(외측 루프). 美 2개 고객 design-in. 대당 $150~500 [자체추정]' },
 ];
 const $ = s => document.querySelector(s);
 function render() {
@@ -100,7 +100,6 @@ function render() {
       <div class="vc-company"><span class="vc-flag">🇺🇸</span>${c.company}<span class="vc-ticker">${c.ticker}</span></div>
       <div class="vc-parts"><span style="font-family:var(--mono);font-size:9px;background:${color}15;color:${color};padding:1px 5px;border-radius:3px;margin-right:4px">${c.layer}</span>${c.parts}</div>
       <div class="vc-customer">${c.note}</div>
-      <div class="vc-note">${c.tp !== '-' ? 'TP '+c.tp+' / CP '+c.cp : ''}</div>
     </div>`;
   });
   el.innerHTML = html;
@@ -121,7 +120,7 @@ window.addEventListener('DOMContentLoaded', render);
     <div class="scroll-x">
       <div style="min-width:700px">
         <div class="vc-row" style="border-bottom:2px solid var(--line-s);font-weight:600;font-size:10px;color:var(--ink-3)">
-          <div>기업</div><div>계층 · 부품</div><div>투자포인트</div><div>TP / CP</div>
+          <div>기업</div><div>계층 · 부품</div><div>투자포인트</div>
         </div>
         <div id="grid"></div>
       </div>
@@ -200,7 +199,7 @@ window.addEventListener('DOMContentLoaded', render);
     { c:'Navitas', t:'NVTS', v:'부분', asp:'$5–50', note:'GaN. 저전압(~48V) 휴머노이드선 이점 제한적.' },
     { c:'Wolfspeed', t:'WOLF', v:'의문', asp:'$0–20', note:'SiC는 고전압 EV·그리드용. ~48V 휴머노이드엔 불필요 + 재무 부실 캐비엇.' },
     { c:'EnerSys', t:'ENS', v:'부분', asp:'$0–200', note:'산업용 배터리. 온로봇 직접연결 약함.' },
-    { c:'MP Materials', t:'MP', v:'적합', asp:'상류(톤단위)', note:'희토류·완성자석 상류. 완성자석 환산 대당 ~$150–300.' },
+    { c:'MP Materials', t:'MP', v:'적합', asp:'상류(톤단위)', note:'희토류·완성자석 상류. 완성자석 환산 대당 ~$150–300. 27.1.1 국방 조달 자석 규정 시행(채굴·정제·분리 제한은 27.1.1 이후 체결 계약의 납품분부터 — 로펌 해설 기준) — 상세는 경쟁 구도 탭.' },
     { c:'Lynas', t:'LYSCF', v:'적합', asp:'상류(톤단위)', note:'희토류 산화물(톤단위) 공급.' },
     { c:'USA Rare Earth', t:'USAR', v:'부분', asp:'상류(pre-rev)', note:'희토류 자석 초기·pre-revenue 단계.' },
     { c:'Energy Fuels', t:'UUUU', v:'부분', asp:'상류(초기)', note:'우라늄=휴머노이드 무관 + 희토류 초기 단계.' },
