@@ -1076,6 +1076,56 @@ window.addEventListener('DOMContentLoaded', function(){ render(); document.query
       </div>
     </section>
 
+    <!-- ═══ GPT와 Claude가 VLA를 대체한다고? ═══ -->
+    <section id="sec-vla-agent" class="card section-gap" style="border-left:4px solid #6C5CE7">
+      <div class="card-title">🤔 GPT와 Claude가 VLA를 대체한다고? — 2026 Physical AI의 새 흐름 <span class="badge" style="background:#6C5CE7;color:#fff">에이전틱 로보틱스</span></div>
+      <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;font-size:12px;color:var(--ink-2);line-height:1.75;margin-bottom:14px"><b style="color:var(--ink)">한 줄 답:</b> 아직 대체는 아니다. 로봇 데이터로 따로 학습하지 않은 범용 AI가 <b>처음 보는 작업에서 VLA를 앞서는 결과</b>가 26년 9~11월에 잇따라 나왔지만, <b>느리고, 물체에 닿는 순간의 힘 조절에 약하다</b>. 그래서 "범용 AI가 생각하고, VLA·WAM이 움직이는" 결합 구조가 함께 나오고 있다.</div>
+
+      <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:700;margin-bottom:8px">1. 무엇이 달라졌나 — 로봇 두뇌를 만드는 세 가지 방식</div>
+      <div class="scroll-x">
+        <table class="tco-table" aria-label="로봇 두뇌를 만드는 세 가지 방식">
+          <thead><tr><th scope="col">방식</th><th scope="col">쉽게 말하면</th><th scope="col">로봇 행동 데이터</th><th scope="col">강점</th><th scope="col">약점</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">VLA</th><td>로봇 시연을 많이 보고 몸에 익힌 숙련공</td><td>많이 필요</td><td>빠른 반응(π0.5 호출당 약 0.05초)</td><td>배우지 않은 물체·명령에 약함</td></tr>
+            <tr><th scope="row">WAM (월드 액션 모델)</th><td>영상으로 물리 세계를 익혀 "이렇게 밀면 저렇게 된다"를 예측하며 움직임</td><td>필요하나 사람 영상으로 상당 부분 보완</td><td>처음 보는 작업에 더 강함</td><td>예측 계산만큼 VLA보다 느림</td></tr>
+            <tr><th scope="row">에이전틱 로보틱스</th><td>GPT·Claude 같은 범용 AI가 카메라 영상을 보고 좌표나 코드를 써서 로봇을 조종</td><td>별도 학습 없이 시작</td><td>복잡한 지시 이해, 방법을 스스로 궁리</td><td>호출당 10초대, 접촉·힘 조절</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:700;margin:16px 0 8px">2. 얼마나 잘하나 — 논문 결과</div>
+      <div class="num-row">
+        <div class="num-box" style="border-left:3px solid #00B894"><div class="num-label">실제 로봇팔 12개 작업 (Apple AMP1)</div><div class="num-value">96.3% 대 27.8%</div><div class="num-sub">Claude 기반 104/108회 대 VLA π0.5 30/108회</div></div>
+        <div class="num-box" style="border-left:3px solid #6C5CE7"><div class="num-label">시뮬레이션 120개 작업 (NVIDIA Astranomy)</div><div class="num-value">74.8% 대 28.0%</div><div class="num-sub">GPT 에이전트 대 π0.5 · WAM은 36.8%</div></div>
+        <div class="num-box" style="border-left:3px solid #E17055"><div class="num-label">124개 현장 맞대결 (RoboColosseum)</div><div class="num-value">394 대 265</div><div class="num-sub">901건 중 에이전트 우세 대 VLA 우세, 동률 242</div></div>
+      </div>
+      <p style="font-size:11.5px;color:var(--ink-2);line-height:1.7;margin-top:8px"><b>왜 주목받나:</b> 지금까지 새 로봇·새 작업의 가장 큰 병목은 <b>행동 데이터를 모아 모델을 학습시키는 과정</b>이었다. 범용 AI가 이 과정을 건너뛰고 어느 정도 일을 해낸다면 개발 시간과 비용이 줄어든다. Apple 연구에서는 집기·밀기·놓기 스킬을 미리 주지 않았고, AI가 센서·인식·이동 기능을 조합하는 코드를 직접 썼다.</p>
+
+      <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:700;margin:16px 0 8px">3. 그런데 왜 아직 VLA가 필요한가</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px">
+        <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;border-top:3px solid #FF6B6B;font-size:11px;color:var(--ink-2);line-height:1.65"><b style="color:var(--ink)">① 느리다</b><br>호출 한 번에 π0.5는 약 0.05초, 범용 AI는 11.5~18.6초(Astranomy). 시뮬레이션과 달리 현실은 AI가 생각하는 동안 멈춰 주지 않는다. 호출을 크게 줄인 SOLVE도 실제 로봇에서 작업당 6.6분.</div>
+        <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;border-top:3px solid #F8B739;font-size:11px;color:var(--ink-2);line-height:1.65"><b style="color:var(--ink)">② 손끝이 약하다</b><br>SOLVE의 시뮬레이션 실패 82건 중 45건이 놓치거나 헛잡은 경우, 24건이 배치·정렬 실패. 두 가지가 약 84%. 닿는 순간의 힘을 보며 고치는 일은 빠른 저수준 모델의 몫이다.</div>
+        <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;border-top:3px solid #0984E3;font-size:11px;color:var(--ink-2);line-height:1.65"><b style="color:var(--ink)">③ 배운 일은 VLA도 잘한다</b><br>작업마다 시연 100개로 추가 학습한 π0.5는 양팔 로봇 93.6%, Franka 로봇팔 84%(RoboColosseum). 정해진 반복 작업이면 VLA가 여전히 유력하다.</div>
+        <div style="background:var(--bg-soft);border-radius:8px;padding:12px 14px;border-top:3px solid #E17055;font-size:11px;color:var(--ink-2);line-height:1.65"><b style="color:var(--ink)">④ 휴머노이드는 아직 멀다</b><br>위 실제 로봇 결과는 고정된 로봇팔 위주. RoboColosseum에서 추가 학습한 VLA 5종도 Unitree G1의 5개 작업을 끝까지 해내지 못했다.</div>
+      </div>
+
+      <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);font-weight:700;margin:16px 0 8px">4. 비용은 빠르게 내려오는 중</div>
+      <p style="font-size:11.5px;color:var(--ink-2);line-height:1.7">작업 한 번의 AI 호출 비용이 Astranomy 에이전트 방식 $36.40인 반면, AMP1은 $1.39, SOLVE는 $1.7로 보고됐다. SOLVE는 움직임을 전부 지시하지 않고 <b>핵심 자세(키포즈) 몇 개만 찍어 주고</b> 사이 동작은 기존 로봇 제어에 맡겼다. 모델·시험 조건이 서로 달라 같은 시스템의 가격 하락은 아니다.</p>
+
+      <div class="arch-diagram">
+        <div style="font-family:var(--mono);font-size:10px;color:var(--ink-3);margin-bottom:8px;text-align:center">결합 구조 — 대체가 아니라 역할 분담</div>
+        <div class="arch-flow">
+          <div class="arch-box" style="background:#6C5CE7">범용 AI<br><span style="font-size:8px;opacity:.8">지시 이해·계획·실패 복구</span></div><div class="arch-arrow">→</div>
+          <div class="arch-box" style="background:#E17055">VLA · WAM<br><span style="font-size:8px;opacity:.8">실제 동작 생성</span></div><div class="arch-arrow">→</div>
+          <div class="arch-box" style="background:#00B894">로봇 제어기<br><span style="font-size:8px;opacity:.8">관절·힘 제어</span></div>
+        </div>
+        <div style="text-align:center;font-size:10px;color:var(--ink-2);margin-top:8px;line-height:1.6">NVIDIA GR00T 2(26.11)가 이 방식을 시연: 장난감 3종 조립 각 100회에서 에이전트를 붙이면 98·97·97회, 없으면 71~84회 성공</div>
+      </div>
+
+      <p style="font-size:10px;color:var(--ink-2);line-height:1.6;margin-top:10px"><b>⚠️ 읽을 때 주의:</b> AMP1·Astranomy·GR00T 2는 저자 소속사의 자체 평가이고 외부 독립 검증이 없다. 논문마다 조건이 달라 수치끼리 직접 비교할 수 없으며, RoboColosseum은 성공률이 아니라 작업 진행도로 승패를 가렸다.</p>
+      <div style="font-size:10px;color:var(--ink-3);margin-top:6px">출처: RoboColosseum(arXiv 2611.02497, 26.11.2) · AMP1(arXiv 2611.09892 v4, 26.11.24) · SOLVE(arXiv 2611.34750, 26.11.25) · NVIDIA 연구 페이지(Astranomy 26.10.14, GR00T 2 26.11) · 비유·요약은 자체정리. 연구별 상세 표는 <a href="tech.html#sw" target="_top" style="color:#6C5CE7">소프트웨어 스택 탭</a></div>
+    </section>
+
     <!-- ═══ 수요 논거 4 Pillars ═══ -->
     <section id="sec-demand" class="card section-gap">
       <div class="card-title">🎯 단편적인 내용만 보지 말자 — 테슬라와 HMGMA 공장이 표준이 아니다 <span class="badge" style="background:#FF6B6B;color:#fff">5 Pillars</span></div>

@@ -1124,6 +1124,7 @@ const DASHBOARD_DATA = {
     sidebarSections: [
       { group: '기술 개요', items: [
         { id: 'sec-snapshot', label: '⚡ Before → After' },
+        { id: 'sec-vla-agent', label: '🤔 GPT·Claude가 VLA를 대체?' },
         { id: 'sec-demand', label: '수요 논거 4 Pillars' },
         { id: 'sec-faq', label: '❓ 예상 질문 Q&A' },
         { id: 'sec-glossary', label: '용어 사전' },
@@ -1237,6 +1238,7 @@ const DASHBOARD_DATA = {
         'KR: 레인보우로보틱스·원익로보틱스·우림피티에스 행 신설 · 삼현 분류 변경(액추에이터)·자동화 라인 CAPA 목표 · 로보티즈 출하·수주잔고 · 삼성SDI 원형 휴머노이드 신규 거래선·전고체 샘플 출하 · 삼성전자 RX 조직·손 특허 · 공공구매 확대안·2027 예산 확정 수치',
         'US: NVIDIA 행에 Halos for Robotics 첫 휴머노이드 파트너 추가 · 목표주가·현재가 열 삭제 · 27.1.1 국방 조달 자석 규정 안내',
         '기술: 핸드 구동 방식 표 4행 추가·하이브리드 구동·F/T·촉각 센서·핸드 부품 수요 [업계 추정] · 고감속 유성 전환·카탈로그 토크 밀도 비교 · 자석 생산능력 대 중희토 병목 · 공급망 병목 강도(McKinsey 26.4.17) · Agility 자재비 공시 사례 · Atlas 사양 2개 항목(지속 하중·배터리 지속) 추가',
+        '기술 설명: "GPT와 Claude가 VLA를 대체한다고?" 섹션 신설 — 로봇 두뇌 세 방식 비교, 논문 결과, VLA가 여전히 필요한 이유, 결합 구조',
         'SW·개요: GR00T 2(26.11)·Gemini Robotics 2(26.7.30) 버전 행 추가 · 에이전틱 로보틱스 실증 스냅샷(비교 연구 5건)·용어집 항목 신설 · Helix 02·2.5 설명 · Tesla 학습용 연산 400MW 계획 · 프레임워크 한국 정책 수치 박스 신설 · TAM 표 출처 표기 정리 · 캐시버스터 v=20261214',
       ],
     },
