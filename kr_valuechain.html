@@ -215,7 +215,7 @@ function renderExpo(){
 const TL_DATA=[
   {y:2024,label:'시제품',events:['BD Atlas 전기식 시제품 공개','Tesla Optimus Gen2 시연','Unitree G1 출시 ($16K~)'],tag:'초기'},
   {y:2025,label:'소량생산',events:['AGIBOT 5,168대 출하 (1위)','Unitree 5,500대','총 15,324대 (각사 발표·언론종합)','LG에너지솔루션 로봇 배터리 공급 시작','로보티즈 AI Worker 상체 휴머노이드 공개(4월, 전부품 국산·LG 협력)','LG이노텍-BD Atlas 비전센싱 모듈 공동개발 파트너십(5월)'],tag:'중국 주도'},
-  {y:2026,label:'RMAC 개소',events:['RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표','에스비비테크 천안 공장 이전(26.3)·200대 생산','에스피지 SDD 양산','BD+DeepMind 세일즈 로드쇼','소프트뱅크 풋옵션 행사기간(6~7월)→콜옵션(7~8월)','삼성전자·구글 BD 지분 투자 검토','로보스타 코스닥150 편입','LG전자 CLOiD 공개(CES 2026)·로봇사업센터 신설(CEO 직속)·가정용 로봇 연내 국내 출시 목표','LG전자 AXIUM 액추에이터 파일럿 라인 완공(고객 인증 中)','현대차그룹 로봇훈련학습센터 한·미·중 설립 발표(8.6) — 새만금 로봇 제조(향후 파운드리 확장)·미국 BD 핵심 설계·중국 부품 공급망 · 새만금 로봇 공장 착공 2028·완공 2029·연 3만 대(언론 보도 기준, 미확정)','모비스 의왕연구소 Atlas용 액추에이터 시제품 생산 개시(26.11, 3Q26 실적 발표)','삼현 북미 휴머노이드사 초도 양산 수주(9월)·12월 첫 출하 예정','BD 신형 4지 13DoF 직결 핸드 공개(10월)'],tag:'BD 준비'},
+  {y:2026,label:'RMAC 개소',events:['RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표','에스비비테크 천안 공장 이전(26.3)·200대 생산','에스피지 SDD 양산','BD+DeepMind 세일즈 로드쇼(계획, 개시 여부 미확인)','소프트뱅크 잔여 9.65% 풋옵션 행사(26.7.16 발표) · 콜옵션 발동 없음','삼성전자·구글 BD 지분 투자 검토','로보스타 코스닥150 편입','LG전자 CLOiD 공개(CES 2026)·로봇사업센터 신설(CEO 직속)·가정용 로봇 연내 국내 출시 목표','LG전자 AXIUM 액추에이터 파일럿 라인 완공(고객 인증 中)','현대차그룹 로봇훈련학습센터 한·미·중 설립 발표(8.6) — 새만금 로봇 제조(향후 파운드리 확장)·미국 BD 핵심 설계·중국 부품 공급망 · 새만금 로봇 공장 착공 2028·완공 2029·연 3만 대(언론 보도 기준, 미확정)','모비스 의왕연구소 Atlas용 액추에이터 시제품 생산 개시(26.11, 3Q26 실적 발표)','삼현 북미 휴머노이드사 초도 양산 수주(9월)·12월 첫 출하 예정','BD 신형 4지 13DoF 직결 핸드 공개(10월)'],tag:'BD 준비'},
   {y:2027,label:'매출 인식',events:['현대모비스 BD 매출 인식 시작','HL만도 Spot 2세대 공급','현대오토에버 Robot OS','현대글로비스 물류 테스트베드','네이버 ARC 플릿 OS 상용화 착수','삼성SDI 휴머노이드용 전고체 상용화 목표(27년 하반기, 3Q26 실적 콜 발언)','삼성전자 자체 휴머노이드 CES 2027(27.1.6~9) 첫 공개 예정(언론 보도 기준 26.11.29, 삼성 공식 발표 미확인 — 12.14 조회)','LG전자 이족보행 휴머노이드 27년 1분기 공개 계획(언론 보도 기준)','삼성SDS 로봇 오케스트레이션 플랫폼 27년 출시 계획(Team REX: AeiROBOT·Genesis AI·Holiday·Rainbow·Wuji·RoboForce·Walden·RLWRLD·Config)(업계 자료 26.11)'],tag:'KR 매출 시작'},
   {y:2028,label:'양산 원년',events:['BD 양산공장 30K CAPA 개소','모비스 액추에이터 35만개','삼성SDI 헝가리 양산','HL만도 휴머노이드 공급 원년','두산로보틱스 산업용 상용화','NAVER-NVIDIA-LG 가정용 로봇 본격화','Atlas 미국 조지아 공장 투입(→2030 부품 조립 공정 활용) (언론종합)'],tag:'본격 양산'},
   {y:2029,label:'확산',events:['BD 외부 고객 확장','원가 하락 가속 ($40~60K대)','수직 통합 진행','네이버 브레인리스 GPU 클라우딩 확대'],tag:'확산'},
@@ -279,8 +279,7 @@ function renderMobis(){
   // 카탈리스트 타임라인 바
   const events=[
     {label:'기술 무상이관',time:'2026.05',pct:10,color:'#FF6B6B'},
-    {label:'풋옵션 행사기간',time:'2026.06~07',pct:15,color:'#F8B739'},
-    {label:'콜옵션 행사기간',time:'2026.07~08',pct:20,color:'#00B894'},
+    {label:'풋옵션 행사 발표',time:'2026.07.16',pct:15,color:'#F8B739'},
     {label:'RMAC 개소',time:'2026.8~9',pct:22,color:'#6C5CE7'},
     {label:'세일즈 로드쇼',time:'2026 2H',pct:35,color:'#00B894'},
     {label:'매출 인식',time:'2027',pct:55,color:'#0984E3'},
@@ -453,7 +452,7 @@ window.addEventListener('DOMContentLoaded',()=>{
         <ul style="margin:6px 0 0;padding-left:16px">
           <li>RAI: BD 창업자 <b>마크 레이버트</b>가 2022년 설립 — 범용 AI·로봇 지능 선행 연구</li>
           <li>출자: 현대차·기아·현대모비스 총 <b>4.24억$</b>(당시 약 5,500억원) + BD 지분투자 참여</li>
-          <li>역할 재편: 현대차그룹 = BD(상용화·하드웨어) 100% 확보 / 소뱅 = RAI(선행 AI 연구) 확보</li>
+          <li>역할 재편: 현대차그룹 = BD(상용화·하드웨어), 소뱅 잔여 지분은 풋옵션 행사로 정리(26.7.16 발표) / 소뱅 = RAI(선행 AI 연구) 확보</li>
         </ul>
         <span style="font-size:9px;color:var(--ink-3);display:block;margin-top:4px">출처: 언론 종합 2026.06.19</span>
       </div>
@@ -472,7 +471,7 @@ window.addEventListener('DOMContentLoaded',()=>{
           <li>2025년 말 현대차에 BD 지분 투자 가능성 타진</li>
           <li>현대차 <b>거절</b> — 지분 희석 우려 + BD 시장가치 모호</li>
           <li>다만 빅테크가 주목하는 <b>검증된 자산</b> 확인</li>
-          <li>BD+Google DeepMind 세일즈 로드쇼 등 파트너십은 유지</li>
+          <li>BD+Google DeepMind 파트너십은 유지(26년 하반기 계획이던 미국 세일즈 로드쇼는 개시 여부 미확인)</li>
         </ul>
         <div style="font-size:9px;color:var(--ink-3);margin-top:6px">[채널체크 / 자체추정]</div>
       </div>
@@ -626,7 +625,7 @@ window.addEventListener('DOMContentLoaded',()=>{
 
         <div style="font-family:var(--mono);font-size:9px;color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase;font-weight:600;margin-bottom:10px">③ 종목별 임팩트</div>
         <ul style="margin:0 0 18px;padding-left:16px;font-size:10.5px;color:var(--ink-2);line-height:1.85">
-          <li><b style="color:#6C5CE7">현대모비스 — 최대 수혜.</b> BD 11.3% + <b>액추에이터 100% 독점공급</b>(바디 무상이관·2028 35만개) 이중 노출. 아틀라스 상용화 = 부품 매출 직결(자체추정 2027 6,170억→2030 1.36조). 지배구조 정점이라 지분가치 레버리지도 최대.</li>
+          <li><b style="color:#6C5CE7">현대모비스 — 최대 수혜.</b> BD 11.3% + <b>액추에이터 초기 양산 단독 공급</b>(회사 표현, 31개 전량은 업계 관측 · 바디 무상이관·2028 35만개) 이중 노출. 아틀라스 상용화 = 부품 매출 직결(자체추정 2027 6,170억→2030 1.36조). 지배구조 정점이라 지분가치 레버리지도 최대.</li>
           <li><b style="color:#FF6B6B">정의선 회장 — 개인 최대 수혜.</b> BD 22.6% 직접 보유(풋옵션 행사 발표 당시 보도 기준). IPO 시 지분가치 극대화 → exit·지배구조 개편 재원.</li>
           <li><b>현대글로비스</b> — BD 11.25% + 정의선 지분가치 부각의 핵심 연결고리. BD 상장 = 지배구조 개편 자금 경로. 생산·판매 물류 수혜.</li>
           <li><b>현대차 · 기아</b> — 본업 + BD 지분(28%/17.2%) SOTP 재평가. 소뱅 9.65% 인수주체로 추가 지분 귀속 가능 [미확인]. RAI 매각손 일부 인식.</li>
@@ -760,9 +759,8 @@ window.addEventListener('DOMContentLoaded',()=>{
         <div style="font-family:var(--mono);font-size:9px;color:var(--ink-3);background:var(--bg);padding:2px 8px;border-radius:4px">BD 4족보행 공급 중 · 2028 휴머노이드 목표</div>
       </div>
       <ul style="margin:0;padding-left:16px;font-size:11px;color:var(--ink-2);line-height:1.8">
-        <li><span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">Optimus V3 실물은 26.12.3 주총까지 미공개(언론 보도 기준)</span></li>
+        <li><span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">미국 로봇업체(BD 등)에 4족보행 로봇 액추에이터 모듈 공급 중</span></li>
         <li>현대차→현대모비스에 이어 <b>자동차 섹터의 새로운 주도주</b></li>
-        <li>미국 로봇업체(BD 등)에 <b>4족보행 로봇 액추에이터 모듈 공급 중</b></li>
         <li>중국 2개 업체와 <b>'범용 표준화 모듈'</b> 개발 완료, 납품 협의 중 → 실적 업그레이드</li>
         <li>26년 하반기 로봇향 액추에이터 수주 발표 미확인(12.14) 및 SDV 모멘텀</li>
       </ul>
@@ -821,7 +819,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     <div style="background:var(--bg-soft);border-radius:10px;padding:14px 18px;margin-bottom:12px;border-left:4px solid #F8B739">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <div style="font-family:var(--mono);font-size:12px;font-weight:700;color:#F8B739">현대글로비스 (086280)</div>
-        <div style="font-family:var(--mono);font-size:9px;color:var(--ink-3);background:var(--bg);padding:2px 8px;border-radius:4px">2H26</div>
+        <div style="font-family:var(--mono);font-size:9px;color:var(--ink-3);background:var(--bg);padding:2px 8px;border-radius:4px">BD 상장 시점 미정 · 경영진은 27년 가능성이 낮다고 언급(Reuters)</div>
       </div>
       <ul style="margin:0;padding-left:16px;font-size:11px;color:var(--ink-2);line-height:1.8">
         <li><span style="background:rgba(255,107,107,0.12);padding:1px 4px;border-radius:3px;font-weight:600">정의선 지분 가치 부각</span> — BD 상장 → 지배구조 개편 자금 확보</li>
@@ -893,7 +891,7 @@ window.addEventListener('DOMContentLoaded',()=>{
         <li>차별 기술 3종(회사 공개자료): ① 분할 스테이터 코어로 동일 출력 대비 소형·고토크밀도 ② <b>에너지 하베스팅</b> — 역방향 모션 회생으로 가동시간 연장 ③ <b>3D 방열</b> — 다층 알루미늄 하우징으로 고부하에서 부품 95°C 이하 유지</li>
         <li><b>파일럿 생산라인 완공 → 고객 인증(qualification) 진행 중.</b> 부품 매출 기여는 2028~29년 이전 제한적, 2030년 이후 본격 — 중장기 연 1~2조원 잠재 규모 [자체추정]</li>
         <li>픽스앤셔블 전략: 자사 CLOiD를 넘어 외부 로봇 OEM 부품 공급 지향. 산업용 로봇 대당 6개+, 휴머노이드 30~40개 소요 [자체추정] — 내부 로봇·스마트팩토리로 선검증 후 외판</li>
-        <li><b>CLOiD</b>(CES 2026): 머리·몸통·5지 양팔·휠베이스 휴머노이드형 — 조리·세탁 시연, ThinQ 연동, 관절에 AXIUM 탑재. 26년 내 국내 출시 목표(출시 여부 미확인) · 이족보행 모델은 27년 1분기 공개 계획(언론 보도 기준) (25년 베타). 로봇사업센터 CEO 직속 신설(사업개발-영업-운영 통합)</li>
+        <li><b>CLOiD</b>(CES 2026): 머리·몸통·5지 양팔·휠베이스 휴머노이드형 — 조리·세탁 시연, ThinQ 연동, 관절에 AXIUM 탑재. 26년 내 국내 출시 목표(25년 베타, 출시 여부 미확인) · 이족보행 모델은 27년 1분기 공개 계획(언론 보도 기준). 로봇사업센터 CEO 직속 신설(사업개발-영업-운영 통합)</li>
         <li>지분 네트워크: 베어로보틱스 51%(서비스로봇·플릿SW) · 로보스타 33.4% · 로보티즈 6.6%(26.3말 6.56%) · 엔젤로보틱스 6.4% (DART) · NVIDIA 협력(휴머노이드·AI 팩토리)</li>
         <li>로봇 액추에이터 빅테크 수주 보도(MTN 26.9) · 베어로보틱스 나스닥 상장 추진 보도 <span style="font-size:9px;color:var(--ink-3)">[보도]</span></li>
       </ul>

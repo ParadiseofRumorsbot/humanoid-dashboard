@@ -262,7 +262,7 @@ const DASHBOARD_DATA = {
      US Physical AI 밸류체인
      ══════════════════════════════════════ */
   usValueChain: [
-    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor', note: '피지컬 AI 두뇌 인프라 대표. 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
+    { company: 'NVIDIA', ticker: 'NVDA', layer: '두뇌', parts: 'GPU·시뮬레이션·Omniverse·Jetson Thor·GR00T·Cosmos', note: 'GR00T 2 월드 액션 모델 공개(26.11). 훈련→시뮬레이션→현장추론 3계층 컴퓨팅 · Digit 5 가 Halos for Robotics 첫 휴머노이드 파트너(IGX Thor + Halos Core)(Agility S-1/A 26.11.16)' },
     { company: 'Amazon', ticker: 'AMZN', layer: '두뇌·통합', parts: 'AWS·물류 자동화·창고 로봇', note: '클라우드 M/S 28% + 대규모 물류 자동화 실사용자' },
     { company: 'Rockwell Automation', ticker: 'ROK', layer: '제어', parts: 'PLC·모션제어·산업용 네트워크', note: '기존 공장 제어 병목 대표. PLC 글로벌 M/S 2위' },
     { company: 'Novanta', ticker: 'NOVT', layer: '실행·인지', parts: '정밀 모션·서보 드라이브·힘토크 센서·로봇 말단부', note: 'ATI Industrial 인수. 로보틱스&자동화 매출 32.5%. 휴머노이드 servo drive 첫 수주(26.2Q)' },
@@ -557,7 +557,7 @@ const DASHBOARD_DATA = {
   },
 
   radarOEM: {
-    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 생산 개시 — 산출분이 \'첫 양산 품질 로봇\', 현 제조 공정이 상용 제품에 적합함을 입증했다고 기재. 생산능력 표는 California = Early Ramp, Texas = Construction, 능력 수치 빈칸(Tesla 3Q26 Update 26.10.21)·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · AI5 는 Optimus 로, 차량은 AI4 유지(Tesla CEO X 답글 26.11.22) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱)' },
+    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 생산 개시 — 산출분이 \'첫 양산 품질 로봇\', 현 제조 공정이 상용 제품에 적합함을 입증했다고 기재. 생산능력 표는 California = Early Ramp, Texas = Construction, 능력 수치 빈칸(Tesla 3Q26 Update 26.10.21)·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · AI5 는 Optimus 로, 차량은 AI4 유지(Tesla CEO X 답글 26.11.22) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱) · 규모 있는 생산 27년 4분기 무렵, V3 실물·가격·주문 일정 미공개(26.12.3 주주총회, 언론 보도 기준)' },
     figure: { name: 'Figure 03', color: '#6C5CE7', h: 168, w: 61, dof: 30, payload: 10, battery: 2, asp: 25, gear: '하모닉', customer: 'BMW', pos: '미국 공장용', note: 'Helix 자체 내재화 (OpenAI 결별) · BotQ 시간당 1대(26.4)·1,000번째 F.03 생산(26.7.23, Figure CEO X 게시물) · F.02 퇴역 발표(26.9.30, 회사 글) · Helix 2.5 공개(26.9.17)' },
     atlas: { name: 'BD Atlas', color: '#F8B739', h: 190, w: 90, dof: 56, payload: 50, battery: 5, asp: 138, gear: '유성 QDD', customer: '현대차그룹', pos: '하이엔드 산업용', note: 'RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표, 27년 HMGMA 내 새 건물로 이전, 현재의 약 10배(BD 보도자료 26.9.21), 30K CAPA (28E) · 26.10 신형 핸드 4지·13DoF·직결 (BD 발표) · 2026년 배치분 전량 확정(RMAC·Google DeepMind), 추가 고객은 2027년 초부터(BD 발표 26.1.5)' },
     digit: { name: 'Agility Digit', color: '#00B894', h: 175, w: 65, dof: 28, payload: 16, battery: 3, asp: 45, gear: '사이클로이드(자체)', customer: '셰플러·GXO·토요타·Mercado Libre', pos: '물류 특화', note: '자체 설계 구름 접촉식 사이클로이드·모터만 외부 조달 · 부품의 약 66% 를 미국 공급사에서 조달(26.6.30) · 배치 확정 시설 11곳·누적 6.5만h+ · Digit 5 확정 주문 $3억+(1,000대·3년 RaaS 1건, 마일스톤·사양 충족 조건, 상대는 고객이자 특수관계자, 26.11.13 현재 이 계약 배치 로봇 없음) · 조기 공급 27년 상반기·일반 공급 목표 27년 말 · SPAC 합병(Churchill Capital Corp XI) 26.11.4 종결·11.5 나스닥 거래 개시(AGLT) (회사 설명 26.11.24·S-1/A 26.11.16) · Digit 5(26.9.15 공개): 키 1.81m·129kg·가반하중 50lb(v4 35lb)·가동 90분·충전 9분·도달 2.2m, 급속충전 배터리는 라이선스 기술(휴머노이드 분야 독점)(S-1/A 26.11.16) · 회사 예시 구매가 약 $200,000(424B3 26.10.13) — 레이더·시뮬레이터 ASP 값은 기존 유지' },
@@ -853,7 +853,7 @@ const DASHBOARD_DATA = {
       { term: 'Dream Zero', full: 'Dream Zero', def: '미래를 꿈꾸며(Dream) 행동하는 정책 모델. 비디오 예측 + 액션을 jointly decode. Zero-shot 일반화', category: 'model' },
       { term: 'Ego Scale', full: 'Egocentric Scale', def: '인간 1인칭 비디오 21K시간으로 사전학습. 로봇 데이터 없이 덱스터리티 달성. Neuroscaling Law 발견', category: 'data' },
       { term: 'Pi0 (파이제로)', full: 'Pi-Zero · Physical Intelligence', def: 'Physical Intelligence의 범용 VLA. 구글 SigLIP(시각)+Gemma(언어)=PaliGemma 백본 + Flow Matching 액션 헤드. 7종 로봇을 한 모델로 동시 학습. 정밀 조작 92%. 후속 Pi0.5/0.6/0.7', category: 'model' },
-      { term: 'GR00T', full: 'NVIDIA Isaac GR00T', def: 'NVIDIA 대표 휴머노이드 VLA. N1→1.5→1.6→1.7 빠른 진화. Eagle/Cosmos VLM 사용. DreamGen 합성데이터+인간 1인칭 영상 학습. 2026.10 레퍼런스 로봇(Unitree H2 Plus+Jetson Thor) 출시 · 2026.11 GR00T 2 공개 — Cosmos 기반 오픈 월드 액션 모델(WAM)로 전환(CoRL 2026)', category: 'model' },
+      { term: 'GR00T', full: 'NVIDIA Isaac GR00T', def: 'NVIDIA 대표 휴머노이드 VLA. N1→1.5→1.6→1.7 빠른 진화. Eagle/Cosmos VLM 사용. DreamGen 합성데이터+인간 1인칭 영상 학습. 레퍼런스 로봇(Unitree H2 Plus+Jetson Thor) 공급 목표 26년 말(12.14 출시 발표 미확인) · 2026.11 GR00T 2 공개 — Cosmos 기반 오픈 월드 액션 모델(WAM)로 전환(CoRL 2026)', category: 'model' },
       { term: 'Cosmos 3.0', full: 'NVIDIA Cosmos', def: 'NVIDIA 물리 AI 파운데이션 모델(2026.06 발표). Mixture of Transformers 옴니 모델 — VLM·월드모델·시뮬레이터·정책을 하나로. "compute is data". 물리 AI 최전선', category: 'model' },
       { term: 'Alpamayo 2', full: 'NVIDIA Alpamayo', def: 'NVIDIA 자율주행 오픈 모델(2026.06). "세계 최초 추론형 AV". Hyperion(글로벌 차량 ~80%) 위에서 작동. GR00T와 같은 물리 AI 스택의 자동차 버전', category: 'model' },
       { term: 'DreamGen', full: 'DreamGen Pipeline', def: 'NVIDIA 합성 데이터 생성. 실 로봇 영상으로 비디오모델 fine-tune→안 본 동작 영상 생성→Inverse Dynamics로 액션 추산→VLA 학습. 실데이터 병목 우회', category: 'data' },
@@ -862,7 +862,7 @@ const DASHBOARD_DATA = {
       { term: 'bVLA·PD-VLA·RTC', full: 'On-device 경량화 3종', def: 'bVLA=1비트 양자화, PD-VLA=병렬 디코딩, RTC=실시간 청킹(Inpainting). 수십억 파라미터 모델을 Jetson급 엣지칩에서 실시간 구동(7B→0.5B, 100→10ms)', category: 'method' },
       { term: 'PSR', full: 'Price-to-Sales Ratio', def: '시가총액 ÷ 매출액. 적자·초기 성장기업 밸류에이션에 활용. BD 추정 시 Peer 평균 21.9배 적용', category: 'valuation' },
       { term: '풋옵션', full: 'Put Option (매도청구권)', def: '정해진 가격에 지분을 되팔 권리. 소프트뱅크 BD 잔여지분 9.65% 대상. 2021.6.21 발행, 행사 시한 2026.6.20. 소프트뱅크 잔여 9.65% 풋옵션 행사(26.7.16 그룹 발표, 연합뉴스). 그룹 내 최종 안분은 공시 확인 필요', category: 'valuation' },
-      { term: '콜옵션', full: 'Call Option (매수청구권)', def: '정해진 가격에 지분을 매수할 권리. 2025.8.6 신규 주주간 약정으로 체결. 현대차그룹이 풋옵션 만료 후 행사 가능했던 안전장치였으나, 소프트뱅크 풋옵션 행사 발표(26.7.16)', category: 'valuation' },
+      { term: '콜옵션', full: 'Call Option (매수청구권)', def: '정해진 가격에 지분을 매수할 권리. 2025.8.6 신규 주주간 약정으로 체결. 현대차그룹이 풋옵션 만료 후 행사 가능했던 안전장치였으나, 소프트뱅크가 풋옵션을 먼저 행사해(26.7.16 발표) 콜옵션은 발동되지 않음', category: 'valuation' },
       { term: 'Proprioception', full: 'Proprioception · 자기수용감각', def: '카메라 없이 관절 위치·속도·힘 등 몸 내부 감각으로 외부 물체에 적응하는 인지 방식. BD Atlas가 냉장고 무게·안착 형태에 적응하는 핵심 메커니즘', category: 'method' },
       { term: 'Reinforcement Learning', full: 'Reinforcement Learning · 강화학습', def: '보상을 최대화하는 방향으로 시행착오를 통해 정책을 학습. BD Atlas는 시뮬레이션에서 수백만 시간 RL로 냉장고 들기를 학습', category: 'method' },
       { term: 'Reference Trajectory', full: 'Reference Trajectory · 참조 궤적', def: '새 행동 학습의 출발점이 되는 목표 동작 데이터. 텔레오퍼레이션 시연·애니메이션·추상적 목표 서술 형태. BD는 냉장고 동작을 애니메이션 참조로 시작', category: 'data' },
@@ -1234,7 +1234,7 @@ const DASHBOARD_DATA = {
       date: '2026-12-15',
       title: '전 탭 문구 대조 — 로봇 생산 계획과 실적 구분 · 모델 버전 · 밸류에이션 기준일',
       source: '각사 IR·DART · 네이버 26.10.27 발표 · 미 하원 규칙위 · Google DeepMind · Physical Intelligence · 언론 보도',
-      changes: ['시장·밸류체인: 출하와 생산능력 구분, 규제 진행 및 RMAC·부품사 일정 정리', '기술: Gemini Robotics 2.5·π0.7, 신형 손과 양산 사양 구분, 목차와 Q&A 갱신', '밸류에이션: 8월 가정과 이후 계약·납입 내역 구분. 계산식·입력값 유지'],
+      changes: ['시장·밸류체인: 출하와 생산능력 구분, 규제 진행 및 RMAC·부품사 일정 정리', '기술: Gemini Robotics 2.5·π0.7, 신형 손과 양산 사양 구분, 목차와 Q&A 갱신', '밸류에이션: 8월 가정과 이후 계약·납입 내역 구분. 계산식·입력값 유지', '보정: 탭별로 남은 옛 문구(BD 옵션 일정·레퍼런스 로봇 출시·네이버 200MW 계약) 정리, 네이버 자금구조 리스크와 온디바이스 추론 설명 복원'],
     },
     {
       date: '2026-12-14',
