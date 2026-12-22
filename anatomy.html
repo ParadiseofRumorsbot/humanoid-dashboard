@@ -135,7 +135,7 @@ a.vc-badge:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
       <div id="oemInfo"></div>
       <div class="th" style="border:none;padding-left:0">감속기 유형</div>
       <div class="heat-legend">
-        <span><i style="background:#F8B739"></i>유성/QDD</span><span><i style="background:#6C5CE7"></i>하모닉</span><span><i style="background:#FF6B6B"></i>사이클로이드</span>
+        <span><i style="background:#F8B739"></i>유성/QDD</span><span><i style="background:#6C5CE7"></i>하모닉</span><span><i style="background:#FF6B6B"></i>사이클로이드</span><span><i style="background:#00B894"></i>롤러스크류(직선형)</span>
       </div>
       <div class="th" style="border:none;padding-left:0;margin-top:14px">열병목 심각도 <span class="tag-est">자체추정</span></div>
       <div class="heat-legend">
@@ -174,10 +174,10 @@ a.vc-badge:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   <div class="card-title">03 · 감속기 — 하모닉 vs 유성 QDD vs 사이클로이드 <span class="badge" style="background:#6C5CE7;color:#fff">위젯 ③ 감속비 슬라이더</span></div>
   <p class="p" style="margin-bottom:4px"><b>한 줄 요약</b> — 감속기는 빠르지만 약한 모터 힘을 <b>느리지만 센 힘</b>으로 바꾸는 변속기임. 셋 중 무엇을 쓰느냐로 로봇의 성격이 갈림.</p>
   <p class="p" style="margin-top:6px"><b>① 하모닉(스트레인 웨이브)</b> — 얇은 금속 컵(FlexSpline)을 타원으로 눌러, 이(齒) 하나 차이로 아주 조금씩 돌린다. 한 단으로 <b>100:1</b>까지 줄여 초경량이고 흔들림(백래시)이 0이라 정밀하다. 대신 손으로 되돌려 돌릴 수 없고(역구동 불가) 충격에 약하다(Ch.4). → 정밀·경량이 필요한 <b>손·손목</b>에.</p>
-  <p class="p" style="margin-top:6px"><b>② 유성 QDD</b> — 작은 기어(유성) 여러 개가 힘을 나눠 받아 튼튼하고 값이 싸다. <b>G1은 2단 유성 약 15:1</b>을 택했다(Ch.5). 감속비를 낮게 잡은 덕에 <b>모터에 흐르는 전류만 봐도 관절 힘(토크)을 읽을 수 있다</b> — 이 '토크 투명성' 때문에 넘어지며 스스로 배우는 학습(RL·Sim-to-Real)에 유리하다(Ch.6). → 힘·저원가가 중요한 <b>팔·다리</b>에.</p>
+  <p class="p" style="margin-top:6px"><b>② 유성 QDD</b> — 작은 기어(유성) 여러 개가 힘을 나눠 받아 튼튼하고 값이 싸다. <b>G1은 2단 유성 약 20:1(관절별 14.3~22.5:1)</b>을 택했다(Ch.5). 감속비를 낮게 잡은 덕에 <b>모터에 흐르는 전류만 봐도 관절 힘(토크)을 읽을 수 있다</b> — 이 '토크 투명성' 때문에 넘어지며 스스로 배우는 학습(RL·Sim-to-Real)에 유리하다(Ch.6). → 힘·저원가가 중요한 <b>팔·다리</b>에.</p>
   <p class="p" style="margin-top:6px"><b>③ 사이클로이드</b> — 편심 원판이 굴러 큰 힘을 내고, 하중이 여러 이에 분산돼 <b>충격·과부하에 가장 강하다</b>. 대신 다소 무겁고 진동이 있다. → 로보티즈 등이 관절에 채택.</p>
   <p class="p" style="font-size:12px;color:var(--ink-2)">셋 다 공짜는 없다 — 정밀도(백래시)를 잡으려 기어를 조이면(Preload) 역구동성이 나빠지는 <b>맞바꿈(trade-off)</b>이 핵심이다(Ch.7). 아래 슬라이더로 감속비를 바꾸며 이 맞바꿈을 체험할 수 있다.</p>
-  <div class="quote">유성 $55~230 vs 하모닉 $150~700 — <b>'원가 파괴'가 채택 이유</b>다. Atlas도 유성 QDD 액추에이터 31개(손 제외 전체 56개). <span class="tag-est">네오오토·우림 노트</span></div>
+  <div class="quote">유성 $55~230 vs 하모닉 $150~700 — <b>'원가 파괴'가 채택 이유</b>다. Atlas도 몸체에 유성 QDD 액추에이터 약 30개(회사 미공개, 업계 가정 31개 · 56은 전신 자유도). <span class="tag-est">네오오토·우림 노트</span></div>
   <div class="img-grid">
     <figure class="img-fig"><span class="hotspot-img"><img src="img/anatomy/c1b_strainwave_diagram.jpg" alt="하모닉 단면+웨이브 제너레이터"></span><figcaption><b>하모닉</b> — 타원 웨이브 제너레이터 개념도 인셋 · Munro Live 분해 영상 캡처</figcaption></figure>
     <figure class="img-fig"><span class="hotspot-img"><img src="img/anatomy/c2_planetary.jpg" alt="유성기어 2단 분리"></span><figcaption><b>유성기어</b> — 선기어·유성기어·캐리어 2단 분리 컷 · Munro Live 분해 영상 캡처</figcaption></figure>
@@ -399,7 +399,7 @@ a.vc-badge:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   <p class="p">모터는 상황에 따라 발전기가 된다 — 어떤 모터는 전력을 쓰고 어떤 모터는 역회전하며 전력을 만든다(회생, Ch.23~24). 모든 모터가 하나의 <b>DC버스</b>를 공유하는데, 소비/생산이 섞여 전압이 <b>48V → 52V → 45V</b>로 출렁인다. 같은 10Nm 명령에도 실제 출력이 달라져 보행이 흔들린다(Ch.25). <b>커패시터 = 전압 다리미</b>(Ch.26~27). 인버터는 저전압·고전류라 <b>SiC가 아니다</b>.</p>
   <div class="img-grid">
     <figure class="img-fig"><span class="hotspot-img" data-key="h2_dcbus_note"><img src="img/anatomy/h2_dcbus_note.jpg" alt="DC버스 손글씨 메모"></span><div class="hotspot-cap" data-cap="h2_dcbus_note">핀 클릭</div><figcaption>현장 증거: 다리 링크의 손글씨 "Capacitors to control resonance of DC Bus" · Munro Live 분해 영상 캡처</figcaption></figure>
-    <figure class="img-fig"><span class="hotspot-img" data-key="h1_capacitor"><img src="img/anatomy/h1_capacitor.jpg" alt="커패시터 6개"></span><div class="hotspot-cap" data-cap="h1_capacitor">핀 클릭</div><figcaption>커패시터 6개 + 정강이 경량화 격자 · Munro Live 분해 영상 캡처</figcaption></figure>
+    <figure class="img-fig"><span class="hotspot-img" data-key="h1_capacitor"><img src="img/anatomy/h1_capacitor.jpg" alt="커패시터 8개"></span><div class="hotspot-cap" data-cap="h1_capacitor">핀 클릭</div><figcaption>커패시터 6개 + 정강이 경량화 격자 · Munro Live 분해 영상 캡처</figcaption></figure>
     <figure class="img-fig"><span class="hotspot-img" data-key="h1b_capacitor_wired"><img src="img/anatomy/h1b_capacitor_wired.jpg" alt="커패시터 배선"></span><div class="hotspot-cap" data-cap="h1b_capacitor_wired">핀 클릭</div><figcaption>배선 연결 — "완전 통합이 아니라 추가된 설계" · Munro Live 분해 영상 캡처</figcaption></figure>
   </div>
   <div class="badge-row"><span class="lbl">🔗 밸류체인</span><a class="vc-badge" href="valuechain.html#us" target="_top">Infineon·ST·MPS</a><a class="vc-badge" href="valuechain.html#kr" target="_top">현대모비스</a></div>
@@ -517,12 +517,12 @@ a.vc-badge:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
 </main>
 
-<script src="data.js?v=20261215"></script>
+<script src="data.js?v=20261222"></script>
 <script>
 (function(){
   var AD = (typeof DASHBOARD_DATA !== 'undefined' && DASHBOARD_DATA.anatomyData) || {};
   var OEM = (typeof DASHBOARD_DATA !== 'undefined' && DASHBOARD_DATA.oemSpecs) || {};
-  var typeColor = {'유성':'#F8B739','하모닉':'#6C5CE7','사이클로이드':'#FF6B6B','유성 QDD':'#F8B739'};
+  var typeColor = {'유성':'#F8B739','하모닉':'#6C5CE7','사이클로이드':'#FF6B6B','유성 QDD':'#F8B739','롤러스크류':'#00B894'};
   var esc = function(s){return String(s).replace(/</g,'&lt;').replace(/>/g,'&gt;');};
 
   /* ===== 위젯 ② 전신 열지도 ===== */
@@ -561,7 +561,7 @@ a.vc-badge:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
     }
     s+='</svg>';
     box.innerHTML=s;
-    Array.prototype.forEach.call(box.querySelectorAll('.joint-dot'),function(d){ d.onclick=function(){ var j=spec.joints[+d.getAttribute('data-j')]; showHeatDetail(j.name+' · 감속기 '+j.type+' · '+j.torque, null); }; });
+    Array.prototype.forEach.call(box.querySelectorAll('.joint-dot'),function(d){ d.onclick=function(){ var j=spec.joints[+d.getAttribute('data-j')]; showHeatDetail(j.name+' · '+(j.type==='롤러스크류'?'':'감속기 ')+j.type+' · '+j.torque, null); }; });
     Array.prototype.forEach.call(box.querySelectorAll('.heat-blob'),function(d){ d.onclick=function(){ var z=AD.heatZones[+d.getAttribute('data-h')]; showHeatDetail('열병목 '+z.sev+'/9 — '+z.name+(z.reason?' · '+z.reason:''), z.section); }; });
   }
   function showHeatDetail(txt, section){

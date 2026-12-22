@@ -95,7 +95,7 @@ const DASHBOARD_DATA = {
     { id: 'battery', name: '배터리 팩', unit: 'kWh', qty: 2.3, price: 130, priceUnit: '$/kWh',
       note: 'Optimus 2.3kWh, 52V. NCMA/NCA 원통형. SNE: 25년 1.35→30년 1.98→35년 2.6kWh', color: '#4ecdc4' },
     { id: 'harmonic', name: '하모닉 감속기', unit: '개', qty: 20, price: 350, priceUnit: '$/개',
-      note: 'HDS 독과점 60-70% M/S. 손가락 포함 시 최대 28개. R&D 난이도 5', color: '#FF6B6B' },
+      note: 'HDS 독과점 60-70% M/S. 20개는 BOM 가정(Optimus 22년 시제품 몸체 회전형은 14개). R&D 난이도 5', color: '#FF6B6B' },
     { id: 'rv_gear', name: 'RV 감속기', unit: '개', qty: 4, price: 800, priceUnit: '$/개',
       note: 'Nabtesco 독점. 고토크 관절(엉덩이·무릎·어깨) 전용', color: '#C44569' },
     { id: 'servo', name: '서보모터 (BLDC/PMSM)', unit: '개', qty: 28, price: 120, priceUnit: '$/개',
@@ -521,12 +521,12 @@ const DASHBOARD_DATA = {
       name: 'Tesla Optimus', dof: 22, joints: [
         { x: 150, y: 50, name: '목', type: '유성', torque: '5Nm' },
         { x: 110, y: 90, name: '어깨R', type: '하모닉', torque: '40Nm' }, { x: 190, y: 90, name: '어깨L', type: '하모닉', torque: '40Nm' },
-        { x: 90, y: 140, name: '팔꿈치R', type: '유성', torque: '20Nm' }, { x: 210, y: 140, name: '팔꿈치L', type: '유성', torque: '20Nm' },
+        { x: 90, y: 140, name: '팔꿈치R', type: '롤러스크류', torque: '20Nm' }, { x: 210, y: 140, name: '팔꿈치L', type: '롤러스크류', torque: '20Nm' },
         { x: 80, y: 185, name: '손목R', type: '하모닉', torque: '5Nm' }, { x: 220, y: 185, name: '손목L', type: '하모닉', torque: '5Nm' },
         { x: 130, y: 200, name: '허리', type: '하모닉', torque: '80Nm' },
         { x: 120, y: 250, name: '엉덩이R', type: '하모닉', torque: '100Nm' }, { x: 180, y: 250, name: '엉덩이L', type: '하모닉', torque: '100Nm' },
-        { x: 115, y: 310, name: '무릎R', type: '유성', torque: '60Nm' }, { x: 185, y: 310, name: '무릎L', type: '유성', torque: '60Nm' },
-        { x: 110, y: 370, name: '발목R', type: '하모닉', torque: '40Nm' }, { x: 190, y: 370, name: '발목L', type: '하모닉', torque: '40Nm' },
+        { x: 115, y: 310, name: '무릎R', type: '롤러스크류', torque: '60Nm' }, { x: 185, y: 310, name: '무릎L', type: '롤러스크류', torque: '60Nm' },
+        { x: 110, y: 370, name: '발목R', type: '롤러스크류', torque: '40Nm' }, { x: 190, y: 370, name: '발목L', type: '롤러스크류', torque: '40Nm' },
       ],
     },
     atlas: {
@@ -546,28 +546,28 @@ const DASHBOARD_DATA = {
       name: 'Unitree G1', dof: 23, joints: [
         { x: 150, y: 55, name: '목', type: '유성', torque: '3Nm' },
         { x: 110, y: 90, name: '어깨R', type: '유성', torque: '25Nm' }, { x: 190, y: 90, name: '어깨L', type: '유성', torque: '25Nm' },
-        { x: 90, y: 140, name: '팔꿈치R', type: '유성', torque: '15Nm' }, { x: 210, y: 140, name: '팔꿈치L', type: '유성', torque: '15Nm' },
-        { x: 80, y: 180, name: '손목R', type: '유성', torque: '3Nm' }, { x: 220, y: 180, name: '손목L', type: '유성', torque: '3Nm' },
-        { x: 130, y: 200, name: '허리', type: '유성', torque: '50Nm' },
-        { x: 120, y: 250, name: '엉덩이R', type: '유성', torque: '60Nm' }, { x: 180, y: 250, name: '엉덩이L', type: '유성', torque: '60Nm' },
-        { x: 115, y: 310, name: '무릎R', type: '유성', torque: '40Nm' }, { x: 185, y: 310, name: '무릎L', type: '유성', torque: '40Nm' },
-        { x: 110, y: 370, name: '발목R', type: '유성', torque: '25Nm' }, { x: 190, y: 370, name: '발목L', type: '유성', torque: '25Nm' },
+        { x: 90, y: 140, name: '팔꿈치R', type: '유성', torque: '25Nm' }, { x: 210, y: 140, name: '팔꿈치L', type: '유성', torque: '25Nm' },
+        { x: 80, y: 180, name: '손목R', type: '유성', torque: '25Nm' }, { x: 220, y: 180, name: '손목L', type: '유성', torque: '25Nm' },
+        { x: 130, y: 200, name: '허리', type: '유성', torque: '88Nm' },
+        { x: 120, y: 250, name: '엉덩이R', type: '유성', torque: '88~139Nm' }, { x: 180, y: 250, name: '엉덩이L', type: '유성', torque: '88~139Nm' },
+        { x: 115, y: 310, name: '무릎R', type: '유성', torque: '139Nm' }, { x: 185, y: 310, name: '무릎L', type: '유성', torque: '139Nm' },
+        { x: 110, y: 370, name: '발목R', type: '유성', torque: '35Nm' }, { x: 190, y: 370, name: '발목L', type: '유성', torque: '35Nm' },
       ],
     },
   },
 
   radarOEM: {
-    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 생산 개시 — 산출분이 \'첫 양산 품질 로봇\', 현 제조 공정이 상용 제품에 적합함을 입증했다고 기재. 생산능력 표는 California = Early Ramp, Texas = Construction, 능력 수치 빈칸(Tesla 3Q26 Update 26.10.21)·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · AI5 는 Optimus 로, 차량은 AI4 유지(Tesla CEO X 답글 26.11.22) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱) · 규모 있는 생산 27년 4분기 무렵, V3 실물·가격·주문 일정 미공개(26.12.3 주주총회, 언론 보도 기준)' },
+    optimus: { name: 'Optimus Gen2', color: '#FF6B6B', h: 173, w: 56, dof: 22, payload: 9, battery: 2.3, asp: 25, gear: '하모닉(회전형)·롤러스크류(직선형)', customer: '자사 공장', pos: '범용 양산형', note: 'Gen3 26.6말 설계승인·9월 주1,000대 지침 · Fremont 고볼륨 라인 생산 개시 — 산출분이 \'첫 양산 품질 로봇\', 현 제조 공정이 상용 제품에 적합함을 입증했다고 기재. 생산능력 표는 California = Early Ramp, Texas = Construction, 능력 수치 빈칸(Tesla 3Q26 Update 26.10.21)·주2만대 도달 1년+·외부 인도 27년 말·AI5 탑재 27.4경(3Q26 컨콜) · AI5 는 Optimus 로, 차량은 AI4 유지(Tesla CEO X 답글 26.11.22) · Gen4=Austin 연1,000만대 aspirational·PCB 내재화(2Q26 컨콜)·Austin 공장 건설 중(3Q26 덱) · 규모 있는 생산 27년 4분기 무렵, V3 실물·가격·주문 일정 미공개(26.12.3 주주총회, 언론 보도 기준)' },
     figure: { name: 'Figure 03', color: '#6C5CE7', h: 168, w: 61, dof: 30, payload: 10, battery: 2, asp: 25, gear: '하모닉', customer: 'BMW', pos: '미국 공장용', note: 'Helix 자체 내재화 (OpenAI 결별) · BotQ 시간당 1대(26.4)·1,000번째 F.03 생산(26.7.23, Figure CEO X 게시물) · F.02 퇴역 발표(26.9.30, 회사 글) · Helix 2.5 공개(26.9.17)' },
     atlas: { name: 'BD Atlas', color: '#F8B739', h: 190, w: 90, dof: 56, payload: 50, battery: 5, asp: 138, gear: '유성 QDD', customer: '현대차그룹', pos: '하이엔드 산업용', note: 'RMAC 26.8 소규모 가동·26.9.21 공식 개소 발표, 27년 HMGMA 내 새 건물로 이전, 현재의 약 10배(BD 보도자료 26.9.21), 30K CAPA (28E) · 26.10 신형 핸드 4지·13DoF·직결 (BD 발표) · 2026년 배치분 전량 확정(RMAC·Google DeepMind), 추가 고객은 2027년 초부터(BD 발표 26.1.5)' },
     digit: { name: 'Agility Digit', color: '#00B894', h: 175, w: 65, dof: 28, payload: 16, battery: 3, asp: 45, gear: '사이클로이드(자체)', customer: '셰플러·GXO·토요타·Mercado Libre', pos: '물류 특화', note: '자체 설계 구름 접촉식 사이클로이드·모터만 외부 조달 · 부품의 약 66% 를 미국 공급사에서 조달(26.6.30) · 배치 확정 시설 11곳·누적 6.5만h+ · Digit 5 확정 주문 $3억+(1,000대·3년 RaaS 1건, 마일스톤·사양 충족 조건, 상대는 고객이자 특수관계자, 26.11.13 현재 이 계약 배치 로봇 없음) · 조기 공급 27년 상반기·일반 공급 목표 27년 말 · SPAC 합병(Churchill Capital Corp XI) 26.11.4 종결·11.5 나스닥 거래 개시(AGLT) (회사 설명 26.11.24·S-1/A 26.11.16) · Digit 5(26.9.15 공개): 키 1.81m·129kg·가반하중 50lb(v4 35lb)·가동 90분·충전 9분·도달 2.2m, 급속충전 배터리는 라이선스 기술(휴머노이드 분야 독점)(S-1/A 26.11.16) · 회사 예시 구매가 약 $200,000(424B3 26.10.13) — 레이더·시뮬레이터 ASP 값은 기존 유지' },
     g1: { name: 'Unitree G1', color: '#E17055', h: 132, w: 35, dof: 23, payload: 2, battery: 1.5, asp: 13.5, gear: '유성', customer: '범용', pos: '중국 저가형', note: '26.8.19 상하이 과창판 상장, BOM 790만원' },
-    neo: { name: '1X Neo', color: '#0984E3', h: 168, w: 30, dof: 75, payload: 25, battery: 2, asp: 20, gear: '유성', customer: '일반 소비자', pos: '서비스·가정용', note: '26H2 소비자 배송 계획 · 회사 소식 페이지 기준 유료 고객 인도 발표 없음(26.12.14 조회)' },
+    neo: { name: '1X Neo', color: '#0984E3', h: 168, w: 30, dof: 75, payload: 25, battery: 2, asp: 20, gear: '힘줄 구동(몸체 감속비 미공개)', customer: '일반 소비자', pos: '서비스·가정용', note: '26H2 소비자 배송 계획 · 회사 소식 페이지 기준 유료 고객 인도 발표 없음(26.12.14 조회)' },
     /* 신규 기체(26-08-23, WRC/WAIC 공개분) — partial: 미공개 수치가 있어 스펙 표에만 표시, 레이더·ASP 시뮬레이터 제외. 관절별 감속기·토크 미공개로 oemSpecs(해부 다이어그램)는 미추가 */
     xiaomi: { name: 'Xiaomi 차세대', color: '#FF9F43', partial: true, h: 170, w: 66, dof: 66, gear: '미공개', customer: '자사 EV공장(실증)', pos: '자사 제조 실증', note: 'WRC 2026 첫 공개 — 1.70m·66kg·전신 66DoF(약 절반이 손). EV공장 4개월 실습 나사체결 98%, 26년말 소규모 상용화(회사 발표)' },
     a3ultra: { name: 'AgiBot A3 Ultra', color: '#EE5253', partial: true, h: 174, w: 60, dof: 51, payload: 5, gear: '미공개', customer: '룽치(3C 라인) 등', pos: '중국 양산 선두권', note: 'WAIC 2026 공개 — 액티브 51DoF+OmniHand 20DoF·팔당 5kg·연속 8시간·700TOPS. 시리즈 누적 생산 1.5만대(26.6, 회사 발표)' },
     tiangongOmni: { name: '天工 Omni', color: '#54A0FF', partial: true, h: 135, w: 39, gear: '미공개', customer: '개방 플랫폼(2차 개발)', pos: '표준·생태 플랫폼', note: 'WRC 2026 첫 공개 — 1.35m·39kg. 관절제어·센서·데이터수집 API 전면 개방(북경인형혁신중심), DoF 미공개' },
-    iron: { name: 'XPeng IRON 신형', color: '#1DD1A1', partial: true, dof: 82, gear: '미공개', customer: '자사 매장(27.1Q~)', pos: '차·로봇 칩 공용 수직통합', note: '전신 82DoF(손 22)·튜링칩 3개 2,250TOPS. 26.7.24 시험생산, 26.9 광저우 신규 라인 첫 출고, 26년말 양산(월 1,000대+ 목표)·외부 판매 27년 — 신장·중량 미공개' },
+    iron: { name: 'XPeng IRON 신형', color: '#1DD1A1', partial: true, dof: 76, gear: '미공개', customer: '자사 매장(27.1Q~)', pos: '차·로봇 칩 공용 수직통합', note: '26.9.8 발표 기체 76DoF(손 한쪽 21), 25.11 공개 기체는 82DoF(손 한쪽 22)·튜링칩 3개 2,250TOPS. 26.7.24 시험생산, 26.9 광저우 신규 라인 첫 출고, 26년말 양산(월 1,000대+ 목표)·외부 판매 27년 — 신장·중량 미공개' },
   },
 
   /* ══════════════════════════════════════
@@ -1164,9 +1164,9 @@ const DASHBOARD_DATA = {
     heatColors: { 9: '#FF3B30', 8: '#FF9500', 7: '#FFCC00', 6: '#F4C430', 4: '#8E8E93' },
     // OEM별 액추에이터 개수·구성 (열지도 표기용)
     oemActuators: {
-      optimus: { dof: '~50 DOF (체 28 + 손 11/개 · Gen3 손 22/개)', rot: '체 회전형 14 + 선형 14 (하모닉)', lin: '전완 텐덤 25개 (손 23 + 손목 2)', note: '대시보드 표기 22는 Gen3 손 기준·Gen3 목표 0.08mm' },
-      atlas: { dof: '56 DOF (전신)', rot: '유성 QDD 회전형 31개 (모비스)', lin: '손 제외 액추에이터 56개 · 손 7개/손(GR2) → 신형 GR3 는 13자유도(BD 기술 글, 게시일 미표기·양산 탑재 미확인)', note: 'BD 전기 Atlas·모비스 100% 공급 (JPM 2026)' },
-      g1: { dof: '23 DOF (기본) ~ 43 DOF (Dex 손 포함)', rot: '전신 유성 QDD (2단 ~15:1)', lin: '—', note: '23은 손목·덱스 손 비활성 기본 구성' },
+      optimus: { dof: '~50 DOF (체 28 + 손 11/개 · Gen3 손 22/개)', rot: '체 회전형 14 (하모닉)', lin: '체 직선형 14 (롤러스크류) · 전완 텐덤 25개 (손 23 + 손목 2)', note: '체 28개는 Tesla 발표, 14+14 구분은 2022년 AI Day 화면·특허 해석(V3 미공개) · 대시보드 표기 22는 Gen3 손 기준·Gen3 목표 0.08mm' },
+      atlas: { dof: '56 DOF (전신)', rot: '유성 QDD 회전형 약 30개 (회사 미공개·추정, 업계 가정 31개)', lin: '몸체 직선형 없음(BD: 모두 회전형) · 손 7개/손(GR2) → 신형 GR3 는 13자유도(BD 기술 글, 게시일 미표기·양산 탑재 미확인)', note: 'BD 전기 Atlas·모비스 100% 공급 (JPM 2026)' },
+      g1: { dof: '23 DOF (기본) ~ 43 DOF (Dex 손 포함)', rot: '전신 유성 QDD (2단 약 20:1, 관절별 14.3~22.5:1)', lin: '—', note: '23은 손목 피치·요, 허리 롤·피치, 손을 뺀 기본 구성 · 목을 뺀 토크는 제조사 모델 파일의 최대값(26.12.22 조회), 무릎 판매 사양은 기본형 90·EDU 120Nm' },
     },
     // ① 이미지 핫스팟 (좌표 = 이미지 컨테이너 대비 %)
     hotspots: {
@@ -1185,7 +1185,7 @@ const DASHBOARD_DATA = {
         { x: 50, y: 50, n: 1, t: '공기 배출 슬롯', d: '핀 채널이 아니라 CNC로 깎은 하우징의 공기 배출 경로. 팬이 만든 바람이 이 슬롯으로 빠져나간다.' },
       ],
       h1_capacitor: [
-        { x: 40, y: 40, n: 1, t: '커패시터 ×6', d: 'DC버스 전압의 "다리미". 48V가 52V·45V로 출렁이면 같은 명령에도 토크가 달라져 보행이 흔들린다 — 이를 평탄하게.' },
+        { x: 40, y: 40, n: 1, t: '커패시터 ×8', d: 'DC버스 전압의 "다리미". 48V가 52V·45V로 출렁이면 같은 명령에도 토크가 달라져 보행이 흔들린다 — 이를 평탄하게.' },
         { x: 46, y: 80, n: 2, t: '경량화 격자 프레임', d: '정강이 구조를 격자로 파내 말단 질량(Distal Mass)을 줄임.' },
       ],
       h1b_capacitor_wired: [
@@ -1199,7 +1199,7 @@ const DASHBOARD_DATA = {
     gearMarkers: [
       { ratio: 10, label: 'NEO 텐덤 5:1~15:1', tag: '' },
       { ratio: 8, label: 'Atlas QDD 6~10:1(1단)', tag: '[네오오토 노트]' },
-      { ratio: 15, label: 'G1 유성 2단 ~15:1', tag: '' },
+      { ratio: 20, label: 'G1 유성 2단 약 20:1', tag: '' },
       { ratio: 110, label: '하모닉 100:1+', tag: '' },
     ],
     // ⑤ 1X NEO 손 스펙 (출처: 1X 블로그 'NEO's Hands' 26.7.9. cycles 는 손목 관절 기준)
@@ -1208,7 +1208,7 @@ const DASHBOARD_DATA = {
     thermalSim: { alExpand: 2.3, alLength: 100, limitUm: 80, note: '2.3µm/°C · 알루미늄 100mm · 손끝 정밀도 목표 80µm' },
     // 노션 3사 실전 사례 (수치 그대로 인용, [추정] 태그 승계)
     krCases: {
-      neooto: { name: '네오오토', code: '212560', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['Atlas 유성 QDD 액추에이터 31개 대응(손 제외 전체 56개)', '유성감속기 $55~230 vs 하모닉 $150~700 — "원가 파괴"가 채택 이유', '액추에이터 내 감속기 원가 $165(29%) · 모비스 단가목표 $500~1,000', '기어 정밀도 5µm · 백래시 3 arc-min · 가공시간 자동차(15~20초)의 3~4배', '소재 전환: 항공 특수강 2만원/kg → 자동차 합금강 1,200원/kg', '"로봇 1대 = 자동차 약 10.7대분 기어 콘텐츠" [추정]'] },
+      neooto: { name: '네오오토', code: '212560', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['Atlas 유성 QDD 액추에이터 대응(몸체 업계 가정 31개, 56은 전신 자유도)', '유성감속기 $55~230 vs 하모닉 $150~700 — "원가 파괴"가 채택 이유', '액추에이터 내 감속기 원가 $165(29%) · 모비스 단가목표 $500~1,000', '기어 정밀도 5µm · 백래시 3 arc-min · 가공시간 자동차(15~20초)의 3~4배', '소재 전환: 항공 특수강 2만원/kg → 자동차 합금강 1,200원/kg', '"로봇 1대 = 자동차 약 10.7대분 기어 콘텐츠" [추정]'] },
       hanla: { name: '한라캐스트', code: '125490', tag: '열관리·캐스팅', anchor: 'kr_valuechain.html', points: ['"전기 변환"(칩 방열·보호 케이스류) 글로벌 AI사(테슬라)향 1,000억 수주·26.2 양산 개시', '로봇향은 칩은 유사하나 형상 별도 개발 중', '로봇 최대 부품 = 가슴부 800톤급(자동차 전장 최대 2,500톤)', '카메라 모듈(삼성전기·LG이노텍 경유) 로봇 동일 탑재', '대당 콘텐츠 약 3.3만원 [추정]'] },
       woorim: { name: '우림피티에스', code: '101170', tag: '감속기·양산', anchor: 'kr_valuechain.html', points: ['북미 B사 휴머노이드용 유성기어 감속기(관절·어깨)', '개발 시제품 200세트(약 5~6억) 납품 완료 · 1차 공급 25년 완료 · 2차 공급분 제작 중(회사 IR 26.12) · 양산 시제품 납품 완료 여부는 미확인', '"B사 공개 영상 제품에 자사 개발 시제품 포함"(회사 IR 26.6)', '2026 액추에이터 개발 착수 · 2027 시제품 목표', '로봇 정밀라인 연 최대 2만세트(실질 1만) [추정]', '로봇정밀 부문 매출 24년 11.5억 → 25년 13.9억 → 26년 1~9월 누적 6.5억(매출 비중 1.7%) · 로봇 부문 주요 고객 표기 \'북미 B사, 국내 L사·H사 외\' (분기보고서 2026.09)', '휴머노이드 감속기 개발·공급 협의 중인 업체 해외 2곳·국내 3곳(업체명 비공개, 회사 IR 26.12)'] },
     },
@@ -1230,6 +1230,17 @@ const DASHBOARD_DATA = {
      Update Log — 모든 페이지에 표시
      ══════════════════════════════════════ */
   updateLog: [
+    {
+      date: '2026-12-22',
+      title: '하드웨어 옛 값 정정 — G1 감속비·토크·원가, Atlas·Optimus·IRON 관절, 부품·업체 수치',
+      source: 'Unitree 공개 모델 파일(26.12.22 조회) · BD 사양서·기술 글(26.10) · Tesla AI Day 2022·특허 WO2024/072984·WO2024/073135 · XPeng 발표(26.9.8) · 1X 제품 페이지 · 셰플러 발표(26.10.13) · Hesai·RoboSense 3Q26 발표 · Munro Live 분해 영상',
+      changes: [
+        'G1: 감속비 약 15:1(부품 설명은 6~10:1) → 약 20:1(관절별 14.3~22.5:1) · 무릎 40→139Nm, 팔꿈치 15→25, 손목 3→25, 허리 50→88, 엉덩이 60→88~139, 발목 25→35 · 원가 전원·제어·기타 3,865→6,365위안(총액 41,574 불변) · 커패시터 6→8개',
+        'Atlas: 56은 손 제외가 아니라 전신 자유도 · 몸체 회전 21+직선 6 → 회전 약 30(추정)+직선 0',
+        'Optimus: 팔꿈치·무릎·발목을 롤러스크류로 정정(2022년 시제품 기준) · NEO 유성 → 힘줄 구동 · XPeng IRON 82(손 22) → 76(손 21)',
+        '부품·업체: 로보티즈 HX5-D20 무게 15kg → 약 1.0kg(최대 하중 15kg) · 하모닉 최대 28개 문구 삭제(BOM 수량 20개 불변) · 셰플러 수주잔고 €3.5억 → 약 €4억 · 로봇용 라이다 2·3분기 출하 추가',
+      ],
+    },
     {
       date: '2026-12-15',
       title: '전 탭 문구 대조 — 로봇 생산 계획과 실적 구분 · 모델 버전 · 밸류에이션 기준일',
