@@ -64,7 +64,7 @@ svg text{font-family:'JetBrains Mono',monospace}
 @media(max-width:700px){main{padding:16px 12px 80px}.gear-wrap{flex-direction:column}}
 .sim-slider{-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:var(--line);outline:none;width:100%;cursor:pointer}.sim-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:var(--ink);cursor:pointer;border:3px solid var(--bg-card);box-shadow:0 1px 4px rgba(0,0,0,.15)}
 </style>
-<script src="data.js?v=20261222"></script>
+<script src="data.js?v=20261224"></script>
 <script>
 // ═══════════════════════════════════════
 // 1. REDUCER ANIMATIONS
@@ -1174,7 +1174,7 @@ window.addEventListener('DOMContentLoaded', () => {
   <!-- ═══ 원가⑦ 덱스터러스 핸드 원가·수명 (26-09-06 신설 · 데이터 정본: data.js handCost) ═══ -->
   <section id="hand-cost" class="card section-gap" style="border-left:4px solid #00B894">
     <div class="card-title">🖐️ 원가⑦ 덱스터러스 핸드 — 다이렉트 드라이브 vs 텐던, 원가·수명 실측 <span class="badge" style="background:#00B894;color:#fff">국내 IR 26.9</span></div>
-    <div style="font-size:11.5px;color:var(--ink-2);line-height:1.7;margin-bottom:10px">핸드는 부품 중 기술 루트가 수렴되지 않은 마지막 병목. 국내 IR에서 방식별 <b>원가·자유도·수명</b>이 처음 수치로 공개됨 — 단, 경쟁 방식(텐던) 수치는 <b>로보티즈 주장</b>이므로 단일 출처임에 유의.</div>
+    <div style="font-size:11.5px;color:var(--ink-2);line-height:1.7;margin-bottom:10px">핸드는 부품 중 기술 루트가 수렴되지 않은 마지막 병목. 국내 IR에서 방식별 <b>원가·자유도·수명</b>이 처음 수치로 공개됨 — 단, 경쟁 방식(텐던) 수치는 <b>로보티즈 주장</b>이므로 단일 출처임에 유의. 텐던 늘어남에 대한 별도 관측(회사 미확인)은 표 아래 주석에 병기.</div>
     <div class="scroll-x"><div id="handCostTbl"></div></div>
     <div id="handCostNote" style="font-size:10px;color:var(--ink-3);margin-top:8px"></div>
   </section>
@@ -1477,7 +1477,7 @@ window.addEventListener('DOMContentLoaded', () => {
       </tr></thead>
       <tbody>
         <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 10px;font-weight:600">목표 시장</td><td style="padding:7px 10px">제조 공장·간헐 고부하</td><td style="padding:7px 10px">범용·연속 동작</td></tr>
-        <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 10px;font-weight:600">열 아키텍처</td><td style="padding:7px 10px">패시브 공냉(수냉 레이어 없음)·하우징 냉각핀 일체·PCM 피크 흡수</td><td style="padding:7px 10px">구조체 방열 경로: 모터 하우징→TIM→Al·Mg 프레임→히트파이프·vapor chamber·graphite→외피·공기덕트·국소 마이크로팬 (수냉 루프 없이 패시브 우선 추정)</td></tr>
+        <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 10px;font-weight:600">열 아키텍처</td><td style="padding:7px 10px">패시브 공냉(수냉 레이어 없음)·하우징 냉각핀 일체·PCM 피크 흡수</td><td style="padding:7px 10px">구조체 방열 경로: 모터 하우징→TIM→Al·Mg 프레임→히트파이프·vapor chamber·graphite→외피·공기덕트·국소 마이크로팬 (수냉 루프 없이 패시브 우선 추정)<br>신규 관측: 현재 히트플레이트·방열판 + 마이크로 펌프 방식, 다리·팔·어깨·팔꿈치 관절은 공랭(소음·전력 소모 단점). 손은 공간이 좁고 커버가 있어 열 배출이 어렵고, 온도가 오르면 코어리스 모터 자석의 자력이 약해질 수 있음 — 공급망 조사 글 기준, 회사 미확인(26.12.23)</td></tr>
         <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 10px;font-weight:600">SW 열 제어</td><td style="padding:7px 10px">임계 전 출력 자동 제한(보호 방향)</td><td style="padding:7px 10px">열 인지 AI 제어 — 관절별 온도·전류·토크 기반 작업 스케줄링(좌우 팔 교대·보행속도 조절·부하 분산)</td></tr>
         <tr style="border-bottom:1px solid var(--line)"><td style="padding:7px 10px;font-weight:600">강점</td><td style="padding:7px 10px">경량·내구·A/S 용이·누수 리스크 0</td><td style="padding:7px 10px">무배관·경량·방수/밀폐 설계 용이·손끝 관성 최소화(텐던)</td></tr>
         <tr><td style="padding:7px 10px;font-weight:600">리스크</td><td style="padding:7px 10px">연속 고부하 시 열 누적 한계</td><td style="padding:7px 10px">전완 열섬(선형 액추에이터 25개 밀집)·8시간 연속동작 미검증·열팽창→정밀도 저하</td></tr>
@@ -1508,8 +1508,15 @@ window.addEventListener('DOMContentLoaded', () => {
       <div style="background:var(--bg-soft);border-radius:8px;padding:10px 12px;text-align:center;border-top:3px solid #E17055"><div style="font-family:var(--mono);font-size:15px;font-weight:700">~2배</div><div style="font-size:9px;color:var(--ink-3);margin-top:2px">10°C 상승마다 열노화 속도</div></div>
       <div style="background:var(--bg-soft);border-radius:8px;padding:10px 12px;text-align:center;border-top:3px solid #6C5CE7"><div style="font-family:var(--mono);font-size:13px;font-weight:700">55/17.5/15%</div><div style="font-size:9px;color:var(--ink-3);margin-top:2px">발열원 분해: 모터권선/감속기/드라이버</div></div>
     </div>
-    <div style="background:var(--bg-soft);border-radius:8px;padding:10px 14px;font-size:11px;color:var(--ink-2);line-height:1.75;margin-top:10px"><b>📦 Gen3 양산 전환 (26.07 보도)</b> — 6월 말 임원회의 설계 승인(3년+ R&D→양산 전환). 공급사 조달 지침 <b>9월 주 1,000대 → 연말 주 2,000~2,500대</b>, 8월분 수백 대 주문 이미 발부(리드타임 ~2개월 → 8월 내 조립 개시 전제). ⚠️ "연 10만 대"는 <b>공급사 자체 추산치</b>(주 2,500대 단순 연환산)로 Tesla 공식 목표 아님 — 역량≠실발주 구분 필요. 조달 지침은 통상 조립 개시 6~8주 전 발부되는 <b>공급망 선행지표</b>. 8시간 연속동작·액추에이터 열조절·배터리 지속시간·1만 개 부품 검증이 Gen3 공개 지연의 배경으로 거론 — 열관리는 여전히 "개선 중" 단계로 판단.<br>이후 26.10 Fremont 초기 생산을 발표했으며 실제 주간 생산량은 미공개(3Q26 Update).</div>
-    <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: 언론 종합 · BD 공식 · Gen3 열관리 분석노트(26.07.10) · 자체추정</div>
+    <div style="background:var(--bg-soft);border-radius:8px;padding:10px 14px;font-size:11px;color:var(--ink-2);line-height:1.75;margin-top:10px"><b>📦 Gen3 양산 전환 (26.07 보도)</b> — 6월 말 임원회의 설계 승인(3년+ R&D→양산 전환). 공급사 조달 지침 <b>9월 주 1,000대 → 연말 주 2,000~2,500대</b>, 8월분 수백 대 주문 이미 발부(리드타임 ~2개월 → 8월 내 조립 개시 전제). ⚠️ "연 10만 대"는 <b>공급사 자체 추산치</b>(주 2,500대 단순 연환산)로 Tesla 공식 목표 아님 — 역량≠실발주 구분 필요. 조달 지침은 통상 조립 개시 6~8주 전 발부되는 <b>공급망 선행지표</b>. 8시간 연속동작·액추에이터 열조절·배터리 지속시간·1만 개 부품 검증이 Gen3 공개 지연의 배경으로 거론 — 열관리는 여전히 "개선 중" 단계로 판단.<br>이후 26.10 Fremont 초기 생산을 발표했으며 실제 주간 생산량은 미공개(3Q26 Update).<br><b>26.12 후속 관측</b> <span style="color:var(--ink-3)">[공급망 조사 글 기준, 회사 미확인(26.12.23)]</span><br>
+      · <b>주간 생산 계획</b>: 26년 12월 마지막 주 2,000~2,500대 시도 → 27년 1분기 1,000~2,000대로 의도적 감산 → 4월부터 3,000~4,000대 → 6~7월 5,000~6,000대 → 4분기 말 1만~1.2만대 능력<br>
+      · <b>1분기 감산 이유</b>: 구버전 생산 중단·신버전 전환, 초기 불량품 재작업, 3D프린팅 등 새 공정 도입. 라인 조정에 약 3개월이 걸려 4월 AI5 전환 전까지 일정이 촉박함<br>
+      · <b>생산 병목</b>: 수율은 12월 초 약 50%, 매주 전주 대비 약 3% 개선. 속도를 올리면 작업자 피로로 나사 체결 정밀도 저하·조립 변형·부품 누락·배선 오류가 늘어 수율이 떨어짐<br>
+      · <b>해결 방향</b>: 구조 부품 3개를 3D프린팅으로 1개로 통합(공정 시간 약 60% 단축 예상) + 중앙집중식 자재 공급<br>
+      · <b>내재화</b>: 모터·스크류·감속기·액추에이터 자체 생산 비중 확대. 27년 1월 첫 장비 구매, 4월 첫 라인 조정 완료 목표<br>
+      ⚠️ 회사 일정과 차이: 12.3 주주총회에서는 규모 있는 생산 시점을 27년 4분기 무렵으로 제시(언론 보도 기준).</div>
+    <div style="margin-top:10px"><a href="assets/optimus_supply_survey_261223.png" target="_blank" rel="noopener"><img src="assets/optimus_supply_survey_261223.png" alt="Optimus 북미 공급망 조사 글 원문(중국어, 26.12.23)" loading="lazy" width="609" height="1261" style="width:100%;max-width:480px;height:auto;border-radius:10px;border:1px solid var(--line);display:block"></a><div style="font-size:10px;color:var(--ink-3);margin-top:4px">조사 글 원문(중국어, 26.12.23) · 회사 미확인 · 누르면 원본 크기</div></div>
+    <div style="font-size:10px;color:var(--ink-3);margin-top:8px">출처: 언론 종합 · BD 공식 · Gen3 열관리 분석노트(26.07.10) · 공급망 조사 글(26.12.23, 회사 미확인) · 자체추정</div>
   </section>
 
 <script>
